@@ -1,269 +1,5 @@
 [
     {
-        "title": "Ajaokuta: NES blames collapse of long-term planning for 40-year stalemate",
-        "type": "突发涉安事件",
-        "level": "low",
-        "date": "2026-11-23",
-        "lat": 9.1407,
-        "lng": 7.5778,
-        "location": "Nigeria (General Area)",
-        "source": "Vanguard National",
-        "url": "https://www.vanguardngr.com/2026/11/ajaokuta-nes-blames-collapse-of-long-term-planning-for-40-year-stalemate/"
-    },
-    {
-        "title": "S’African golfer, Kenyan chef arrested with 50kg cannabis in Lagos",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-11-23",
-        "lat": 6.497,
-        "lng": 3.3866,
-        "location": "Cannabis Area, Lagos State",
-        "source": "Punch Metro",
-        "url": "https://punchng.com/safrican-golfer-kenyan-chef-arrested-with-50kg-cannabis-in-lagos/?utm_source=rss.punchng.com&utm_medium=web"
-    },
-    {
-        "title": "Zamfara Bandit Leader Defies Military, Still Rules Communities",
-        "type": "恐怖分子/土匪袭击",
-        "level": "high",
-        "date": "2026-11-23",
-        "lat": 12.0681,
-        "lng": 6.2502,
-        "location": "Zamfara State",
-        "source": "Leadership News",
-        "url": "https://leadership.ng/zamfara-bandit-leader-defies-military-still-rules-communities/"
-    },
-    {
-        "title": "Qua’an-Pan chairman visits attack scene in Plateau, demands investigation, prosecution of perpetrators",
-        "type": "突发涉安事件",
-        "level": "high",
-        "date": "2026-11-23",
-        "lat": 9.4793,
-        "lng": 9.5083,
-        "location": "Scene Area, Plateau State",
-        "source": "Daily Post Nigeria",
-        "url": "https://dailypost.ng/2026/11/23/quaan-pan-chairman-visits-attack-scene-in-plateau-demands-investigation-prosecution-of-perpetrators-2/"
-    },
-    {
-        "title": "Tinubu approves N250m for families of 29 Bayelsa boat accident victims",
-        "type": "突发涉安事件",
-        "level": "low",
-        "date": "2026-11-23",
-        "lat": 4.7238,
-        "lng": 6.0424,
-        "location": "Bayelsa State",
-        "source": "Daily Post Nigeria",
-        "url": "https://dailypost.ng/2026/11/23/tinubu-approves-n250m-for-families-of-29-bayelsa-boat-accident-victims/"
-    },
-    {
-        "title": "Troops recover detonator components, neutralise IEDs in Imo",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-11-23",
-        "lat": 5.4925,
-        "lng": 6.9818,
-        "location": "Ieds Area, Imo State",
-        "source": "Daily Post Nigeria",
-        "url": "https://dailypost.ng/2026/11/23/troops-recover-detonator-components-neutralise-ieds-in-imo/"
-    },
-    {
-        "title": "Abia: Dead pupil would have been alive if govt hadn't failed - APC dep gov candidate",
-        "type": "突发涉安事件",
-        "level": "high",
-        "date": "2026-11-23",
-        "lat": 5.4676,
-        "lng": 7.4679,
-        "location": "Abia State",
-        "source": "Daily Post Nigeria",
-        "url": "https://dailypost.ng/2026/11/23/abia-dead-pupil-would-have-been-alive-if-govt-agencies-pulled-down-dilapidated-structure-apc-dep-gov-candidate/"
-    },
-    {
-        "title": "Woman arrested for assaulting policeman in Abia",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-11-23",
-        "lat": 5.3877,
-        "lng": 7.55,
-        "location": "Policeman Area, Abia State",
-        "source": "Vanguard National",
-        "url": "https://www.vanguardngr.com/2026/11/woman-arrested-for-assaulting-policeman-in-abia/"
-    },
-    {
-        "title": "Military air strikes kill 37 terrorists, destroy four vehicles",
-        "type": "恐怖分子/土匪袭击",
-        "level": "high",
-        "date": "2026-11-23",
-        "lat": 9.045,
-        "lng": 7.5422,
-        "location": "Nigeria (General Area)",
-        "source": "Vanguard National",
-        "url": "https://www.vanguardngr.com/2026/11/military-air-strikes-kill-37-terrorists-destroy-four-vehicles/"
-    },
-    {
-        "title": "Police arrest eight suspects, recover 8,739 illicit drugs in Jigawa",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-11-23",
-        "lat": 11.9901,
-        "lng": 9.755,
-        "location": "Drugs Area, Jigawa State",
-        "source": "Punch Metro",
-        "url": "https://punchng.com/police-arrest-eight-suspects-recover-8739-illicit-drugs-in-jigawa/?utm_source=rss.punchng.com&utm_medium=web"
-    },
-    {
-        "title": "Ondo community protests alleged planned imposition of monarch",
-        "type": "突发涉安事件",
-        "level": "low",
-        "date": "2026-11-23",
-        "lat": 7.2462,
-        "lng": 5.2172,
-        "location": "Ondo State",
-        "source": "Punch Metro",
-        "url": "https://punchng.com/ondo-community-protests-alleged-planned-imposition-of-monarch/?utm_source=rss.punchng.com&utm_medium=web"
-    },
-    {
-        "title": "Daura emirate examines tourist’s assault video; police deny knowledge of incident",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-11-23",
-        "lat": 9.147,
-        "lng": 7.4055,
-        "location": "Nigeria (General Area)",
-        "source": "Premium Times",
-        "url": "https://www.premiumtimesng.com/news/top-news/927384-daura-emirate-examines-tourists-assault-video-police-deny-knowledge-of-incident.html"
-    },
-    {
-        "title": "NASS Roundup: State police, drug-related deaths, displaced Nigerians, other stories from House of Reps",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-11-23",
-        "lat": 10.0208,
-        "lng": 5.9506,
-        "location": "Niger State",
-        "source": "Premium Times",
-        "url": "https://www.premiumtimesng.com/news/top-news/927341-nass-roundup-state-police-drug-related-deaths-displaced-nigerians-other-stories-from-house-of-reps.html"
-    },
-    {
-        "title": "BREAKING: Gunmen Kill Four Herders, Rustle Over 100 Cattle In Fresh Plateau Attack",
-        "type": "恐怖分子/土匪袭击",
-        "level": "high",
-        "date": "2026-11-23",
-        "lat": 9.4981,
-        "lng": 9.5384,
-        "location": "Plateau State",
-        "source": "Leadership News",
-        "url": "https://leadership.ng/breaking-gunmen-kill-four-herders-rustle-over-100-cattle-in-fresh-plateau-attack/"
-    },
-    {
-        "title": "Kano court remands 12 suspects over alleged murder ",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-11-23",
-        "lat": 11.9453,
-        "lng": 8.6512,
-        "location": "Kano State",
-        "source": "Daily Trust",
-        "url": "https://dailytrust.com/kano-court-remands-12-suspects-over-alleged-murder/"
-    },
-    {
-        "title": "Military Precision Strike Obliterates Several ISWAP Terrorists in Borno - ZAgazola",
-        "type": "恐怖分子/土匪袭击",
-        "level": "high",
-        "date": "2026-11-23",
-        "lat": 11.7996,
-        "lng": 13.2039,
-        "location": "Terrorists Area, Borno State",
-        "source": "Zagazola Defense",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUTBoZGEtZi1DRWwwRWdkcG1fWkNraENGSzdUOE0zS2ZJZ0xmeGI1WEtPVnJMNGV2dEliVUJ3enFCSTZZX1c0aGE4bGdnQVlTYkhwaUpFaUpuSkRHNzFBRE9JRmxuX2VIa1Y4QUw1RWppTVRVc3V1V3J2NWtjbjF2U1VZS0tpRnZNSmh0cWJNNDBXZHBCZy1IcG1ITXJBbE5DUEowLXhWMldYU0haeWJ0UTY4cXctRG8?oc=5"
-    },
-    {
-        "title": "Troops Clear Suspected Militia Camp in Borno, Arrest Two Suspects, Recover Arrows, Ammunition - ZAgazola",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-11-23",
-        "lat": 11.8689,
-        "lng": 13.1392,
-        "location": "Camp Area, Borno State",
-        "source": "Zagazola Defense",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPd0kzNzBBSk9waDVDek5nZVlzQlIydHR1STJIVURmUzVMZjhjbFZuaExESHNTM3Q5Vjc2eUVtMFdhdGZTbzFuZ3c1UUhKZzd4blZIeDFsVkFVcWFyVTFYZk9wQzdjSThYbWZrcFRPTHN2S0QwbWdLbGdUQm5OVDNyYWdiWEwyU3g4YVNQaUhEMDZSMkVkZFBaUWt6T1lHMzdLSDYwY0dhbk5BbzY5MG9Qd0h6cGxQUjV6MHNTMVdtdm03S3U2V0dJR09HTDdiNy1O?oc=5"
-    },
-    {
-        "title": "Troops Discover 4,858 Litres of Stolen Crude Oil, Illegal Refining Sites in Rivers - ZAgazola",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-11-23",
-        "lat": 4.7667,
-        "lng": 6.8544,
-        "location": "Sites Area, Rivers State",
-        "source": "Zagazola Defense",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZmpWNGNiTDk1TjBKeGtCT1VXVU9jYVI5RldZekNrd2l6bzdpd3FZcEpDaEJWZG1NYlQ5SUM2Q1l1RE9XUlBpUjZpT0dFeVFsVC11aVZIeFJPeDAyVHRCNGdDTHMyczNjRUpxdGlCYXZ0ci1tdFZiVTZqR1g3S3Axc0RFM0U5eEs4amdwaUNRc1plY1g0ejRBc3YtWmFPZ2JfX3A2Z3F5WmZzMGJ0dE0wb0F2aE9uMmc1dWJ5WWVHUVpBa01F?oc=5"
-    },
-    {
-        "title": "Troops Clear IPOB/ESN Camp in Imo, Discover and Destroy IEDs, Repel Terrorist Attack - ZAgazola",
-        "type": "恐怖分子/土匪袭击",
-        "level": "high",
-        "date": "2026-11-23",
-        "lat": 5.4583,
-        "lng": 7.0587,
-        "location": "Camp Area, Imo State",
-        "source": "Zagazola Defense",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTFNqLXVtS3A2R2E3QURtVWFoZ3BTS2VidW1rOXlxdU9DZy1oQ1VuV0xpUUZQNGZQbU1JdUQ4VGhYZVE3ZU9KZ3Z6YjRIQWc3Z2pkbDdaSW56WjdNTWd0enVRM0Z4ZWdHTXhtOXU4ZFV4UGZLZDNzd29Pbk1ReW5IRi1YeEZib0NIaTdfa2ZiQ1B6Qk90dS1KZ3hJbThUUllLa014ODBiaE5EQXJicHkwWkltbHJ0MVR3a3pidk8zTjJubTU5bWc?oc=5"
-    },
-    {
-        "title": "'Shame on you' - Isaac Fayose blasts Nigerian youths over poor turnout for protest [VIDEO]",
-        "type": "突发涉安事件",
-        "level": "low",
-        "date": "2026-11-23",
-        "lat": 10.0027,
-        "lng": 6.0557,
-        "location": "Niger State",
-        "source": "Daily Post Nigeria",
-        "url": "https://dailypost.ng/2026/11/23/shame-on-you-isaac-fayose-blasts-nigerian-youths-over-poor-turnout-for-protest-video/"
-    },
-    {
-        "title": "Delta govt imposes curfew in Ughelli North after campaign rally violence",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-11-23",
-        "lat": 5.4718,
-        "lng": 5.9762,
-        "location": "Delta State",
-        "source": "Vanguard National",
-        "url": "https://www.vanguardngr.com/2026/11/delta-govt-imposes-curfew-in-ughelli-north-after-campaign-rally-violence/"
-    },
-    {
-        "title": "Osun police bust child trafficking syndicate, rescue 16-day-old baby",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-11-23",
-        "lat": 7.5227,
-        "lng": 4.558,
-        "location": "Osun State",
-        "source": "Vanguard National",
-        "url": "https://www.vanguardngr.com/2026/11/osun-police-bust-child-trafficking-syndicate-rescue-16-day-old-baby/"
-    },
-    {
-        "title": "Delta imposes curfew in Ughelli North after deadly violence",
-        "type": "突发涉安事件",
-        "level": "high",
-        "date": "2026-11-23",
-        "lat": 5.4711,
-        "lng": 5.9935,
-        "location": "Delta State",
-        "source": "Vanguard National",
-        "url": "https://www.vanguardngr.com/2026/11/delta-imposes-curfew-in-ughelli-north-after-deadly-violence/"
-    },
-    {
-        "title": "Navy intercepts 89,000 litres of stolen crude, illegal diesel in Rivers",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-11-23",
-        "lat": 4.7648,
-        "lng": 6.7875,
-        "location": "Diesel Area, Rivers State",
-        "source": "Vanguard National",
-        "url": "https://www.vanguardngr.com/2026/11/navy-intercepts-89000-litres-of-stolen-crude-illegal-diesel-in-rivers/"
-    },
-    {
         "title": "NEC approves additional N130bn for police training institutions",
         "type": "突发涉安事件",
         "level": "medium",
@@ -295,50 +31,6 @@
         "location": "Nigeria (General Area)",
         "source": "Punch Metro",
         "url": "https://punchng.com/unilag-students-take-lassa-fever-campaign-to-surulere/?utm_source=rss.punchng.com&utm_medium=web"
-    },
-    {
-        "title": "Police speak on deadly attack on NDC supporters in Delta",
-        "type": "突发涉安事件",
-        "level": "high",
-        "date": "2026-11-23",
-        "lat": 5.5285,
-        "lng": 5.978,
-        "location": "Supporters Area, Delta State",
-        "source": "Premium Times",
-        "url": "https://www.premiumtimesng.com/news/top-news/927528-police-speak-on-deadly-attack-on-ndc-supporters-in-delta.html"
-    },
-    {
-        "title": "Troops Arrest Three Suspects, Uncover Militia Camp, Recover Ammunition in Borno - PRNigeria News",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-11-23",
-        "lat": 11.8207,
-        "lng": 13.1956,
-        "location": "Ammunition Area, Borno State",
-        "source": "PRNigeria (Security)",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ROGlTdjgyX2hpOG5GN2ZXZVNDekgweVlJanBmb01PdDJNVGZxZ3FxQ2U5d1p0WW55LXNGRXItUHd5SFFQakcxQWpXd21yRjhGaGFqVWgyT2pRMk4xNS1WVUdQZm9MSDg3clhPRzNFMkprQQ?oc=5"
-    },
-    {
-        "title": "Troops Dismantle IPOB/ESN Camp, Defuse Explosives in Imo - PRNigeria News",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-11-23",
-        "lat": 5.4485,
-        "lng": 7.0353,
-        "location": "Explosives Area, Imo State",
-        "source": "PRNigeria (Security)",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFByNTRnX2JraEVuN2tNWjlsTm5zWU81SU50MWZ4cEZpVDJPeGs1MmdNajdFQWx4TmNMU2xNQm9XZkZsczlyRDJ4VENJeG1YcnFkQ2NYcXllMnczYnNIUVhCWWI2LWtsV1R3QlVSclc1QzhlUQ?oc=5"
-    },
-    {
-        "title": "Fani-Kayode Demands Protection for Nigerians Amid Rising Attacks in South Africa - PRNigeria News",
-        "type": "突发涉安事件",
-        "level": "high",
-        "date": "2026-11-23",
-        "lat": 10.0399,
-        "lng": 6.0539,
-        "location": "Niger State",
-        "source": "PRNigeria (Security)",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1hLTRXQ3B6VWZyQ1hMS0g3eTJKQjRfcXNwelVKYUlhempQRFF3MUpDRE5wbFV5Y0puLVRvQUt2QmhrVVctOHB4Nk5IcTNuQ2RZeFpISlN3cm5pRTJxbjdGUDJUV3otdWhuSF9HWEQ5RmdNdw?oc=5"
     },
     {
         "title": "Troops Neutralise Two Terrorists, Recover Three Motorcycles in Katsina Offensive - zagazola.org",
@@ -374,17 +66,6 @@
         "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPN19Cc18wZjlZeGVVZ2JMUnZVVjJlU0k3NGxfR3dIcUNQWGJwWndiczA5clNoR1pEaXVHdmpBMDNxdnlOUjJqT0d1TlpieTNzb0VlbHpPOFNlYkhnaFd3Ni03R1ZGYTE0b1FGZXNfVHNoLWxTdldHRXdGWUtCQWxTRkg3OVBsaWxPN0JfNlZFWkEyTFJiNW1IZV9CZHF3d0FTa2VyMW9vVTFQOTRRUGZFcE1sV0lfNU1FMzYzelJUaTRJX1JESjZjdHRKbTkwWFo4MUZVQnJhb2g0Qm1WYThybEgwQjNPZw?oc=5"
     },
     {
-        "title": "Troops Restore Calm After Clash Among Herders in Kaduna, Two Injured - ZAgazola",
-        "type": "族群冲突/武装对抗",
-        "level": "high",
-        "date": "2026-11-23",
-        "lat": 10.5317,
-        "lng": 7.4872,
-        "location": "Herders Area, Kaduna State",
-        "source": "Zagazola Defense",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQWEzWGNRdkV3YURMMW1HbEtrZGhPWTdRaEY4VDlWOVVkSUJSRmpVYXFXTTJtdExNd2hCcEFTSl8ydm5VTmtOX3FnMGNCblNEckFmaTRRX294NGVtbDNmbHRoN0lzYzI2RzE5TUhETXBiM0V1dElpQ3VCTWZvc3NfQ2VfX1JKODAtd3RmLTNlZE9yVDVfSkRjZmdubmd6dTAtcUktcHE5cGZUYWJnOEl4MXF3?oc=5"
-    },
-    {
         "title": "Troops Foil Kidnap Attempt, Rescue Two Chinese Expatriates in Kano - zagazola.org",
         "type": "恐怖分子/土匪袭击",
         "level": "medium",
@@ -394,61 +75,6 @@
         "location": "Expatriates Area, Kano State",
         "source": "Zagazola Defense",
         "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZkM2LTRYdUtobl9FNmczYW1yQUJwcVBhbzhUNmp1X21ZcElqQVZtekc4MkxKaWI1Ql9Md3p3QnJMZkRWS3c5V3Fka0p0b2pGa1p0V1R6a1dwVFZib2hyQThuNTV6aklZMndfVnE5QktKc2hRQXp4di05U0J1SWVIODBIYlU4b1p0ZjNiWmFSWGwwZjhnd3JMQ1BZZUw3NzFSR1Z5RG1MOEJwVC14dUdv?oc=5"
-    },
-    {
-        "title": "Troops Neutralise Two Bandits, Recover Two AK-47 Rifles in Kogi Forest Ambush - ZAgazola",
-        "type": "恐怖分子/土匪袭击",
-        "level": "high",
-        "date": "2026-11-23",
-        "lat": 7.7527,
-        "lng": 6.773,
-        "location": "Rifles Area, Kogi State",
-        "source": "Zagazola Defense",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPd0dPVEtXYkhDRTBSSDlNZnRueGZvdm5xOEhtaFMxQXRWVDlTVGllZWs5VjdlSmtvTkVHSURRdW10RGFxVFluVUtXMTQzVjJlUDh5dEljX25rajMtZlo0TDNMRURTN0dXMGtTSzJVMXBLcDhEZnZETHVVbkhiVkdFN1g0OXlNZDlaeWx3SDl2cE9NWE8zdV9ValJmdzZvUWhkb1Y0ZURkc1pTbTh6MVpqVzVVZXdpTmVvWXVXYjNB?oc=5"
-    },
-    {
-        "title": "Gunmen Abduct Driver, Female Passenger in SUV Attack Along Barkin Ladi-Jos Road - ZAgazola",
-        "type": "恐怖分子/土匪袭击",
-        "level": "high",
-        "date": "2026-11-23",
-        "lat": 9.9203,
-        "lng": 8.8701,
-        "location": "Jos, Plateau State",
-        "source": "Zagazola Defense",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZHF1ZGtHSlBaeVI1ZEp3dERwdU5DdFdaRmNaVElEQzhvNkZpMlBQc2tqWlctc1VOTTJHYnRsRy02Q3Z5eW9aR1RIYjY2VG9BT1JKQ0JadmtsdDJ2bzNpNFpJYy1KbnFWVF9DN01jWE51dEVQWVgyczhma193QUdJeTZZbktvU19xWFVacHBCLW1aZEVzci1xb0EtMVNpOWZ2RTNIVnJTeDllNFJYek5wVkVpZ2VORGpvakF6Zl9ldVc?oc=5"
-    },
-    {
-        "title": "Troops Neutralise Notorious Kidnapper During Encounter with Syndicate in Kaduna - zagazola.org",
-        "type": "恐怖分子/土匪袭击",
-        "level": "medium",
-        "date": "2026-11-23",
-        "lat": 10.4862,
-        "lng": 7.4513,
-        "location": "Syndicate Area, Kaduna State",
-        "source": "Zagazola Defense",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPd1BpTzFtWml0VzBnXy1XdHFCNE5mMTJ3Vm1hZUhiaTJGRE45SlJ6clZ3WjRsNi1rODkxcnpZWVZYaGVSaFgxeVBNWTJUemZiNS1xZjV0ckdZUzdPOVBzNEFsdk9YUEZrcmt3VFdGTlVkNkdoTmlDUU5xRnlUR3hLVDN3MTlIOXp4WGlseGhNanVYTVFxQUlaX3o5d1d3TVZycXFSRjI1WU1SbERaWmFwLU9ydDhPclkzWFNILWl2OEhudw?oc=5"
-    },
-    {
-        "title": "Troops Foil Attack on Man by Angry Youths in Plateau, Victim Sustains Machete Injuries - zagazola.org",
-        "type": "突发涉安事件",
-        "level": "high",
-        "date": "2026-11-23",
-        "lat": 9.5322,
-        "lng": 9.5396,
-        "location": "Youths Area, Plateau State",
-        "source": "Zagazola Defense",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPc2pERHV3ejVhUE4zSmdTREFrN0tiUDI1UWtvNkdySENQVlVXQTUzNWJvNzlKMGs1bnE4QmxaZzFkYkM4LWZqSnp4TGcweGs5WTYwcTFTZWRKRHVTaUxLMG5WSEdGTk15ODZJaEJ1c3dva29kTjFKSnBKdm5wQnJNSjRvX2M1TmUxN1hyUXM5YUZTUEJGMmJrWDVveEpkb2dPZGJJZ205WnRJbGxNLVVhMlJkdmFvdlpva0RueENWRkphX21iZ0JZSlVB?oc=5"
-    },
-    {
-        "title": "Troops Rescue Teenage Kidnap Victim, Recover Abandoned Vehicle in Delta - ZAgazola",
-        "type": "恐怖分子/土匪袭击",
-        "level": "medium",
-        "date": "2026-11-23",
-        "lat": 5.5189,
-        "lng": 5.9539,
-        "location": "Vehicle Area, Delta State",
-        "source": "Zagazola Defense",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTm16Nk56dThVbFpweVZOMEs0UmJJeWI1ZUdJMmtycFEyZjI3bzFTS3JhWENweFYtYWE2alY2aFFxZ3g5QVh0OENQZm1WUjJ2MFo1UGNjbFcxQ3BKSm05aXkyYjVhcXU1bkhvOHkwSjk1eHYxQm5vblVzQlJzR0otNmkyUnNTZzVIRTJmN3Z6ckh1MGstS2hZV1Z0cC1wMy14LWZneGQweU1lUWNtQWRMM3FqRlJLQQ?oc=5"
     },
     {
         "title": "Police watched as gunmen tried to assassinate me, didn’t fire a shot – Ovie Omo-Agege",
@@ -2352,5 +1978,137 @@
         "location": "Persist Area, Plateau State",
         "source": "Zagazola Defense",
         "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPU0taV2Y5Ul9ZZ3JOU0FLRDl4Xy02YjAtN0V0M3pJQmlFRUNrcmt4QUFfMGRiVlBQbE9sekl3THJ6Y3djalkyNU1JQk42RVFTc2JtUGlPSWtxUjJwaTRYWEZwMDNUb0FOMUR4eHhnd0VqWmNBNUJWQmJKb3RDbjhMRTJzVTJRNjVEa0xObkNPc2F3clZkUXVObjhscUdjbVJKSld2V1dLdkVzd0luclROdGxYOHlMUmhHcnU2U2Z2SUR5RjB6Y2Z1NGNxTC1Pb1hfRVdPUENKUjhFTUtHTkh5bVZB?oc=5"
+    },
+    {
+        "title": "Tinubu visit: Bauchi police ban unauthorised drone flights, restrict major road",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-01",
+        "lat": 10.4677,
+        "lng": 9.9869,
+        "location": "Bauchi State",
+        "source": "Daily Post Nigeria",
+        "url": "https://dailypost.ng/2026/12/01/tinubus-visit-bauchi-police-ban-unauthorised-drone-flights-restrict-major-road/"
+    },
+    {
+        "title": "Yobe tertiary institutions face shutdown as NASU declares 3-day warning strike over welfare demands",
+        "type": "突发涉安事件",
+        "level": "low",
+        "date": "2026-12-01",
+        "lat": 11.9491,
+        "lng": 11.5426,
+        "location": "Yobe State",
+        "source": "Daily Post Nigeria",
+        "url": "https://dailypost.ng/2026/12/01/yobe-tertiary-institutions-face-shutdown-as-nasu-declares-3-day-warning-strike-over-welfare-demands/"
+    },
+    {
+        "title": "Bandits release footage of weapons, motorcycles seized from Niger attack [VIDEO]",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-11-30",
+        "lat": 10.0373,
+        "lng": 6.0212,
+        "location": "Niger State",
+        "source": "Daily Post Nigeria",
+        "url": "https://dailypost.ng/2026/11/30/bandits-release-footage-of-weapons-motorcycles-seized-from-niger-attack-video/"
+    },
+    {
+        "title": "Alleged car theft: Imo police officer on the run as CP orders his immediate arrest, investigation ",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-11-30",
+        "lat": 5.5177,
+        "lng": 7.0044,
+        "location": "Imo State",
+        "source": "Daily Post Nigeria",
+        "url": "https://dailypost.ng/2026/11/30/alleged-car-theft-imo-police-officer-on-the-run-as-cp-orders-his-immediate-arrest-investigation/"
+    },
+    {
+        "title": "Delta 2027: Ignore police security advice at your Peril, CP warns",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-01",
+        "lat": 5.4513,
+        "lng": 5.987,
+        "location": "Delta State",
+        "source": "Vanguard National",
+        "url": "https://www.vanguardngr.com/2026/12/delta-2027-ignore-police-security-advice-at-your-peril-cp-warns/"
+    },
+    {
+        "title": "Nigeria seeks total elimination of nuclear weapons",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-01",
+        "lat": 10.0227,
+        "lng": 6.0414,
+        "location": "Niger State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/nigeria-seeks-total-elimination-of-nuclear-weapons/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Gunmen kill APC campaign director in Rivers community",
+        "type": "恐怖分子/土匪袭击",
+        "level": "medium",
+        "date": "2026-12-01",
+        "lat": 4.7724,
+        "lng": 6.8149,
+        "location": "Director Area, Rivers State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/gunmen-kill-apc-campaign-director-in-rivers-community/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "12 killed in Plateau road crash",
+        "type": "突发涉安事件",
+        "level": "high",
+        "date": "2026-12-01",
+        "lat": 9.4985,
+        "lng": 9.4482,
+        "location": "Killed Area, Plateau State",
+        "source": "Daily Trust",
+        "url": "https://dailytrust.com/12-killed-in-plateau-road-crash/"
+    },
+    {
+        "title": "Kano govt compensates victims of governor’s convoy accident",
+        "type": "突发涉安事件",
+        "level": "low",
+        "date": "2026-12-01",
+        "lat": 11.9799,
+        "lng": 8.6286,
+        "location": "Kano State",
+        "source": "Daily Trust",
+        "url": "https://dailytrust.com/kano-govt-compensates-victims-of-governors-convoy-accident/"
+    },
+    {
+        "title": "Two Soldiers Killed as Troops Arrest Suspects, Recover Arms in Abia Community - PRNigeria News",
+        "type": "突发涉安事件",
+        "level": "high",
+        "date": "2026-11-30",
+        "lat": 5.412,
+        "lng": 7.4539,
+        "location": "Arms Area, Abia State",
+        "source": "PRNigeria (Security)",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE56S0FQTVpfcXkxUHJiRmNvWjJhbGJScmQ1QklPNE1fVE1UcDMwWEZLVzVDUXI1SWVDTHBKdXpmY1FsQnZEdEhUc2tDYU9DaU1SbUNva2lQOVF2R3lqMnMzSV9rcGxmbzk0bG9zNXQxOA?oc=5"
+    },
+    {
+        "title": "Police Nab 3 Suspects with Fake Foreign Currencies in Lagos - PRNigeria News",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-11-29",
+        "lat": 6.5454,
+        "lng": 3.3721,
+        "location": "Currencies Area, Lagos State",
+        "source": "PRNigeria (Security)",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwUnhOX0NyZU9CeWpyaEhQdmNEZTBsM0UzS3U3RjVySU1oQWVaN0h3YmFnY2s4T200M3l2aVdkMWdhUnJOSnplaDlRT1BtYmVyMi04WENuQTI3Y3ZtcTJkbG43SHJwbHJ5VWc?oc=5"
+    },
+    {
+        "title": "Borno: Two B’Haram Fighters, 7 Women, 12 Children Surrender to Troops in Bama - PRNigeria News",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-11-29",
+        "lat": 11.7798,
+        "lng": 13.1595,
+        "location": "Borno State",
+        "source": "PRNigeria (Security)",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5WTnhDMU5JV3YzNzNmX3J1TkIwcnB5VmtWbk1tOWljaGRteVlUQmJnenRBMEF4Wkxvc251cXUza2g0SVVlM2F4NTk1YTcxaXJZWlJPODBQQ3kzcjNaQ0ZfTTZaTFJrZjRqd1E?oc=5"
     }
 ]
