@@ -1890,5 +1890,192 @@
         "location": "Victim Area, Kwara State",
         "source": "Zagazola Defense",
         "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1WNUFZTHZXS0w5aWMxa0RSNGRUWTBxbFJZZG0xTUdiRFBIa3duYkJVZFZIVi1SSnJKWlotRVJTcEljT3doS0g1akxWVVJUYVlwQ3IwMVlhSGc3akZWcXVR?oc=5"
+    },
+    {
+        "title": "Police warn online publishers against fake news, urge verification to protect national security",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-04",
+        "lat": 8.9622,
+        "lng": 7.4569,
+        "location": "Nigeria (General Area)",
+        "source": "Daily Post Nigeria",
+        "url": "https://dailypost.ng/2026/12/04/police-warn-online-publishers-against-fake-news-urge-verification-to-protect-national-security/"
+    },
+    {
+        "title": "2027: Taraba police warn political actors against violence ",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-04",
+        "lat": 7.9859,
+        "lng": 10.5464,
+        "location": "Taraba State",
+        "source": "Daily Post Nigeria",
+        "url": "https://dailypost.ng/2026/12/04/taraba-police-warn-political-actors-against-violence-ahead-of-2027-elections/"
+    },
+    {
+        "title": "Diri relaxes curfew in Bayelsa community",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-04",
+        "lat": 4.7833,
+        "lng": 5.9581,
+        "location": "Curfew Area, Bayelsa State",
+        "source": "Vanguard National",
+        "url": "https://www.vanguardngr.com/2026/12/diri-relaxes-curfew-in-bayelsa-community/"
+    },
+    {
+        "title": "Delta:Female gunrunner among suspects as Police discover human skull, guns",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-04",
+        "lat": 5.544,
+        "lng": 6.0192,
+        "location": "Delta State",
+        "source": "Vanguard National",
+        "url": "https://www.vanguardngr.com/2026/12/deltafemale-gunrunner-among-suspects-as-police-discover-human-skull-guns/"
+    },
+    {
+        "title": "Gunmen kill three, rustle 25 cattle in Plateau communities",
+        "type": "恐怖分子/土匪袭击",
+        "level": "medium",
+        "date": "2026-12-04",
+        "lat": 9.5419,
+        "lng": 9.4834,
+        "location": "Cattle Area, Plateau State",
+        "source": "Vanguard National",
+        "url": "https://www.vanguardngr.com/2026/12/gunmen-kill-three-rustle-25-cattle-in-plateau-communities/"
+    },
+    {
+        "title": "Police rescue abducted herder in Kogi, arrest suspect",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-04",
+        "lat": 7.8146,
+        "lng": 6.7395,
+        "location": "Herder Area, Kogi State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/police-rescue-abducted-herder-in-kogi-arrest-suspect/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Explosion kills five workers at Russian nuclear research centre",
+        "type": "突发涉安事件",
+        "level": "low",
+        "date": "2026-12-04",
+        "lat": 8.9578,
+        "lng": 7.4775,
+        "location": "Nigeria (General Area)",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/explosion-kills-five-workers-at-russian-nuclear-research-centre/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Police recover human skull, arrest suspected cultists in Delta",
+        "type": "族群冲突/武装对抗",
+        "level": "medium",
+        "date": "2026-12-04",
+        "lat": 5.5375,
+        "lng": 5.9702,
+        "location": "Cultists Area, Delta State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/police-recover-human-skull-arrest-suspected-cultists-in-delta/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Adamawa police dismiss inspector over alleged rape of minor",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-04",
+        "lat": 9.352,
+        "lng": 12.5041,
+        "location": "Adamawa State",
+        "source": "Premium Times",
+        "url": "https://www.premiumtimesng.com/news/top-news/930086-adamawa-police-dismiss-inspector-over-alleged-rape-of-minor.html"
+    },
+    {
+        "title": "Umahi Blames Motorists, Says Abuja-Kaduna Gridlock Self-inflicted",
+        "type": "突发涉安事件",
+        "level": "low",
+        "date": "2026-12-04",
+        "lat": 9.087,
+        "lng": 7.5225,
+        "location": "Abuja (FCT)",
+        "source": "Leadership News",
+        "url": "https://leadership.ng/umahi-blames-motorists-says-abuja-kaduna-gridlock-self-inflicted/"
+    },
+    {
+        "title": "How ex-NBA chair was killed in Oyo",
+        "type": "突发涉安事件",
+        "level": "high",
+        "date": "2026-12-04",
+        "lat": 7.9943,
+        "lng": 4.0,
+        "location": "Killed Area, Oyo State",
+        "source": "Daily Trust",
+        "url": "https://dailytrust.com/how-ex-nba-chair-was-killed-in-oyo/"
+    },
+    {
+        "title": "B/Haram kills 11, burns houses as troops neutralise 22 terrorists in Borno",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-04",
+        "lat": 11.8608,
+        "lng": 13.1039,
+        "location": "Terrorists Area, Borno State",
+        "source": "Daily Trust",
+        "url": "https://dailytrust.com/b-haram-kills-11-burns-houses-as-troops-neutralise-22-terrorists-in-borno/"
+    },
+    {
+        "title": "Borno: Military Air Strike Neutralises 22 Suspected Terrorists in Gwoza - PRNigeria News",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-04",
+        "lat": 11.8767,
+        "lng": 13.1235,
+        "location": "Borno State",
+        "source": "PRNigeria (Security)",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFByUE1pcHVIT1JrT1lOODZrVzlhMW41WEtwY2QxM0xUWXJEaktaamRZTTRCRVl6MWVPZGpkMzRkcll6S0NGZGIySUFCdW10SFJBRFdRcERJUG9fWU9PUUk0TFoyeDJ1VU1zejQ4NWlB?oc=5"
+    },
+    {
+        "title": "Troops Repel Simultaneous Reprisal Attacks on Four Communities in Plateau, Intercept Abandoned Cattle - ZAgazola",
+        "type": "突发涉安事件",
+        "level": "high",
+        "date": "2026-12-04",
+        "lat": 9.4951,
+        "lng": 9.5491,
+        "location": "Communities Area, Plateau State",
+        "source": "Zagazola Defense",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQOXloN1FQWVNaU3ROODNaVEtrVklGYTZqSUc0UWFBVGNGVUM5Z25ZSHNhVG1wM3QwOTljTndYX19hY0hVMGNBQ1FORHZubXlSc05zMU1nZExRRFlfV2xSWERsUGVadFBobFZGN01XSXNsQXAxczA4LXV2cW1Wd3dvWnJRQW5qeDliQ1ZZOEZxSFducU1YRE1wSTB1dWg3MFE5RFZQc01oTmRELXhSU1RiYldLODIxVExkNGNYS0tvSU52YXk1ci1OZ0E3NWtMenB0VHFKalZhNFNSQ3dtT2c?oc=5"
+    },
+    {
+        "title": "Plateau: Plateau Security Operatives currently Shooting at Fulani Communities, Burning Houses After Berom-Fulani Clash in Kafi-Habu - ZAgazola",
+        "type": "族群冲突/武装对抗",
+        "level": "high",
+        "date": "2026-12-04",
+        "lat": 9.4708,
+        "lng": 9.5595,
+        "location": "Plateau State",
+        "source": "Zagazola Defense",
+        "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNUjRvV2N0U3dQLVI5Y0ViODZYeXZHN3Zud3FLUm1FbHNkekhFd0RGTWJwcF91OGdiUk5sRWlSOUFRVjRuYmpfUjJTYnFsUzNsOHB6dFJRblAzMUFoSUlBTTFzbnBBWUF6TzN1d3pLSzVsMUUtRGc0Z0F6bm4tUFYwcEJvOEV5ZS1NWVhKWWgxbjFpMldjQXk5Zy1VMUdtTUpFeEduTU9pYXM2SnNJWnlYZXdRNkF1RXJweTQ0SW9odWNYQ29MbURLc3Q0Wnc2UDJ1M3A2cnRUaUFod1JmSW5KcVhSX3JCMlFuUTBDRmlMMUYweXBUWkxlNHM4Xy1fQlJQS3p6dw?oc=5"
+    },
+    {
+        "title": "Three Injured as Farmers, Herders Clash Over Harvested Rice Farm in Plateau - ZAgazola",
+        "type": "族群冲突/武装对抗",
+        "level": "high",
+        "date": "2026-12-04",
+        "lat": 9.56,
+        "lng": 9.4405,
+        "location": "Farm Area, Plateau State",
+        "source": "Zagazola Defense",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTVlEN1JESXd3Y29iUEJhdXdiQW1uRVVQeVV0RlZ3ZEN3aV81SGIyVVljWmFYZWN4QzNGN0VrTFRfQWYtX0RZRGtkWW5sbzFEeWsyZ2UydXI0QzVkbTQ4amVJcUh1MlFlejZvSHVpUFZDZFl6NjZxNXVueUl1V1hnMkZ6dnE4Z1JPSFUyWUUyQnBNU0VabHhCSG5TNGxNbW5wLXB0MVJfYjU2NFN6SnVtRTFYSXZ5bzllTjdn?oc=5"
+    },
+    {
+        "title": "Troops Arrest Suspected Boko Haram Informant, Logistics Supplier In Borno - Gistmania",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-04",
+        "lat": 11.7995,
+        "lng": 13.1485,
+        "location": "Supplier Area, Borno State",
+        "source": "Zagazola Defense",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsb1JvTi0xdVAwVk93SENiOHVhaUlpdU1ob1ZVWGtMUzZReGhmZFpaXy1uUHZzUUVOU29TQzg5MHktWXpvUnFtS19xdzY1RkR3bFRwd2pmb2tVSXlBOTQ0?oc=5"
     }
 ]
