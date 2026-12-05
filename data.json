@@ -2000,5 +2000,93 @@
         "location": "Nigeria (General Area)",
         "source": "Punch Metro",
         "url": "https://punchng.com/inec-deploys-tech-as-pvc-thieves-strike-again/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Troops arrest high-profile gunrunner, recover fabricated rifles in Plateau",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-05",
+        "lat": 9.5421,
+        "lng": 9.513,
+        "location": "Rifles Area, Plateau State",
+        "source": "Daily Post Nigeria",
+        "url": "https://dailypost.ng/2026/12/05/troops-arrest-high-profile-gunrunner-recover-fabricated-rifles-in-plateau/"
+    },
+    {
+        "title": "Bloodbath in Plateau as gunmen kill 30, burn 1,000 houses in coordinated attacks",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-05",
+        "lat": 9.5239,
+        "lng": 9.5432,
+        "location": "Bloodbath Area, Plateau State",
+        "source": "Daily Post Nigeria",
+        "url": "https://dailypost.ng/2026/12/05/bloodbath-in-plateau-as-gunmen-kill-over-30-burn-1000-houses-in-coordinated-attacks/"
+    },
+    {
+        "title": "Kidnapped provost rescued in Enugu",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-05",
+        "lat": 6.5494,
+        "lng": 7.4907,
+        "location": "Rescued Area, Enugu State",
+        "source": "Vanguard National",
+        "url": "https://www.vanguardngr.com/2026/12/kidnapped-provost-rescued-in-enugu/"
+    },
+    {
+        "title": "Security operatives rescue kidnapped provost in Enugu",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-05",
+        "lat": 6.4528,
+        "lng": 7.4876,
+        "location": "Provost Area, Enugu State",
+        "source": "Vanguard National",
+        "url": "https://www.vanguardngr.com/2026/12/security-operatives-rescue-kidnapped-provost-in-enugu/"
+    },
+    {
+        "title": "Plateau attack: Photos show victims as 30 killed, over 1,000 houses burnt",
+        "type": "突发涉安事件",
+        "level": "high",
+        "date": "2026-12-05",
+        "lat": 9.4418,
+        "lng": 9.5322,
+        "location": "Plateau State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/plateau-attack-photos-show-victims-as-30-killed-over-1000-houses-burnt/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Things to know about Oyo marriage counsellor arrested over husband’s death",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-05",
+        "lat": 7.952,
+        "lng": 3.955,
+        "location": "Oyo State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/things-to-know-about-oyo-marriage-counsellor-arrested-over-husbands-death/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Police Gun Down Bandit, Recover AK-47 Rifles in Sokoto",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-05",
+        "lat": 13.0986,
+        "lng": 5.2854,
+        "location": "Rifles Area, Sokoto State",
+        "source": "Daily Trust",
+        "url": "https://dailytrust.com/police-gun-down-bandit-recover-ak-47-rifles-in-sokoto/"
+    },
+    {
+        "title": "Troops Neutralise Terrorists, Recover Three AK-47 Rifles in Sokoto, Zamfara - PRNigeria News",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-05",
+        "lat": 10.0214,
+        "lng": 6.0017,
+        "location": "Niger State",
+        "source": "PRNigeria (Security)",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5lRHhHUk9LcHpmZEpTeWM0RFRITTJkUDVZNE1zWU0tS2NNSWJ1eWM5THh3TnB6TGZpWG56dUJWbWdSYUNSb3Y5eUhLRmx0Ym1UX2dBWHNaS3N2MVNFWXhZcmFFckhtYjBhOWZXeWlBZE1nRlU?oc=5"
     }
 ]
