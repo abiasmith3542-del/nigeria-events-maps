@@ -1901,5 +1901,104 @@
         "location": "Nigeria (General Area)",
         "source": "Premium Times",
         "url": "https://www.premiumtimesng.com/news/top-news/930403-reporters-diary-when-fij-journalist-ojukwu-collapsed-in-court.html"
+    },
+    {
+        "title": "Troops neutralise two terrorists, rescue man abandoned after ransom negotiation in Katsina",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-06",
+        "lat": 12.5553,
+        "lng": 7.6147,
+        "location": "Negotiation Area, Katsina State",
+        "source": "Daily Post Nigeria",
+        "url": "https://dailypost.ng/2026/12/06/troops-neutralise-two-terrorists-rescue-man-abandoned-after-ransom-negotiation-in-zamfara-katsina/"
+    },
+    {
+        "title": "Troops kill two terrorists, rescue abductee in Katsina",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-06",
+        "lat": 12.5437,
+        "lng": 7.6462,
+        "location": "Abductee Area, Katsina State",
+        "source": "Vanguard National",
+        "url": "https://www.vanguardngr.com/2026/12/troops-kill-two-terrorists-rescue-abductee-in-katsina/"
+    },
+    {
+        "title": "Police secure forfeiture of ex-accountant’s Lagos property, lexus",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-06",
+        "lat": 6.4858,
+        "lng": 3.4027,
+        "location": "Lagos State",
+        "source": "Vanguard National",
+        "url": "https://www.vanguardngr.com/2026/12/police-secure-forfeiture-of-ex-accountants-lagos-property-lexus/"
+    },
+    {
+        "title": "Viral video of policemen sparks debate as Force PRO orders probe",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-06",
+        "lat": 8.971,
+        "lng": 7.4441,
+        "location": "Nigeria (General Area)",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/viral-video-of-policemen-sparks-debate-as-force-pro-orders-probe/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Troops Sustain Onslaught, Kill 2 Terrorists, Rescue Victim, Destroy Hideouts In Zamfara, Katsina",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-06",
+        "lat": 12.4766,
+        "lng": 7.5682,
+        "location": "Katsina State",
+        "source": "Leadership News",
+        "url": "https://leadership.ng/troops-sustain-onslaught-kill-2-terrorists-rescue-victim-destroy-hideouts-in-zamfara-katsina/"
+    },
+    {
+        "title": "Army GOC Nnebeife Tasks Troops on Tackling Insecurity in Taraba - PRNigeria News",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-06",
+        "lat": 10.0174,
+        "lng": 6.0217,
+        "location": "Niger State",
+        "source": "PRNigeria (Security)",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBnYkVrc21nU0ZyU3Fab3MteUJmNnRQTlY2VjlERjNrNjBFWFRwM0g3UzlWdDhuc3cwVUx6X0JfXzBVaU8xYkpkQklrcVZvZVpNMkFSYzZPQVJId2FYVmVOVE04djdkMmtGVVI2ODBNam5KQQ?oc=5"
+    },
+    {
+        "title": "OPEP Troops Arrest Two suspects with Military Kits in Plateau - ZAgazola",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-06",
+        "lat": 9.4927,
+        "lng": 9.4965,
+        "location": "Kits Area, Plateau State",
+        "source": "Zagazola Defense",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeU02Q0M4Z3l6ZENJZUJOSVRTZTRncF9tLTNOTjREMGVwMnZQbnN1SFV5ckFaa0dveVM3bUpyVVFFY0UtU001Wk9mWUhweThpbU82SnB4REZZNEhnQmZXSmw3Mjk0UVd5U1VMYkRGMzhVWWFqMFdBVEVONlZTUjg4aEJ5aENzNXpiZ19rLWhVWTlqMVQzWWozN0duM0JmSzlHVzBoR1lkQ3ZPZw?oc=5"
+    },
+    {
+        "title": "Troops Destroy Terrorist Hideouts in Kaduna, Recover Rifle, Ammunition and 130 Livestock - ZAgazola",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-06",
+        "lat": 10.4929,
+        "lng": 7.4979,
+        "location": "Hideouts Area, Kaduna State",
+        "source": "Zagazola Defense",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNV3Nyb0kzeWRQdjkxeVMxVDNPTDdaQnQ0dHZoMjJLa0RrMkhmMlJkNDNDNEhqNXl0UUctcFdzMmdKYXVuNHd2WHhpbC1jRVJvUVpqUzI3SXhjWDByYXZITmRrQ1RuZkVDWTFkcUhrTmNTdmhwcmJKZXFLcE03VDRpeThTT1JmMV8tUHZTNnh0YTZVT2daNzU2T0hZZ1JNSHpiMzhJSHJwT0VlTFNNVnJMQkwtSjA2RTVFcVJmZXZ5MjNmMU0yVWNBM1hySQ?oc=5"
+    },
+    {
+        "title": "OPEP Troops Arrest Three Suspected Drug Peddlers in Plateau - zagazola.org",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-06",
+        "lat": 9.4596,
+        "lng": 9.458,
+        "location": "Peddlers Area, Plateau State",
+        "source": "Zagazola Defense",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOREk0ZXJfbXcxWkJkVFFlb0JnS0NmdnZSMVB5VkhKVWFrQTEzZjY5VUlna3JjV0trODlSam1qVlhieTZydFpIRTdHSHRLWjRDd3V5M0ZCMnJ6bWxEX0NESHF6Vy1pUENjVlpFRDFVUEpxMTV2bmJvbzIzS1N0NE1GdTlRRFpJREpyYWFmNVBES1Jrb1JQeFdRMEROaDg5aE1TTXl4UkF0Rk9aUQ?oc=5"
     }
 ]
