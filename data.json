@@ -1846,5 +1846,60 @@
         "location": "Plateau State",
         "source": "Punch Metro",
         "url": "https://punchng.com/plateau-bloodbath-survivors-recount-horror-as-youths-report-62-killed/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Police confirm killing of APGA chieftain in Ebonyi",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-06",
+        "lat": 6.2836,
+        "lng": 7.9806,
+        "location": "Chieftain Area, Ebonyi State",
+        "source": "Vanguard National",
+        "url": "https://www.vanguardngr.com/2026/12/police-confirm-killing-of-apga-chieftain-in-ebonyi/"
+    },
+    {
+        "title": "Issues as controversy trails alleged disappearance of Abia missing nurse from police station",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-06",
+        "lat": 5.456,
+        "lng": 7.4712,
+        "location": "Abia State",
+        "source": "Vanguard National",
+        "url": "https://www.vanguardngr.com/2026/12/abia-missing-nurse-controversy-trails-alleged-disappearance-from-police-station/"
+    },
+    {
+        "title": "Kano gov orders probe into 12-year-old killed by stray bullet",
+        "type": "突发涉安事件",
+        "level": "high",
+        "date": "2026-12-06",
+        "lat": 11.9712,
+        "lng": 8.5334,
+        "location": "Kano State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/kano-gov-orders-probe-into-12-year-old-killed-by-stray-bullet/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Kano gov mourns vigilante commander, scholarship board official",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-06",
+        "lat": 12.0555,
+        "lng": 8.5514,
+        "location": "Kano State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/kano-gov-mourns-vigilante-commander-scholarship-board-official/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "REPORTER’S DIARY: When FIJ journalist Ojukwu collapsed in court",
+        "type": "突发涉安事件",
+        "level": "low",
+        "date": "2026-12-06",
+        "lat": 9.0523,
+        "lng": 7.5627,
+        "location": "Nigeria (General Area)",
+        "source": "Premium Times",
+        "url": "https://www.premiumtimesng.com/news/top-news/930403-reporters-diary-when-fij-journalist-ojukwu-collapsed-in-court.html"
     }
 ]
