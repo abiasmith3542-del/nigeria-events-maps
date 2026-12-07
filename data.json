@@ -1,247 +1,5 @@
 [
     {
-        "title": "Interlawa, Benin Arsenal clash at Onikan",
-        "type": "族群冲突/武装对抗",
-        "level": "high",
-        "date": "2026-11-29",
-        "lat": 9.0927,
-        "lng": 7.5775,
-        "location": "Nigeria (General Area)",
-        "source": "Punch Metro",
-        "url": "https://punchng.com/interlawa-benin-arsenal-clash-at-onikan/?utm_source=rss.punchng.com&utm_medium=web"
-    },
-    {
-        "title": "Kwara family seeks abducted daughter’s rescue",
-        "type": "恐怖分子/土匪袭击",
-        "level": "high",
-        "date": "2026-11-29",
-        "lat": 8.453,
-        "lng": 4.5657,
-        "location": "Kwara State",
-        "source": "Punch Metro",
-        "url": "https://punchng.com/kwara-family-seeks-abducted-daughters-rescue/?utm_source=rss.punchng.com&utm_medium=web"
-    },
-    {
-        "title": "How late Lagos senator collapsed during APC campaign",
-        "type": "突发涉安事件",
-        "level": "low",
-        "date": "2026-11-29",
-        "lat": 6.5701,
-        "lng": 3.4117,
-        "location": "Lagos State",
-        "source": "Punch Metro",
-        "url": "https://punchng.com/how-late-lagos-senator-collapsed-during-apc-campaign/?utm_source=rss.punchng.com&utm_medium=web"
-    },
-    {
-        "title": "State police races against time amid fears",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-11-29",
-        "lat": 8.9689,
-        "lng": 7.4405,
-        "location": "Nigeria (General Area)",
-        "source": "Punch Metro",
-        "url": "https://punchng.com/state-police-races-against-time-amid-fears/?utm_source=rss.punchng.com&utm_medium=web"
-    },
-    {
-        "title": "How Anambra youths stole 1910 royal crown from palace – Resident",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-11-29",
-        "lat": 6.1491,
-        "lng": 6.9413,
-        "location": "Anambra State",
-        "source": "Punch Metro",
-        "url": "https://punchng.com/how-anambra-youths-stole-1910-royal-crown-from-palace-resident/?utm_source=rss.punchng.com&utm_medium=web"
-    },
-    {
-        "title": "Police to prosecute woman for attempted suicide in Abuja",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-11-29",
-        "lat": 9.1149,
-        "lng": 7.4989,
-        "location": "Suicide Area, Abuja (FCT)",
-        "source": "Vanguard National",
-        "url": "https://www.vanguardngr.com/2026/11/police-to-prosecute-woman-for-attempted-suicide-in-abuja/"
-    },
-    {
-        "title": "Police rescue woman after suicide attempt in Abuja hotel",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-11-29",
-        "lat": 9.0081,
-        "lng": 7.4731,
-        "location": "Attempt Area, Abuja (FCT)",
-        "source": "Punch Metro",
-        "url": "https://punchng.com/police-rescue-woman-after-suicide-attempt-in-abuja-hotel/?utm_source=rss.punchng.com&utm_medium=web"
-    },
-    {
-        "title": "Delta rally killing: Police arrest four",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-11-29",
-        "lat": 5.5573,
-        "lng": 6.05,
-        "location": "Delta State",
-        "source": "Punch Metro",
-        "url": "https://punchng.com/delta-rally-killing-police-arrest-four/?utm_source=rss.punchng.com&utm_medium=web"
-    },
-    {
-        "title": "Imo policeman allegedly sells filmmaker’s car",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-11-29",
-        "lat": 5.4474,
-        "lng": 6.9736,
-        "location": "Imo State",
-        "source": "Punch Metro",
-        "url": "https://punchng.com/imo-policeman-allegedly-sells-filmmakers-car/?utm_source=rss.punchng.com&utm_medium=web"
-    },
-    {
-        "title": "Iheanacho, Orban strike to top Golden Boot charts",
-        "type": "突发涉安事件",
-        "level": "low",
-        "date": "2026-11-29",
-        "lat": 9.0164,
-        "lng": 7.4287,
-        "location": "Nigeria (General Area)",
-        "source": "Punch Metro",
-        "url": "https://punchng.com/iheanacho-orban-strike-to-top-golden-boot-charts/?utm_source=rss.punchng.com&utm_medium=web"
-    },
-    {
-        "title": "2027 Politics Watch: From INEC’s 453-polling-unit discrepancy to Delta arrests, Shettima – ADC clash",
-        "type": "族群冲突/武装对抗",
-        "level": "high",
-        "date": "2026-11-29",
-        "lat": 5.5443,
-        "lng": 6.0517,
-        "location": "Delta State",
-        "source": "Premium Times",
-        "url": "https://www.premiumtimesng.com/news/top-news/928745-2027-politics-watch-from-inecs-453-polling-unit-discrepancy-to-delta-arrests-shettima-adc-clash.html"
-    },
-    {
-        "title": "Edo NDC loses ward leader in fatal truck accident",
-        "type": "突发涉安事件",
-        "level": "high",
-        "date": "2026-11-29",
-        "lat": 6.4806,
-        "lng": 6.0067,
-        "location": "Edo State",
-        "source": "Punch Metro",
-        "url": "https://punchng.com/edo-ndc-loses-ward-leader-in-fatal-truck-accident/?utm_source=rss.punchng.com&utm_medium=web"
-    },
-    {
-        "title": "Police arrest three with fake naira, dollars, euros in Lagos",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-11-29",
-        "lat": 6.4869,
-        "lng": 3.4356,
-        "location": "Euros Area, Lagos State",
-        "source": "Punch Metro",
-        "url": "https://punchng.com/police-arrest-three-with-fake-naira-dollars-euros-in-lagos/?utm_source=rss.punchng.com&utm_medium=web"
-    },
-    {
-        "title": "VIDEO: Police arrest man for defiling 10-year-old daughter in Delta",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-11-29",
-        "lat": 5.4705,
-        "lng": 5.977,
-        "location": "Daughter Area, Delta State",
-        "source": "Punch Metro",
-        "url": "https://punchng.com/video-police-arrest-man-for-defiling-10-year-old-daughter-in-delta/?utm_source=rss.punchng.com&utm_medium=web"
-    },
-    {
-        "title": "10-year-old girl killed as fire guts building in Kwara",
-        "type": "突发涉安事件",
-        "level": "high",
-        "date": "2026-11-29",
-        "lat": 8.5445,
-        "lng": 4.5427,
-        "location": "Building Area, Kwara State",
-        "source": "Daily Trust",
-        "url": "https://dailytrust.com/10-year-old-girl-killed-as-fire-guts-building-in-kwara/"
-    },
-    {
-        "title": "Two Boko Haram Fighters Surrender to Troops in Bama, Borno - zagazola.org",
-        "type": "恐怖分子/土匪袭击",
-        "level": "high",
-        "date": "2026-11-29",
-        "lat": 11.8733,
-        "lng": 13.1331,
-        "location": "Borno State",
-        "source": "Zagazola Defense",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTkl4T1k4YVA3QmRJZGhWVnlRMjhKakZ4UGVERkxnYThxd252UFBRZFJQazVGX2Z1c3hqWFIxZGQ3LUlrRkVqWVl2ZnJGV2RFTVdVZUsyXzc2SU5yY0stZmlscnlyOVFXaHl6MHdvaVptQ2pMVzRxRE5DNWdkbGNwQ1dJaVAwSWwyc3BXMzVxSGY0ZVZOQ0pkRXloaEhVLU5MSkNaQQ?oc=5"
-    },
-    {
-        "title": "Troops Arrest Two Suspected ISWAP Collaborators, Recover Drone and Supplies in Borno - zagazola.org",
-        "type": "突发涉安事件",
-        "level": "high",
-        "date": "2026-11-29",
-        "lat": 11.8243,
-        "lng": 13.1952,
-        "location": "Supplies Area, Borno State",
-        "source": "Zagazola Defense",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPXzhHYlczcjBrMmpmSmRoc0poVTRKYlEtT250WXFEVTZnLWE1THBVZXd6Zkszb2FobTQycFlwNWdmTEhPS1cwbmpydmJONmZfZHB5UEl2YzdFMTZSSTNKcnNDQnlSZW9IY1Z5OHotSk52VEpTR2dZZ1lUTlBTRjlHdnNyM2ktbW1ieEdSQ01OdlpNS0F1NUVyMFQ4RFpTNXE1TEdEdVJyYmhhT29UUTVBWTF3WVFvS1lLR29NVi1GTkNyQnJqZXFR?oc=5"
-    },
-    {
-        "title": "Troops Raid Suspected Drug Den in Adamawa, Arrest Peddler - ZAgazola",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-11-29",
-        "lat": 9.3521,
-        "lng": 12.5399,
-        "location": "Adamawa State",
-        "source": "Zagazola Defense",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcTMxZ1hvVEppUkpHa19qLUVhNUt2QVJBWjRRUFo1UXF5SEw4aVIzOGVIYVFWRkFIYjNKQmdMRkgwY0hUdzdGOWlRMktSbnJUems4VVdUWU1uY3NFNWUxUDUxMVBRUllBVlVvTFVMM2dMMVZ5aTBKQ2YwU0hrWm9uQndaWi00TnVjSGxlb3JSUlJ5LVJKNkdmT05naEdEVU9kR25v?oc=5"
-    },
-    {
-        "title": "Troops Rescue Woman and Two-Year-Old Son from Captivity in Borno - zagazola.org",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-11-29",
-        "lat": 11.8267,
-        "lng": 13.118,
-        "location": "Captivity Area, Borno State",
-        "source": "Zagazola Defense",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVWxZUENsU0thN3EtZW5PUUwwX09jeWRPQlF3R0x1MFlEdG5NbUlLcUYtNVF6UDh5M0ZQeFpDb2kzR0lJOHZEWXVLakI1bUptRXlCa3dMRVU4NUNWWlI2WGRZVTZrUUFFaUhRbTdFbmo1SkdydmF3X1FYOTBYcjRsUng4S0tpZXpQSlhSRGZFbmlyZHRUVzVEMHpKVk4xN0U1SVBvcUZST1ptNW1wUEE?oc=5"
-    },
-    {
-        "title": "Gunmen kill police inspector, cart away AK-47 in Jigawa",
-        "type": "恐怖分子/土匪袭击",
-        "level": "medium",
-        "date": "2026-11-29",
-        "lat": 11.9794,
-        "lng": 9.7508,
-        "location": "Jigawa State",
-        "source": "Vanguard National",
-        "url": "https://www.vanguardngr.com/2026/11/gunmen-kill-police-inspector-cart-away-ak-47-in-jigawa/"
-    },
-    {
-        "title": "Troops rescue five kidnap victims, destroy terrorists’ camps in Katsina, Zamfara",
-        "type": "恐怖分子/土匪袭击",
-        "level": "high",
-        "date": "2026-11-29",
-        "lat": 12.4971,
-        "lng": 7.567,
-        "location": "Camps Area, Katsina State",
-        "source": "Vanguard National",
-        "url": "https://www.vanguardngr.com/2026/11/troops-rescue-five-kidnap-victims-destroy-terrorists-camps-in-katsina-zamfara/"
-    },
-    {
-        "title": "Three Fulani Shot in Suspected Berom Militia Targeted Attack in Heipang, Plateau - ZAgazola",
-        "type": "恐怖分子/土匪袭击",
-        "level": "high",
-        "date": "2026-11-29",
-        "lat": 9.484,
-        "lng": 9.5496,
-        "location": "Plateau State",
-        "source": "Zagazola Defense",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUlB1X1A0QkV3RXZJcVNfeHpNdTZXaXBwVHhjQlFtVUVTX2drZmtERDhKLXN2T2ZIUjJoQzN1ZG1NWkhPUVFrTE0zRGVpak1sTU1NeVRfMzRQU1paNGtVNHZTMTdyZF9LM1JoMlRmZDFSOERldHh1b2VZQnhJOXVtS2V4Nk51RHY5R2FGenM5RU1SeVBRWmE1dmRRMzlFTkJoSmVYVDh1TmJNSXBJRVVTeVQ5RmMxSW9VM2N4bHkxT0pvQQ?oc=5"
-    },
-    {
         "title": "Ndume mourns soldiers, civilians killed in Borno Boko Haram ambush",
         "type": "恐怖分子/土匪袭击",
         "level": "high",
@@ -262,28 +20,6 @@
         "location": "Nigeria (General Area)",
         "source": "Punch Metro",
         "url": "https://punchng.com/troops-rescue-five-kidnap-victims-destroy-terrorists-camps-2/?utm_source=rss.punchng.com&utm_medium=web"
-    },
-    {
-        "title": "Kano Woman Found Dead In Home, Baby Tied To Her Breast",
-        "type": "突发涉安事件",
-        "level": "high",
-        "date": "2026-11-29",
-        "lat": 12.0406,
-        "lng": 8.6081,
-        "location": "Kano State",
-        "source": "Leadership News",
-        "url": "https://leadership.ng/kano-woman-found-dead-in-home-baby-tied-to-her-breast/"
-    },
-    {
-        "title": "Troops Rescue 5 Abducted Passengers In Katsina, Destroy Terrorist Camps In Zamfara",
-        "type": "恐怖分子/土匪袭击",
-        "level": "high",
-        "date": "2026-11-29",
-        "lat": 12.5404,
-        "lng": 7.5543,
-        "location": "Passengers Area, Katsina State",
-        "source": "Leadership News",
-        "url": "https://leadership.ng/troops-rescue-5-abducted-passengers-in-katsina-destroy-terrorist-camps-in-zamfara/"
     },
     {
         "title": "States to fund state police, federal government to provide initial support – Presidential aide",
@@ -548,28 +284,6 @@
         "location": "Arms Area, Abia State",
         "source": "PRNigeria (Security)",
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE56S0FQTVpfcXkxUHJiRmNvWjJhbGJScmQ1QklPNE1fVE1UcDMwWEZLVzVDUXI1SWVDTHBKdXpmY1FsQnZEdEhUc2tDYU9DaU1SbUNva2lQOVF2R3lqMnMzSV9rcGxmbzk0bG9zNXQxOA?oc=5"
-    },
-    {
-        "title": "Police Nab 3 Suspects with Fake Foreign Currencies in Lagos - PRNigeria News",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-11-29",
-        "lat": 6.5454,
-        "lng": 3.3721,
-        "location": "Currencies Area, Lagos State",
-        "source": "PRNigeria (Security)",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwUnhOX0NyZU9CeWpyaEhQdmNEZTBsM0UzS3U3RjVySU1oQWVaN0h3YmFnY2s4T200M3l2aVdkMWdhUnJOSnplaDlRT1BtYmVyMi04WENuQTI3Y3ZtcTJkbG43SHJwbHJ5VWc?oc=5"
-    },
-    {
-        "title": "Borno: Two B’Haram Fighters, 7 Women, 12 Children Surrender to Troops in Bama - PRNigeria News",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-11-29",
-        "lat": 11.7798,
-        "lng": 13.1595,
-        "location": "Borno State",
-        "source": "PRNigeria (Security)",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5WTnhDMU5JV3YzNzNmX3J1TkIwcnB5VmtWbk1tOWljaGRteVlUQmJnenRBMEF4Wkxvc251cXUza2g0SVVlM2F4NTk1YTcxaXJZWlJPODBQQ3kzcjNaQ0ZfTTZaTFJrZjRqd1E?oc=5"
     },
     {
         "title": "Military neutralises over 203 terrorists, rescues 368 kidnap victims in November",
@@ -2000,5 +1714,71 @@
         "location": "Peddlers Area, Plateau State",
         "source": "Zagazola Defense",
         "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOREk0ZXJfbXcxWkJkVFFlb0JnS0NmdnZSMVB5VkhKVWFrQTEzZjY5VUlna3JjV0trODlSam1qVlhieTZydFpIRTdHSHRLWjRDd3V5M0ZCMnJ6bWxEX0NESHF6Vy1pUENjVlpFRDFVUEpxMTV2bmJvbzIzS1N0NE1GdTlRRFpJREpyYWFmNVBES1Jrb1JQeFdRMEROaDg5aE1TTXl4UkF0Rk9aUQ?oc=5"
+    },
+    {
+        "title": "Fintiri mourns as fresh attacks in Adamawa claim seven lives",
+        "type": "突发涉安事件",
+        "level": "high",
+        "date": "2026-12-06",
+        "lat": 9.2789,
+        "lng": 12.551,
+        "location": "Attacks Area, Adamawa State",
+        "source": "Daily Post Nigeria",
+        "url": "https://dailypost.ng/2026/12/06/fintiri-mourns-as-fresh-attacks-in-adamawa-claim-7-lives/"
+    },
+    {
+        "title": "Troops kill two terrorists, rescue father of five abducted children",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-07",
+        "lat": 9.1011,
+        "lng": 7.5169,
+        "location": "Nigeria (General Area)",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/troops-kill-two-terrorists-rescue-father-of-five-abducted-children/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Seven killed, six injured in Nasarawa road crash",
+        "type": "突发涉安事件",
+        "level": "high",
+        "date": "2026-12-07",
+        "lat": 8.514,
+        "lng": 8.1626,
+        "location": "Injured Area, Nasarawa State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/seven-killed-six-injured-in-nasarawa-road-crash/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Troops Rescue Man Attacked by Terrorists Over Incomplete Ransom Payment in Katsina - ZAgazola",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-06",
+        "lat": 12.4942,
+        "lng": 7.5582,
+        "location": "Payment Area, Katsina State",
+        "source": "Zagazola Defense",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOenl1WFVxMWpLaGxCOVZjRFRrY2pGUGMxLVA4TTdsalNsQjVBSkNPWlFfb1NUVU1Na0w4aFhWLUt0ZVpyZ0xwdVVzNkdGR2s2R1VxU09tTHAwZ2xaZDZNTHN3YVdmN3JXbjQ2ay1rc19hd3NXaVFQXzhfNG1ramFHVXBraml3dnZOcm1Kd2EtOFJQeGJvRl9BVWFGcjhfOVoxc3BQcGFLSHlOc3E5UUFnXzU3LXRIRG5IcGV3ekNiMUtpUER4SEE?oc=5"
+    },
+    {
+        "title": "Troops Repel Terrorists in Two Separate Encounters in Katsina, Recover Motorcycles - zagazola.org",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-06",
+        "lat": 12.572,
+        "lng": 7.5892,
+        "location": "Encounters Area, Katsina State",
+        "source": "Zagazola Defense",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPc1o1ZGJmQkozQWFuY215eFo0NnRCS0ZRRF83ampTajVucmZ6UmN2WDdVbzAtV1pnRUlWb1N1SDFKUDhya2dCUElfTUc5U2JJd2VOeVJhTjBvaVhhYTRiZ0lpWXZmRFVUOXlOZl9RVkFwV0lpWE9PanFBNk5kN1pPN1JaU2IwRjdlNVJyUDhQNTJJUHU1eEd0WjYtX09nR1dKaGJMWVlnRXdqOUswVk91LWVtVEF6UXJoZUd1aFl3NE51LW9F?oc=5"
+    },
+    {
+        "title": "Troops Intercept Illegal Refined Products, Discover 2,820 Litres of Suspected AGO in Delta, Rivers - ZAgazola",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-06",
+        "lat": 5.5503,
+        "lng": 6.027,
+        "location": "Delta State",
+        "source": "Zagazola Defense",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORHFtTmFMRklFSS0ySUNqZm8xTUVnTmROS3pYTnQxTm9Id3RCVTRqLWxKeXRjdjdmdndZTnljWEE2aGozQl9CWnkzVkk0eXRRczRkWFlGdWdKeF9naE44VHJ3amVBcERoX0swbW1HZk9fZWJqNzhPd0xMbVRTMUtJUlowNm5ZdmowZGhsWFhOV2RDa1E5dDRLdUtQbUJhRVpHRHIyM3hzUWNzc0twNDdKUGs2SWREamowZ2F2Q1VNTVZBREhHb0lzYUFzV2NEb0hEZmRsdXpzbHU?oc=5"
     }
 ]
