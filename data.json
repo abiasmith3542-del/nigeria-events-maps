@@ -2099,5 +2099,82 @@
         "location": "Abuja (FCT)",
         "source": "Daily Trust",
         "url": "https://dailytrust.com/abuja-residents-raise-alarm-over-cable-vandalism/"
+    },
+    {
+        "title": "State police: Tinubu now architect of modern Nigeria - Presidential aide",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-08",
+        "lat": 9.9783,
+        "lng": 5.9838,
+        "location": "Niger State",
+        "source": "Daily Post Nigeria",
+        "url": "https://dailypost.ng/2026/12/08/state-police-tinubu-now-architect-of-modern-nigeria-presidential-aide/"
+    },
+    {
+        "title": "PDP supporters demand probe into attack on Kogi meeting",
+        "type": "突发涉安事件",
+        "level": "high",
+        "date": "2026-12-08",
+        "lat": 7.8429,
+        "lng": 6.7239,
+        "location": "Kogi State",
+        "source": "Vanguard National",
+        "url": "https://www.vanguardngr.com/2026/12/pdp-supporters-demand-probe-into-attack-on-kogi-meeting/"
+    },
+    {
+        "title": "Police arrest six over defilement of minors in Nasarawa",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-08",
+        "lat": 8.4854,
+        "lng": 8.1092,
+        "location": "Minors Area, Nasarawa State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/police-arrest-six-over-defilement-of-minors-in-nasarawa-2/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "2027: Gunmen attack NDC senatorial candidate in Ebonyi",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-08",
+        "lat": 6.2121,
+        "lng": 7.9934,
+        "location": "Candidate Area, Ebonyi State",
+        "source": "Premium Times",
+        "url": "https://www.premiumtimesng.com/news/top-news/931046-2027-gunmen-attack-ndc-senatorial-candidate-in-ebonyi.html"
+    },
+    {
+        "title": "Bandits kill two, abduct villagers in Sokoto",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-08",
+        "lat": 13.052,
+        "lng": 5.2241,
+        "location": "Villagers Area, Sokoto State",
+        "source": "Daily Trust",
+        "url": "https://dailytrust.com/bandits-kill-two-abduct-villagers-in-sokoto/"
+    },
+    {
+        "title": "Troops repel ISWAP attack, kill 4 fighters in Borno",
+        "type": "突发涉安事件",
+        "level": "high",
+        "date": "2026-12-08",
+        "lat": 11.7983,
+        "lng": 13.094,
+        "location": "Fighters Area, Borno State",
+        "source": "Daily Trust",
+        "url": "https://dailytrust.com/troops-repel-iswap-attack-kill-4-fighters-in-borno/"
+    },
+    {
+        "title": "Nigeria ends Ebola outbreak after stopping further transmission - WHO | Regional Office for Africa",
+        "type": "突发公共卫生疫情",
+        "level": "low",
+        "date": "2026-12-08",
+        "lat": 9.9594,
+        "lng": 6.0399,
+        "location": "Niger State",
+        "source": "WHO Africa Outbreaks",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTk80bW4yWUYyZnk2QUVTbXZBUl90eV9QaW9CeWs4UU82VmRjaTFuQkwzcjItdXlpZlFPdFI2R3MzS3pXV2Z4YWNMZ29VcjVVQkhCMEVBVW85M2FIWUlDUFdZM1dEX3hnR0RteGtuQTM2RWwyRFJfVGxWMlpuNE9tN2sxSGZsTTVQa0g1Z2dKQ2ZpemYxdUJmcEtxbmgxSVdKQTlXWGJsT1lfLWw5SW5oYQ?oc=5"
     }
 ]
