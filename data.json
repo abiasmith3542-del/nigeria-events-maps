@@ -1,181 +1,5 @@
 [
     {
-        "title": "Ndume mourns soldiers, civilians killed in Borno Boko Haram ambush",
-        "type": "恐怖分子/土匪袭击",
-        "level": "high",
-        "date": "2026-11-30",
-        "lat": 11.8494,
-        "lng": 13.0981,
-        "location": "Killed Area, Borno State",
-        "source": "Vanguard National",
-        "url": "https://www.vanguardngr.com/2026/11/ndume-mourns-soldiers-civilians-killed-in-borno-boko-haram-ambush/"
-    },
-    {
-        "title": "Troops rescue five kidnap victims, destroy terrorists’ camps",
-        "type": "恐怖分子/土匪袭击",
-        "level": "high",
-        "date": "2026-11-30",
-        "lat": 9.1266,
-        "lng": 7.4149,
-        "location": "Nigeria (General Area)",
-        "source": "Punch Metro",
-        "url": "https://punchng.com/troops-rescue-five-kidnap-victims-destroy-terrorists-camps-2/?utm_source=rss.punchng.com&utm_medium=web"
-    },
-    {
-        "title": "States to fund state police, federal government to provide initial support – Presidential aide",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-11-30",
-        "lat": 9.0527,
-        "lng": 7.5503,
-        "location": "Nigeria (General Area)",
-        "source": "Daily Post Nigeria",
-        "url": "https://dailypost.ng/2026/11/30/states-to-fund-state-police-federal-government-to-provide-initial-support-presidential-aide/"
-    },
-    {
-        "title": "Delta govt relaxes curfew in Ughelli North, now 10pm to 6am",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-11-30",
-        "lat": 5.4638,
-        "lng": 5.978,
-        "location": "Delta State",
-        "source": "Daily Post Nigeria",
-        "url": "https://dailypost.ng/2026/11/30/delta-govt-relaxes-curfew-in-ughelli-north-now-10pm-to-6am/"
-    },
-    {
-        "title": "US delivers fresh war weapons to Nigeria",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-11-30",
-        "lat": 10.04,
-        "lng": 5.9546,
-        "location": "Niger State",
-        "source": "Daily Post Nigeria",
-        "url": "https://dailypost.ng/2026/11/30/breaking-us-delivers-fresh-war-weapons-to-nigeria/"
-    },
-    {
-        "title": "Troops not targeting innocent residents in Abia - Army",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-11-30",
-        "lat": 5.439,
-        "lng": 7.4659,
-        "location": "Residents Area, Abia State",
-        "source": "Daily Post Nigeria",
-        "url": "https://dailypost.ng/2026/11/30/troops-not-targeting-innocent-residents-in-abia-army/"
-    },
-    {
-        "title": "Cross River police arrest 443 suspects, secure 176 convictions in 90 days",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-11-30",
-        "lat": 5.7157,
-        "lng": 8.5417,
-        "location": "Cross River State",
-        "source": "Vanguard National",
-        "url": "https://www.vanguardngr.com/2026/11/cross-river-police-arrest-443-suspects-secure-176-convictions-in-90-days/"
-    },
-    {
-        "title": "Gunmen kill Rivers APC chieftain, police begin probe",
-        "type": "恐怖分子/土匪袭击",
-        "level": "medium",
-        "date": "2026-11-30",
-        "lat": 4.7831,
-        "lng": 6.7873,
-        "location": "Rivers State",
-        "source": "Punch Metro",
-        "url": "https://punchng.com/gunmen-kill-rivers-apc-chieftain-police-begin-probe/?utm_source=rss.punchng.com&utm_medium=web"
-    },
-    {
-        "title": "Two soldiers shot dead in Abia as army launches manhunt, blames IPOB",
-        "type": "恐怖分子/土匪袭击",
-        "level": "high",
-        "date": "2026-11-30",
-        "lat": 5.4102,
-        "lng": 7.5113,
-        "location": "Dead Area, Abia State",
-        "source": "Premium Times",
-        "url": "https://www.premiumtimesng.com/news/top-news/929041-two-soldiers-shot-dead-in-abia-as-army-launches-manhunt-blames-ipob.html"
-    },
-    {
-        "title": "12 killed, nine injured in Plateau road crash",
-        "type": "突发涉安事件",
-        "level": "high",
-        "date": "2026-11-30",
-        "lat": 9.5116,
-        "lng": 9.4452,
-        "location": "Injured Area, Plateau State",
-        "source": "Premium Times",
-        "url": "https://www.premiumtimesng.com/news/top-news/928988-12-killed-nine-injured-in-plateau-road-crash.html"
-    },
-    {
-        "title": "One soldier killed, another injured in an attack at Ebonyi quarry",
-        "type": "突发涉安事件",
-        "level": "high",
-        "date": "2026-11-30",
-        "lat": 6.2757,
-        "lng": 7.9967,
-        "location": "Ebonyi State",
-        "source": "Premium Times",
-        "url": "https://www.premiumtimesng.com/news/headlines/928983-one-soldier-killed-another-injured-in-an-attack-at-ebonyi-quarry.html"
-    },
-    {
-        "title": "Gunmen Kill APC Chieftain In Rivers",
-        "type": "恐怖分子/土匪袭击",
-        "level": "medium",
-        "date": "2026-11-30",
-        "lat": 4.8013,
-        "lng": 6.8784,
-        "location": "Chieftain Area, Rivers State",
-        "source": "Leadership News",
-        "url": "https://leadership.ng/gunmen-kill-apc-chieftain-in-rivers/"
-    },
-    {
-        "title": "Police Inspector Shot Dead in Jigawa",
-        "type": "恐怖分子/土匪袭击",
-        "level": "high",
-        "date": "2026-11-30",
-        "lat": 12.0085,
-        "lng": 9.7311,
-        "location": "Dead Area, Jigawa State",
-        "source": "Daily Trust",
-        "url": "https://dailytrust.com/police-inspector-shot-dead-in-jigawa/"
-    },
-    {
-        "title": "Police arrest 149 suspects, recover 20 cattle in Kano",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-11-30",
-        "lat": 11.9693,
-        "lng": 8.575,
-        "location": "Cattle Area, Kano State",
-        "source": "Daily Trust",
-        "url": "https://dailytrust.com/police-arrest-149-suspects-recover-20-cattle-in-kano/"
-    },
-    {
-        "title": "Campaign DG shot dead in Rivers ",
-        "type": "恐怖分子/土匪袭击",
-        "level": "high",
-        "date": "2026-11-30",
-        "lat": 4.7896,
-        "lng": 6.8391,
-        "location": "Dead Area, Rivers State",
-        "source": "Daily Trust",
-        "url": "https://dailytrust.com/campaign-dg-shot-dead-in-rivers/"
-    },
-    {
-        "title": "Fulani Man killed in unprovoked attack by Berom militia Buried in Bokkos as Tensions Persist in Plateau - ZAgazola",
-        "type": "突发涉安事件",
-        "level": "high",
-        "date": "2026-11-30",
-        "lat": 9.4711,
-        "lng": 9.4642,
-        "location": "Persist Area, Plateau State",
-        "source": "Zagazola Defense",
-        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPU0taV2Y5Ul9ZZ3JOU0FLRDl4Xy02YjAtN0V0M3pJQmlFRUNrcmt4QUFfMGRiVlBQbE9sekl3THJ6Y3djalkyNU1JQk42RVFTc2JtUGlPSWtxUjJwaTRYWEZwMDNUb0FOMUR4eHhnd0VqWmNBNUJWQmJKb3RDbjhMRTJzVTJRNjVEa0xObkNPc2F3clZkUXVObjhscUdjbVJKSld2V1dLdkVzd0luclROdGxYOHlMUmhHcnU2U2Z2SUR5RjB6Y2Z1NGNxTC1Pb1hfRVdPUENKUjhFTUtHTkh5bVZB?oc=5"
-    },
-    {
         "title": "Tinubu visit: Bauchi police ban unauthorised drone flights, restrict major road",
         "type": "突发涉安事件",
         "level": "medium",
@@ -196,28 +20,6 @@
         "location": "Yobe State",
         "source": "Daily Post Nigeria",
         "url": "https://dailypost.ng/2026/12/01/yobe-tertiary-institutions-face-shutdown-as-nasu-declares-3-day-warning-strike-over-welfare-demands/"
-    },
-    {
-        "title": "Bandits release footage of weapons, motorcycles seized from Niger attack [VIDEO]",
-        "type": "恐怖分子/土匪袭击",
-        "level": "high",
-        "date": "2026-11-30",
-        "lat": 10.0373,
-        "lng": 6.0212,
-        "location": "Niger State",
-        "source": "Daily Post Nigeria",
-        "url": "https://dailypost.ng/2026/11/30/bandits-release-footage-of-weapons-motorcycles-seized-from-niger-attack-video/"
-    },
-    {
-        "title": "Alleged car theft: Imo police officer on the run as CP orders his immediate arrest, investigation ",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-11-30",
-        "lat": 5.5177,
-        "lng": 7.0044,
-        "location": "Imo State",
-        "source": "Daily Post Nigeria",
-        "url": "https://dailypost.ng/2026/11/30/alleged-car-theft-imo-police-officer-on-the-run-as-cp-orders-his-immediate-arrest-investigation/"
     },
     {
         "title": "Delta 2027: Ignore police security advice at your Peril, CP warns",
@@ -273,17 +75,6 @@
         "location": "Kano State",
         "source": "Daily Trust",
         "url": "https://dailytrust.com/kano-govt-compensates-victims-of-governors-convoy-accident/"
-    },
-    {
-        "title": "Two Soldiers Killed as Troops Arrest Suspects, Recover Arms in Abia Community - PRNigeria News",
-        "type": "突发涉安事件",
-        "level": "high",
-        "date": "2026-11-30",
-        "lat": 5.412,
-        "lng": 7.4539,
-        "location": "Arms Area, Abia State",
-        "source": "PRNigeria (Security)",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE56S0FQTVpfcXkxUHJiRmNvWjJhbGJScmQ1QklPNE1fVE1UcDMwWEZLVzVDUXI1SWVDTHBKdXpmY1FsQnZEdEhUc2tDYU9DaU1SbUNva2lQOVF2R3lqMnMzSV9rcGxmbzk0bG9zNXQxOA?oc=5"
     },
     {
         "title": "Military neutralises over 203 terrorists, rescues 368 kidnap victims in November",
@@ -2187,5 +1978,126 @@
         "location": "Rivers State",
         "source": "Zagazola Defense",
         "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUnNoWDB6azlhNmtvakFwNkJxeFlYb1JGdUNHWjQzYW5Dc2QzWUJaWWJ5Sk50alNEWFZpMGZEeXFMRlg5S0wtY2JsWVlMWTZ4Rm1yN184X0dGNy1XaHZvY0dlNWNVV0JkejFGYzdnb3hXdE5mVEh5amdBV2plS1ZGWnBnVDR6VGlCU1NUSkVRR3U3cnBkWG90XzJnM1RMaVVRY3I4QTNITVRUQ2Y5WXItYXp6NlRlYk4tUUF5YTJxaDlLX0FWT3hnQVpBSXVhblk5dnA5WS13?oc=5"
+    },
+    {
+        "title": "'We want action, not condolence visits' - Plateau residents tackle Mutfwang over fresh attacks ",
+        "type": "突发涉安事件",
+        "level": "high",
+        "date": "2026-12-08",
+        "lat": 9.5124,
+        "lng": 9.5538,
+        "location": "Plateau State",
+        "source": "Daily Post Nigeria",
+        "url": "https://dailypost.ng/2026/12/08/we-want-action-not-condolence-visits-plateau-residents-tackle-mutfwang-over-fresh-attacks/"
+    },
+    {
+        "title": "Amnesty condemns Radda over appearance of alleged bandit leader at APC rally",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-08",
+        "lat": 9.1373,
+        "lng": 7.4618,
+        "location": "Nigeria (General Area)",
+        "source": "Daily Post Nigeria",
+        "url": "https://dailypost.ng/2026/12/08/amnesty-condemns-radda-over-appearance-of-alleged-bandit-leader-at-apc-rally/"
+    },
+    {
+        "title": "Federal Poly Mubi shut as senior staff members protest outstanding allowances",
+        "type": "突发涉安事件",
+        "level": "low",
+        "date": "2026-12-08",
+        "lat": 8.9669,
+        "lng": 7.5659,
+        "location": "Nigeria (General Area)",
+        "source": "Daily Post Nigeria",
+        "url": "https://dailypost.ng/2026/12/08/federal-poly-mubi-ssanip-protests-over-outstanding-allowance/"
+    },
+    {
+        "title": "Police probe alleged auction of recovered car",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-08",
+        "lat": 9.0016,
+        "lng": 7.539,
+        "location": "Nigeria (General Area)",
+        "source": "Vanguard National",
+        "url": "https://www.vanguardngr.com/2026/12/police-probe-alleged-auction-of-recovered-car/"
+    },
+    {
+        "title": "Five killed, three injured in Ogun multiple-vehicle crash",
+        "type": "突发涉安事件",
+        "level": "high",
+        "date": "2026-12-08",
+        "lat": 6.9992,
+        "lng": 3.5095,
+        "location": "Injured Area, Ogun State",
+        "source": "Vanguard National",
+        "url": "https://www.vanguardngr.com/2026/12/five-killed-three-injured-in-ogun-multiple-vehicle-crash/"
+    },
+    {
+        "title": "Police, media must work together for credible 2027 polls — Ondo CP",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-08",
+        "lat": 7.2019,
+        "lng": 5.2385,
+        "location": "Ondo State",
+        "source": "Vanguard National",
+        "url": "https://www.vanguardngr.com/2026/12/police-media-must-work-together-for-credible-2027-polls-ondo-cp/"
+    },
+    {
+        "title": "Five killed, three injured in multiple-vehicle crash in Ogun",
+        "type": "突发涉安事件",
+        "level": "high",
+        "date": "2026-12-08",
+        "lat": 6.9873,
+        "lng": 3.5079,
+        "location": "Crash Area, Ogun State",
+        "source": "Vanguard National",
+        "url": "https://www.vanguardngr.com/2026/12/five-killed-three-injured-in-multiple-vehicle-crash-in-ogun/"
+    },
+    {
+        "title": "Soldiers repel ISWAP attack on Borno base, kill two ‘IED experts’",
+        "type": "突发涉安事件",
+        "level": "high",
+        "date": "2026-12-08",
+        "lat": 11.8356,
+        "lng": 13.1395,
+        "location": "Borno State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/soldiers-repel-iswap-attack-on-borno-base-kill-two-ied-experts/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "JUST IN: Prosecution witness testifies as police open case against FIJ journalists Soyombo, Ojukwu",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-08",
+        "lat": 7.9676,
+        "lng": 4.0355,
+        "location": "Oyo State",
+        "source": "Premium Times",
+        "url": "https://www.premiumtimesng.com/news/top-news/930921-just-in-prosecution-witness-testifies-as-police-open-case-against-fij-journalists-soyombo-ojukwu.html"
+    },
+    {
+        "title": "Police demand special security attention for Rivers during polls",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-08",
+        "lat": 4.7761,
+        "lng": 6.8808,
+        "location": "Rivers State",
+        "source": "Daily Trust",
+        "url": "https://dailytrust.com/police-demand-special-security-attention-for-rivers-during-polls/"
+    },
+    {
+        "title": "Abuja residents raise alarm over cable vandalism",
+        "type": "突发涉安事件",
+        "level": "low",
+        "date": "2026-12-08",
+        "lat": 9.0646,
+        "lng": 7.5089,
+        "location": "Abuja (FCT)",
+        "source": "Daily Trust",
+        "url": "https://dailytrust.com/abuja-residents-raise-alarm-over-cable-vandalism/"
     }
 ]
