@@ -109,9 +109,14 @@
         });
 
         // 引入高清晰度无背景噪音的精简浅色地图底图
-        L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
-            attribution: '&copy; OpenStreetMap'
-        }).addTo(map);
+        L.tileLayer(
+            'https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png?key=cb1_5prm_2_dd2a946976dc87d90f1a01b3',
+            {
+            attribution: '&copy; OpenStreetMap contributors &copy; CARTO',
+            subdomains: 'abcd',
+            maxZoom: 20
+            }
+        ).addTo(map);
 
         // 高级点聚合矩阵算法配置（完美融合后端的随机散点抖动，防止重叠消失）
         const markersGroup = L.markerClusterGroup({
