@@ -2121,5 +2121,148 @@
         "location": "Niger State",
         "source": "Premium Times",
         "url": "https://www.premiumtimesng.com/health/health-news/932632-nigeria-records-283-lassa-fever-deaths-as-infections-spread-to-123-lgas.html"
+    },
+    {
+        "title": "Ekiti police declare crackdown on fireworks users, dealers ",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-16",
+        "lat": 7.7161,
+        "lng": 5.2182,
+        "location": "Ekiti State",
+        "source": "Daily Post Nigeria",
+        "url": "https://dailypost.ng/2026/12/16/ekiti-police-declare-war-on-fireworks-bangers-dealers-users-face-arrest-and-prosecution/"
+    },
+    {
+        "title": "Ex-police officer warns detectives against searching suspects' phones",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-16",
+        "lat": 9.0595,
+        "lng": 7.4563,
+        "location": "Nigeria (General Area)",
+        "source": "Daily Post Nigeria",
+        "url": "https://dailypost.ng/2026/12/16/ex-police-officer-warns-detectives-against-searching-suspects-phones/"
+    },
+    {
+        "title": "CDS charges troops to restore peace in Taraba as Operation Mountain Watch takes off",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-16",
+        "lat": 8.0341,
+        "lng": 10.5463,
+        "location": "Peace Area, Taraba State",
+        "source": "Daily Post Nigeria",
+        "url": "https://dailypost.ng/2026/12/16/cds-charges-troops-to-restore-peace-in-taraba-as-operation-mountain-watch-takes-off/"
+    },
+    {
+        "title": "FCT Police declares war on illegal checkpoints, unauthorised revenue collection points",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-16",
+        "lat": 9.0796,
+        "lng": 7.4817,
+        "location": "Abuja (FCT)",
+        "source": "Daily Post Nigeria",
+        "url": "https://dailypost.ng/2026/12/16/fct-police-declares-war-on-illegal-checkpoints-unauthorised-revenue-collection-points/"
+    },
+    {
+        "title": "No negotiation with bandits: I won’t pay ransom even if my son is kidnapped – Governor Lawal",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-16",
+        "lat": 9.1189,
+        "lng": 7.4815,
+        "location": "Nigeria (General Area)",
+        "source": "Vanguard National",
+        "url": "https://www.vanguardngr.com/2026/12/no-negotiation-with-bandits-i-wont-pay-ransom-even-if-my-son-is-kidnapped-governor-lawal/"
+    },
+    {
+        "title": "FRSC confirms seven dead, 30 injured in Oyo head-on collision",
+        "type": "突发涉安事件",
+        "level": "high",
+        "date": "2026-12-16",
+        "lat": 7.9527,
+        "lng": 4.0097,
+        "location": "Injured Area, Oyo State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/frsc-confirms-seven-dead-30-injured-in-oyo-head-on-collision/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Police arrest 17 over production of fake ice cream in Ondo",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-16",
+        "lat": 7.2397,
+        "lng": 5.1509,
+        "location": "Cream Area, Ondo State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/police-arrest-17-over-production-of-fake-ice-cream-in-ondo/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Police arrest 26-year-old in Ogun, recover guns, charms",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-16",
+        "lat": 6.9998,
+        "lng": 3.4841,
+        "location": "Ogun State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/police-arrest-26-year-old-in-ogun-recover-guns-charms/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Sabinus Wins Celebrity Boxing Clash Against GehGeh In Lagos",
+        "type": "族群冲突/武装对抗",
+        "level": "high",
+        "date": "2026-12-16",
+        "lat": 6.5239,
+        "lng": 3.3657,
+        "location": "Gehgeh Area, Lagos State",
+        "source": "Leadership News",
+        "url": "https://leadership.ng/sabinus-wins-celebrity-boxing-clash-against-gehgeh-in-lagos/"
+    },
+    {
+        "title": "Police arrest 17 over illegal ice cream factory in Ondo",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-16",
+        "lat": 7.3096,
+        "lng": 5.252,
+        "location": "Factory Area, Ondo State",
+        "source": "Daily Trust",
+        "url": "https://dailytrust.com/police-arrest-17-over-illegal-ice-cream-factory-in-ondo/"
+    },
+    {
+        "title": "Drivers’ argument leaves 9 dead, 10 injured in Kwara",
+        "type": "突发涉安事件",
+        "level": "high",
+        "date": "2026-12-16",
+        "lat": 8.5341,
+        "lng": 4.6096,
+        "location": "Injured Area, Kwara State",
+        "source": "Daily Trust",
+        "url": "https://dailytrust.com/drivers-argument-leaves-9-dead-10-injured-in-kwara/"
+    },
+    {
+        "title": "Zulum: FG committed to rescuing abducted Borno children",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-16",
+        "lat": 11.8199,
+        "lng": 13.1004,
+        "location": "Borno State",
+        "source": "Daily Trust",
+        "url": "https://dailytrust.com/zulum-fg-committed-to-rescuing-abducted-borno-children/"
+    },
+    {
+        "title": "PDP faces fresh crisis in Gombe as December 22 primary deadline nears",
+        "type": "突发涉安事件",
+        "level": "high",
+        "date": "2026-12-16",
+        "lat": 10.268,
+        "lng": 11.2145,
+        "location": "Crisis Area, Gombe State",
+        "source": "Daily Trust",
+        "url": "https://dailytrust.com/pdp-faces-fresh-crisis-in-gombe-as-december-22-primary-deadline-nears/"
     }
 ]
