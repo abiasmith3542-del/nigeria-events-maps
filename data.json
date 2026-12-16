@@ -1,203 +1,5 @@
 [
     {
-        "title": "'We want action, not condolence visits' - Plateau residents tackle Mutfwang over fresh attacks ",
-        "type": "突发涉安事件",
-        "level": "high",
-        "date": "2026-12-08",
-        "lat": 9.5124,
-        "lng": 9.5538,
-        "location": "Plateau State",
-        "source": "Daily Post Nigeria",
-        "url": "https://dailypost.ng/2026/12/08/we-want-action-not-condolence-visits-plateau-residents-tackle-mutfwang-over-fresh-attacks/"
-    },
-    {
-        "title": "Amnesty condemns Radda over appearance of alleged bandit leader at APC rally",
-        "type": "恐怖分子/土匪袭击",
-        "level": "high",
-        "date": "2026-12-08",
-        "lat": 9.1373,
-        "lng": 7.4618,
-        "location": "Nigeria (General Area)",
-        "source": "Daily Post Nigeria",
-        "url": "https://dailypost.ng/2026/12/08/amnesty-condemns-radda-over-appearance-of-alleged-bandit-leader-at-apc-rally/"
-    },
-    {
-        "title": "Federal Poly Mubi shut as senior staff members protest outstanding allowances",
-        "type": "突发涉安事件",
-        "level": "low",
-        "date": "2026-12-08",
-        "lat": 8.9669,
-        "lng": 7.5659,
-        "location": "Nigeria (General Area)",
-        "source": "Daily Post Nigeria",
-        "url": "https://dailypost.ng/2026/12/08/federal-poly-mubi-ssanip-protests-over-outstanding-allowance/"
-    },
-    {
-        "title": "Police probe alleged auction of recovered car",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-12-08",
-        "lat": 9.0016,
-        "lng": 7.539,
-        "location": "Nigeria (General Area)",
-        "source": "Vanguard National",
-        "url": "https://www.vanguardngr.com/2026/12/police-probe-alleged-auction-of-recovered-car/"
-    },
-    {
-        "title": "Five killed, three injured in Ogun multiple-vehicle crash",
-        "type": "突发涉安事件",
-        "level": "high",
-        "date": "2026-12-08",
-        "lat": 6.9992,
-        "lng": 3.5095,
-        "location": "Injured Area, Ogun State",
-        "source": "Vanguard National",
-        "url": "https://www.vanguardngr.com/2026/12/five-killed-three-injured-in-ogun-multiple-vehicle-crash/"
-    },
-    {
-        "title": "Police, media must work together for credible 2027 polls — Ondo CP",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-12-08",
-        "lat": 7.2019,
-        "lng": 5.2385,
-        "location": "Ondo State",
-        "source": "Vanguard National",
-        "url": "https://www.vanguardngr.com/2026/12/police-media-must-work-together-for-credible-2027-polls-ondo-cp/"
-    },
-    {
-        "title": "Five killed, three injured in multiple-vehicle crash in Ogun",
-        "type": "突发涉安事件",
-        "level": "high",
-        "date": "2026-12-08",
-        "lat": 6.9873,
-        "lng": 3.5079,
-        "location": "Crash Area, Ogun State",
-        "source": "Vanguard National",
-        "url": "https://www.vanguardngr.com/2026/12/five-killed-three-injured-in-multiple-vehicle-crash-in-ogun/"
-    },
-    {
-        "title": "Soldiers repel ISWAP attack on Borno base, kill two ‘IED experts’",
-        "type": "突发涉安事件",
-        "level": "high",
-        "date": "2026-12-08",
-        "lat": 11.8356,
-        "lng": 13.1395,
-        "location": "Borno State",
-        "source": "Punch Metro",
-        "url": "https://punchng.com/soldiers-repel-iswap-attack-on-borno-base-kill-two-ied-experts/?utm_source=rss.punchng.com&utm_medium=web"
-    },
-    {
-        "title": "JUST IN: Prosecution witness testifies as police open case against FIJ journalists Soyombo, Ojukwu",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-12-08",
-        "lat": 7.9676,
-        "lng": 4.0355,
-        "location": "Oyo State",
-        "source": "Premium Times",
-        "url": "https://www.premiumtimesng.com/news/top-news/930921-just-in-prosecution-witness-testifies-as-police-open-case-against-fij-journalists-soyombo-ojukwu.html"
-    },
-    {
-        "title": "Police demand special security attention for Rivers during polls",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-12-08",
-        "lat": 4.7761,
-        "lng": 6.8808,
-        "location": "Rivers State",
-        "source": "Daily Trust",
-        "url": "https://dailytrust.com/police-demand-special-security-attention-for-rivers-during-polls/"
-    },
-    {
-        "title": "Abuja residents raise alarm over cable vandalism",
-        "type": "突发涉安事件",
-        "level": "low",
-        "date": "2026-12-08",
-        "lat": 9.0646,
-        "lng": 7.5089,
-        "location": "Abuja (FCT)",
-        "source": "Daily Trust",
-        "url": "https://dailytrust.com/abuja-residents-raise-alarm-over-cable-vandalism/"
-    },
-    {
-        "title": "State police: Tinubu now architect of modern Nigeria - Presidential aide",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-12-08",
-        "lat": 9.9783,
-        "lng": 5.9838,
-        "location": "Niger State",
-        "source": "Daily Post Nigeria",
-        "url": "https://dailypost.ng/2026/12/08/state-police-tinubu-now-architect-of-modern-nigeria-presidential-aide/"
-    },
-    {
-        "title": "PDP supporters demand probe into attack on Kogi meeting",
-        "type": "突发涉安事件",
-        "level": "high",
-        "date": "2026-12-08",
-        "lat": 7.8429,
-        "lng": 6.7239,
-        "location": "Kogi State",
-        "source": "Vanguard National",
-        "url": "https://www.vanguardngr.com/2026/12/pdp-supporters-demand-probe-into-attack-on-kogi-meeting/"
-    },
-    {
-        "title": "Police arrest six over defilement of minors in Nasarawa",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-12-08",
-        "lat": 8.4854,
-        "lng": 8.1092,
-        "location": "Minors Area, Nasarawa State",
-        "source": "Punch Metro",
-        "url": "https://punchng.com/police-arrest-six-over-defilement-of-minors-in-nasarawa-2/?utm_source=rss.punchng.com&utm_medium=web"
-    },
-    {
-        "title": "2027: Gunmen attack NDC senatorial candidate in Ebonyi",
-        "type": "恐怖分子/土匪袭击",
-        "level": "high",
-        "date": "2026-12-08",
-        "lat": 6.2121,
-        "lng": 7.9934,
-        "location": "Candidate Area, Ebonyi State",
-        "source": "Premium Times",
-        "url": "https://www.premiumtimesng.com/news/top-news/931046-2027-gunmen-attack-ndc-senatorial-candidate-in-ebonyi.html"
-    },
-    {
-        "title": "Bandits kill two, abduct villagers in Sokoto",
-        "type": "恐怖分子/土匪袭击",
-        "level": "high",
-        "date": "2026-12-08",
-        "lat": 13.052,
-        "lng": 5.2241,
-        "location": "Villagers Area, Sokoto State",
-        "source": "Daily Trust",
-        "url": "https://dailytrust.com/bandits-kill-two-abduct-villagers-in-sokoto/"
-    },
-    {
-        "title": "Troops repel ISWAP attack, kill 4 fighters in Borno",
-        "type": "突发涉安事件",
-        "level": "high",
-        "date": "2026-12-08",
-        "lat": 11.7983,
-        "lng": 13.094,
-        "location": "Fighters Area, Borno State",
-        "source": "Daily Trust",
-        "url": "https://dailytrust.com/troops-repel-iswap-attack-kill-4-fighters-in-borno/"
-    },
-    {
-        "title": "Nigeria ends Ebola outbreak after stopping further transmission - WHO | Regional Office for Africa",
-        "type": "突发公共卫生疫情",
-        "level": "low",
-        "date": "2026-12-08",
-        "lat": 9.9594,
-        "lng": 6.0399,
-        "location": "Niger State",
-        "source": "WHO Africa Outbreaks",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTk80bW4yWUYyZnk2QUVTbXZBUl90eV9QaW9CeWs4UU82VmRjaTFuQkwzcjItdXlpZlFPdFI2R3MzS3pXV2Z4YWNMZ29VcjVVQkhCMEVBVW85M2FIWUlDUFdZM1dEX3hnR0RteGtuQTM2RWwyRFJfVGxWMlpuNE9tN2sxSGZsTTVQa0g1Z2dKQ2ZpemYxdUJmcEtxbmgxSVdKQTlXWGJsT1lfLWw5SW5oYQ?oc=5"
-    },
-    {
         "title": "State Police: Sanwo-Olu eyes 9,000 Neighbourhood Watch personnel for Lagos outfit",
         "type": "突发涉安事件",
         "level": "medium",
@@ -284,83 +86,6 @@
         "location": "Death Area, Ondo State",
         "source": "Leadership News",
         "url": "https://leadership.ng/truck-crushes-two-to-death-in-ondo-road-accident/"
-    },
-    {
-        "title": "OPHK Repels ISWAP Attack on Wulgo Base, Neutralises Two Notorious IED Experts - PRNigeria News",
-        "type": "突发涉安事件",
-        "level": "high",
-        "date": "2026-12-08",
-        "lat": 10.0416,
-        "lng": 5.9873,
-        "location": "Niger State",
-        "source": "PRNigeria (Security)",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5RZjhWS1M1RVBaUGhYRzdLNEhpRC1RWk5vV2Ixb00xM0Y1d1lqeWkzTEk1blpEVF9VOHdNeC0zTEowMDV3Z1Rpa3FUT0JRU25uYlp4a3UxVVc2OEpYTV9kLWU3UEN1NE9jaHJFWDBNSjYzUQ?oc=5"
-    },
-    {
-        "title": "Troops Kill Two Terrorists in Niger, Rescue Captives, Recover 77 Cattle - PRNigeria News",
-        "type": "恐怖分子/土匪袭击",
-        "level": "high",
-        "date": "2026-12-08",
-        "lat": 9.9545,
-        "lng": 6.0578,
-        "location": "Terrorists Area, Niger State",
-        "source": "PRNigeria (Security)",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Jb2VNWnRDQUhTQ0FIaXhWQmNKOWNwUnM3aWlyVElKTHg3UHBuOGdyNXNVRnpWZ3lBdjV3NUNRdF8tb3dmRU5mdWpwbEtQTGoxZURvbm4xcTdCY2VoSVJNWTF0MzAxU2hFRGlwUWpzUQ?oc=5"
-    },
-    {
-        "title": "Military Airstrikes Eliminate Two ISWAP Bomb Experts in Borno - PRNigeria News",
-        "type": "突发涉安事件",
-        "level": "high",
-        "date": "2026-12-08",
-        "lat": 11.8315,
-        "lng": 13.1005,
-        "location": "Experts Area, Borno State",
-        "source": "PRNigeria (Security)",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5OOW9mT1RNSmZHVmdqX2tMMllqYlVoU2dQRFNGTjNtYTFEc1lraEM0Q3pNUEpvTVozYnRIUnBrZHJrRU9hU3h1Q1hGN0E4YnFtYzdVVkpCNTYyUWtEU3BUcVhaY2QwRWJtY3cwbDZMcUVVSWM?oc=5"
-    },
-    {
-        "title": "Troops neutralise notorious terrorist commander Abba Salma in Niger - ZAgazola",
-        "type": "恐怖分子/土匪袭击",
-        "level": "high",
-        "date": "2026-12-08",
-        "lat": 9.9549,
-        "lng": 5.9533,
-        "location": "Salma Area, Niger State",
-        "source": "Zagazola Defense",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbDJlTjVKemFlOExVdDBpamNiZWlfLVA2NWprN2tfclZxRFBGNUpINk1IWWUxS21LdU1uYV9mcTJHUjJSRmdlNjBWTDRBaTJiRTNoWWVsV1gwVkd6YVZtRl9IS1JDZXR3VWRXUTBQSEZQVkkyUXNKZm5UU1BTd0dhWk12V2dkZlR0TEhsSHJCcDlJTXVSX1h3eDdBeEZjblJjVkNERHNxMk51RGdnVUZheWR3?oc=5"
-    },
-    {
-        "title": "Troops neutralise terrorist, rescue two kidnapped victims, recover 77 rustled cattle in Niger - ZAgazola",
-        "type": "恐怖分子/土匪袭击",
-        "level": "high",
-        "date": "2026-12-08",
-        "lat": 9.9628,
-        "lng": 6.0351,
-        "location": "Cattle Area, Niger State",
-        "source": "Zagazola Defense",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTkVKMXp4ekJzek5tbHlYRk10aEh0Um9hWEpTVWJreUZZVEtMUVlwbHZWQUYxQkZlNGN3TTB2ektxVXlxOTFVTjljV2FFRk5URVVVcGN6bzBWbl9Zck5nMnhIN0FxRGN5T1hxMnd1Vm5GUm5IOHB4Tk9PcGdmQ1B3TTBfdUNiYmFsSU5rRDUwVE1xVDRRc3FvUkdIYVdyeTU1cEFGaUhLalAzSWx1MEVzUDJGaXVjUkhlVzJkUzhBRVpoNHliekhfejZLamI2UE9JWEE?oc=5"
-    },
-    {
-        "title": "Troops neutralise notorious terrorist leader in Niger, recover rifle, ammunition, communication equipment - ZAgazola",
-        "type": "恐怖分子/土匪袭击",
-        "level": "high",
-        "date": "2026-12-08",
-        "lat": 9.9426,
-        "lng": 6.0119,
-        "location": "Leader Area, Niger State",
-        "source": "Zagazola Defense",
-        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQYnZ1dWNNeEtybGtmZzluM1UzenVJWGZzUE9pa0J1LWlQQzN6RkZoMlctTUd1OXNra1ZHMGlGbGdkZGtEN0lBSGRzTEk5ZDJQWGFXcnQ2dnNIVnNwamVlbTVXUTkzT2EwOHFvTXoyRF92cUVQQzVLS05xUEVPMzlNYXRLZXZSM1lMMVRsWmFKb0Q0d1dCZHlLanppazMwZ2t0VXp2R1FiNXBFOEwxeUUxTVU3dnVaVUx6Ty11dVpQcnNRdGtkeHVoSWc5MXp0MU5rZkxISFlQR2tlNFFXdkU2MA?oc=5"
-    },
-    {
-        "title": "Police, Vigilantes Rescue Kidnap Victims, Arrest Suspected Bandit in Sokoto - ZAgazola",
-        "type": "恐怖分子/土匪袭击",
-        "level": "high",
-        "date": "2026-12-08",
-        "lat": 13.1071,
-        "lng": 5.2687,
-        "location": "Bandit Area, Sokoto State",
-        "source": "Zagazola Defense",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQclhCeWlGZnlQWG9DaXdIdm5CaFBwWEhubUFXWmNHRExtZjdrTERqUEF1UEpFXy1GMmV5MFdOMVJNNDdIWlN4aHFrSkl4aWlhdHFWcVZFamxRT1NkNURhX2dNc3RMTmNmS05ad0d0MFlfVlZpdmdGSG4wTVBscDAtVlhqU0VGeEZRSlVFQWZ3Y1RSLW1FN1ZtamtuWGxBMTN3SnJqaTZyVk1MZGJ4OGpOSkx5ZUZEcWZEQ0E?oc=5"
     },
     {
         "title": "Troops recover AK-47 rifle, ammunition from terrorists in Zamfara",
@@ -2286,5 +2011,115 @@
         "location": "Herders Area, Plateau State",
         "source": "Zagazola Defense",
         "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1WZnB0VlRPbWxMdEEtWGU4ZUNDVTdJQUtaZmFZczJObUJXX0tZUm1HYUVNUmhsVHhfLTlCV0NCRl9KSWpIbDF3U0M3Q3RGLWJFeTE4WVRtNGlPeDZjc2ItZjc2WEx5Q3o1Q0pnak1DOF8wUQ?oc=5"
+    },
+    {
+        "title": "‘No illegal checkpoints found in FCT,’ Police declare",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-15",
+        "lat": 9.0252,
+        "lng": 7.5121,
+        "location": "Found Area, Abuja (FCT)",
+        "source": "Daily Post Nigeria",
+        "url": "https://dailypost.ng/2026/12/15/no-illegal-checkpoints-found-in-fct-police-declare/"
+    },
+    {
+        "title": "Senator Shehu Buba condoles with family of three brothers killed in Bauchi accident",
+        "type": "突发涉安事件",
+        "level": "high",
+        "date": "2026-12-15",
+        "lat": 10.5197,
+        "lng": 9.9554,
+        "location": "Killed Area, Bauchi State",
+        "source": "Daily Post Nigeria",
+        "url": "https://dailypost.ng/2026/12/15/senator-shehu-buba-condoles-with-family-of-three-brothers-killed-in-bauchi-accident/"
+    },
+    {
+        "title": "G20: Tinubu ambushed Trump for photo at summit he begged to attend - US lobby firm",
+        "type": "突发涉安事件",
+        "level": "high",
+        "date": "2026-12-15",
+        "lat": 9.054,
+        "lng": 7.4813,
+        "location": "Nigeria (General Area)",
+        "source": "Daily Post Nigeria",
+        "url": "https://dailypost.ng/2026/12/15/g20-tinubu-ambushed-trump-for-photo-it-was-shame-not-honour-us-lobby-firm/"
+    },
+    {
+        "title": "‘What is INEC afraid of’: NDC questions release of 100.6m voters register",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-15",
+        "lat": 9.0507,
+        "lng": 7.5401,
+        "location": "Nigeria (General Area)",
+        "source": "Vanguard National",
+        "url": "https://www.vanguardngr.com/2026/12/what-is-inec-afraid-of-ndc-questions-release-of-100-6m-voters-register/"
+    },
+    {
+        "title": "Anambra woman to die by hanging for killing policewoman, children",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-16",
+        "lat": 6.2551,
+        "lng": 6.9671,
+        "location": "Anambra State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/anambra-woman-to-die-by-hanging-for-killing-policewoman-children/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Nigeria winning war against terror, banditry – Ribadu",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-16",
+        "lat": 9.9833,
+        "lng": 6.014,
+        "location": "Niger State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/nigeria-winning-war-against-terror-banditry-ribadu/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Osun attacks: Adeleke meets security chiefs, police deploy operatives",
+        "type": "突发涉安事件",
+        "level": "high",
+        "date": "2026-12-16",
+        "lat": 7.5353,
+        "lng": 4.4573,
+        "location": "Osun State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/osun-attacks-adeleke-meets-security-chiefs-police-deploy-operatives/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Fenerbahce eye Nigerian strikers",
+        "type": "突发涉安事件",
+        "level": "low",
+        "date": "2026-12-16",
+        "lat": 9.9423,
+        "lng": 6.0119,
+        "location": "Niger State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/fenerbahce-eye-nigerian-strikers/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Lassa Fever: NCDC identifies kidney complications as major challenge in patient management",
+        "type": "突发公共卫生疫情",
+        "level": "low",
+        "date": "2026-12-15",
+        "lat": 9.1142,
+        "lng": 7.4445,
+        "location": "Nigeria (General Area)",
+        "source": "Premium Times",
+        "url": "https://www.premiumtimesng.com/health/health-news/932765-lassa-fever-ncdc-identifies-kidney-complications-as-major-challenge-in-patient-management.html"
+    },
+    {
+        "title": "Nigeria records 283 Lassa fever deaths as infections spread to 123 LGAs",
+        "type": "突发公共卫生疫情",
+        "level": "low",
+        "date": "2026-12-15",
+        "lat": 10.0275,
+        "lng": 5.9778,
+        "location": "Niger State",
+        "source": "Premium Times",
+        "url": "https://www.premiumtimesng.com/health/health-news/932632-nigeria-records-283-lassa-fever-deaths-as-infections-spread-to-123-lgas.html"
     }
 ]
