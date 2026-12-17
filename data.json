@@ -2462,5 +2462,38 @@
         "location": "Robber Area, Nasarawa State",
         "source": "Zagazola Defense",
         "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcVhUWFRORnROTHRTZWloUmVfRWVmazZuaG1wQkZnemFZb0p0T1FZcml4NHlYbUF5dlRpWHVsNW42RnRFa3RRN0lsN3g2UWkxelZLUUhpaW9BZ1RzU1ZUTHJMYUEwVUpOaG90Mkp5bTd6Yk1FQ3Y2M2lfQXV2M1JoMmVlR0tVVGJxUUU4MVg0MmdvMFNCcjRfR2xQMmQxQ2tkOVE?oc=5"
+    },
+    {
+        "title": "Soldiers arrest nine suspects, recover motorcycles in Katsina, Kebbi",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-17",
+        "lat": 12.4952,
+        "lng": 7.6694,
+        "location": "Motorcycles Area, Katsina State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/soldiers-arrest-nine-suspects-recover-motorcycles-in-katsina-kebbi/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "How cleric killed wife, took own life In our community – Ogun monarch",
+        "type": "突发涉安事件",
+        "level": "high",
+        "date": "2026-12-17",
+        "lat": 7.0053,
+        "lng": 3.5111,
+        "location": "Ogun State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/how-cleric-killed-wife-took-own-life-in-our-community-ogun-monarch/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Police arrest 218 suspects, rescue 5 kidnap victims in Katsina",
+        "type": "恐怖分子/土匪袭击",
+        "level": "medium",
+        "date": "2026-12-17",
+        "lat": 12.5723,
+        "lng": 7.5826,
+        "location": "Victims Area, Katsina State",
+        "source": "Daily Trust",
+        "url": "https://dailytrust.com/police-arrest-218-suspects-rescue-5-kidnap-victims-in-katsina/"
     }
 ]
