@@ -2154,5 +2154,82 @@
         "location": "Peddler Area, Nasarawa State",
         "source": "Zagazola Defense",
         "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVUN3cVpWQURtd09JXzQ1NFdjM2FtNUQwTjVQdkFBQWtLS0pBM3RSd2RlVUhpeElUMnZWOENHVW1ULVFKTmRkdUZLclJqX3FQZm1Uak43WDhhbF93dzlsc0hwUDZuLVNKcW5YVV8tVUR4WXdyMFphanhBRGNqUWw1Qng1NzRtR1JYMGk4VzhGS0FPaEwwNHRmMGVhSHlqQlhhajFuRWVQNVp4RlNnV2dKc2pLTVBEMndyYTQwVUdmNkJwSUV5UDJr?oc=5"
+    },
+    {
+        "title": "Suspected militia attack Benue community as troops recover Dane gun",
+        "type": "突发涉安事件",
+        "level": "high",
+        "date": "2026-12-17",
+        "lat": 7.3131,
+        "lng": 8.7868,
+        "location": "Benue State",
+        "source": "Daily Post Nigeria",
+        "url": "https://dailypost.ng/2026/12/17/suspected-militia-attack-benue-community-as-troops-recover-dane-gun/"
+    },
+    {
+        "title": "Police begin crackdown on illegal roadblocks in Cross River",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-17",
+        "lat": 5.73,
+        "lng": 8.449,
+        "location": "Roadblocks Area, Cross River State",
+        "source": "Daily Post Nigeria",
+        "url": "https://dailypost.ng/2026/12/17/police-begin-crackdown-on-illegal-roadblocks-in-cross-river/"
+    },
+    {
+        "title": "CBN, police, DSS raid naira traders, recover N6.8m in Edo",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-17",
+        "lat": 6.4677,
+        "lng": 6.0593,
+        "location": "Edo State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/cbn-police-dss-raid-naira-traders-recover-n6-8m-in-edo/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Trump vetoes bill seeking release of more Epstein files minutes before deadline",
+        "type": "突发涉安事件",
+        "level": "high",
+        "date": "2026-12-17",
+        "lat": 9.0975,
+        "lng": 7.5561,
+        "location": "Nigeria (General Area)",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/trump-vetoes-bill-seeking-release-of-more-epstein-files-minutes-before-deadline/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "NISO confirms national grid collapse, begins restoration",
+        "type": "突发涉安事件",
+        "level": "low",
+        "date": "2026-12-17",
+        "lat": 9.1348,
+        "lng": 7.4623,
+        "location": "Nigeria (General Area)",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/niso-confirms-national-grid-collapse-begins-restoration/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "2027: Makinde, Obi, Kwankwaso visit Plateau attack victims as group threatens election boycott",
+        "type": "突发涉安事件",
+        "level": "high",
+        "date": "2026-12-17",
+        "lat": 9.5454,
+        "lng": 9.4977,
+        "location": "Plateau State",
+        "source": "Premium Times",
+        "url": "https://www.premiumtimesng.com/news/top-news/933068-2027-makinde-obi-kwankwaso-visit-plateau-attack-victims-as-group-threatens-election-boycott.html"
+    },
+    {
+        "title": "Police Arrest 17 Over Suspected Fake Ice Cream Production In Ondo State",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-17",
+        "lat": 7.2545,
+        "lng": 5.2313,
+        "location": "Production Area, Ondo State",
+        "source": "Leadership News",
+        "url": "https://leadership.ng/police-arrest-17-over-suspected-fake-ice-cream-production-in-ondo-state/"
     }
 ]
