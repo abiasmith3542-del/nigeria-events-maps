@@ -2297,5 +2297,170 @@
         "location": "Courier Area, Kwara State",
         "source": "Punch Metro",
         "url": "https://punchng.com/police-arrest-suspected-arms-courier-in-kwara-seize-three-ak-47-rifles/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "FCT Police deploy 2,504 officers across Abuja ahead of Christmas",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-17",
+        "lat": 9.001,
+        "lng": 7.4749,
+        "location": "Abuja (FCT)",
+        "source": "Daily Post Nigeria",
+        "url": "https://dailypost.ng/2026/12/17/fct-police-deploy-2504-officers-across-abuja-ahead-of-christmas/"
+    },
+    {
+        "title": "Kogi police deny abducting suspects in Leke Abejide defamation case",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-17",
+        "lat": 7.7888,
+        "lng": 6.6992,
+        "location": "Kogi State",
+        "source": "Daily Post Nigeria",
+        "url": "https://dailypost.ng/2026/12/17/kogi-police-deny-abducting-suspects-in-leke-abejide-defamation-case/"
+    },
+    {
+        "title": "Kano police announce traffic restrictions on major roads ahead Tinubu's visit",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-17",
+        "lat": 11.9851,
+        "lng": 8.5625,
+        "location": "Kano State",
+        "source": "Daily Post Nigeria",
+        "url": "https://dailypost.ng/2026/12/17/kano-police-announce-traffic-restrictions-on-major-roads-ahead-tinubus-visit/"
+    },
+    {
+        "title": "Police clarify arrest of four NDC supporters in Enugu",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-17",
+        "lat": 6.5131,
+        "lng": 7.4893,
+        "location": "Supporters Area, Enugu State",
+        "source": "Vanguard National",
+        "url": "https://www.vanguardngr.com/2026/12/police-clarify-arrest-of-four-ndc-supporters-in-enugu/"
+    },
+    {
+        "title": "Police deny abduction allegation, defend suspect’s arrest in Kogi",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-17",
+        "lat": 7.8284,
+        "lng": 6.7608,
+        "location": "Arrest Area, Kogi State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/police-deny-abduction-allegation-defend-suspects-arrest-in-kogi/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Police arrest suspected traffic robber, recover two cutlasses in Lagos",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-17",
+        "lat": 6.4865,
+        "lng": 3.3495,
+        "location": "Cutlasses Area, Lagos State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/police-arrest-suspected-traffic-robber-recover-two-cutlasses-in-lagos/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Police arrest suspected traffic robber after truck driver attacked in Lagos",
+        "type": "突发涉安事件",
+        "level": "high",
+        "date": "2026-12-17",
+        "lat": 6.4848,
+        "lng": 3.3683,
+        "location": "Attacked Area, Lagos State",
+        "source": "Premium Times",
+        "url": "https://www.premiumtimesng.com/news/top-news/933228-police-arrest-suspected-traffic-robber-after-truck-driver-attacked-in-lagos.html"
+    },
+    {
+        "title": "Second Lagos-Ibadan Expressway crash disrupts traffic, day after earlier accident killed four",
+        "type": "突发涉安事件",
+        "level": "high",
+        "date": "2026-12-17",
+        "lat": 6.5475,
+        "lng": 3.377,
+        "location": "Lagos State",
+        "source": "Premium Times",
+        "url": "https://www.premiumtimesng.com/news/top-news/933215-second-lagos-ibadan-expressway-crash-disrupts-traffic-day-after-earlier-accident-killed-four.html"
+    },
+    {
+        "title": "Troops Arrest 9 Suspects, Recover Motorcycles, Livestock In Katsina, Kebbi",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-17",
+        "lat": 12.4885,
+        "lng": 7.6334,
+        "location": "Livestock Area, Katsina State",
+        "source": "Leadership News",
+        "url": "https://leadership.ng/troops-arrest-9-suspects-recover-motorcycles-livestock-in-katsina-kebbi/"
+    },
+    {
+        "title": "Troops Overrun Terrorists’ Camp in Kebbi, Recover Six Motorcycles, Rustled Livestock - PRNigeria News",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-17",
+        "lat": 11.4462,
+        "lng": 4.2011,
+        "location": "Camp Area, Kebbi State",
+        "source": "PRNigeria (Security)",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5KVFYya2l0dDZ0Z3kwU18xR1hIOFU2NHNkOFctWXR0VjI4MDBsemRwY05oMlJQME5wTGtybjd1SWd5c0ExbHpUbFFrbEJqeFhaUkdTSWNWMUJhN2g3WVcxUUVGZkU0Yk43dElIdVRR?oc=5"
+    },
+    {
+        "title": "Troops Recover Two Rustled Cattle, Disrupt Terrorists’ Movement in Kaduna - zagazola.org",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-17",
+        "lat": 10.4957,
+        "lng": 7.4407,
+        "location": "Movement Area, Kaduna State",
+        "source": "Zagazola Defense",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbDNCTmZjTGdZZ2w4aEtsVlJGM3NidkUtZDNHTE5tWmdlV2c0WHd6Ni11bW9aQWhiNVdlbl9VTmJ6ZzB5UUZ6X2F3V0o0RXVaSkFUdV9sN2oyeGEzM3ByYVFWby1Gam40SWNFTVhSY05pTUlQTlFFSERmbTBDc1Q2MGwtRTlIV2FaaWYwZnZmQTVHSW9QdHRuQ0R6YlRweU80aGhia0NneUZ0NG1ESmtGY3FBZlhpVFk?oc=5"
+    },
+    {
+        "title": "Troops Repel Terrorist Attack in Katsina, Arrest Nine Suspects - zagazola.org",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-17",
+        "lat": 12.5255,
+        "lng": 7.6144,
+        "location": "Katsina State",
+        "source": "Zagazola Defense",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMVNYME90Vi1uMEgwSms4Y0cyWlR0V2xtQlp1WlhReUNzRG5KWU9WeGo2a0N0Z0tOd2EtQXBQaGNXQ1VoOUE3MHdLZVZtQkZvMTVzdnFLNGpRTVlsSW4tdDRNVV9rYzR5dFhJSll2Rkdxdi1jbUlYenlmczg0eG94T2hfamxnYlBWWkZxZmNWYXFNTGhvSlNkQkNJY2dVcy1VS3dlVGlGN1NTUQ?oc=5"
+    },
+    {
+        "title": "Troops Arrest Suspect over Killing of Medical Doctor in Benue - zagazola.org",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-17",
+        "lat": 7.3165,
+        "lng": 8.71,
+        "location": "Doctor Area, Benue State",
+        "source": "Zagazola Defense",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZ1hLbzV4aGFrWE9zWnlTaHh4TXp4cWZjajNzcE5zbW9FUWtxY1hBT1pVNlRWZV9OZ29NZXZkOGsyZWR4c2hlZlpBY1c5OHd6SFRpaVR2dXJrREhHSUJKcnhmMTZfejBHRFdLa2U0STZWQjR2Y1F5Tzk1dkdhWTY5Y1pxZ3BhMUl3a294RXNCaDBieGFRUlptclJKMzJlNktuNXl1TTdDSlRzZw?oc=5"
+    },
+    {
+        "title": "Troops Discover Three Illegal Refining Sites, Recover 12,584 Litres of Stolen Crude Oil in Rivers - zagazola.org",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-17",
+        "lat": 4.7485,
+        "lng": 6.8254,
+        "location": "Rivers State",
+        "source": "Zagazola Defense",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQOGVNaVZUUnlsakNEMzhtN0djSFBPQ0RnZ19rbGZwY0lrcmdUQUdvM0JxWldrdklvXzNwUWpvTlZGNmVSMmpXOFppcElFYlhpVHFsTnhvX05kbDJ1MGd2UFVmT3FDR3VrcHMxaG1NWVRBZzNkV21rTTJRcWQ1NDNWWWlkXzktVzdLSDhsOUlRWXhxSVhuTGVUQ1ZoRHQ3U294MUgtbzRwaDRLSWtpaUNnamNnRHhhX2VZN09kdVMyaHJjRF9iTEtmclRaWnpYLW4tOHhUaHBHdWo?oc=5"
+    },
+    {
+        "title": "Troops, Police Arrest Suspected Armed Robber in Nasarawa - zagazola.org",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-17",
+        "lat": 8.475,
+        "lng": 8.2031,
+        "location": "Robber Area, Nasarawa State",
+        "source": "Zagazola Defense",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcVhUWFRORnROTHRTZWloUmVfRWVmazZuaG1wQkZnemFZb0p0T1FZcml4NHlYbUF5dlRpWHVsNW42RnRFa3RRN0lsN3g2UWkxelZLUUhpaW9BZ1RzU1ZUTHJMYUEwVUpOaG90Mkp5bTd6Yk1FQ3Y2M2lfQXV2M1JoMmVlR0tVVGJxUUU4MVg0MmdvMFNCcjRfR2xQMmQxQ2tkOVE?oc=5"
     }
 ]
