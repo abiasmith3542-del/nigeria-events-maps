@@ -2231,5 +2231,71 @@
         "location": "Production Area, Ondo State",
         "source": "Leadership News",
         "url": "https://leadership.ng/police-arrest-17-over-suspected-fake-ice-cream-production-in-ondo-state/"
+    },
+    {
+        "title": "Six arrested as CBN, DSS, police crackdown on illegal naira trading in Edo",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-17",
+        "lat": 6.5369,
+        "lng": 5.9906,
+        "location": "Trading Area, Edo State",
+        "source": "Daily Post Nigeria",
+        "url": "https://dailypost.ng/2026/12/17/six-arrested-as-cbn-dss-police-begin-crackdown-on-illegal-naira-trading-in-edo/"
+    },
+    {
+        "title": "Yobe ADC alleges attack on members, destruction of campaign materials",
+        "type": "突发涉安事件",
+        "level": "high",
+        "date": "2026-12-17",
+        "lat": 12.0012,
+        "lng": 11.5404,
+        "location": "Yobe State",
+        "source": "Vanguard National",
+        "url": "https://www.vanguardngr.com/2026/12/yobe-adc-alleges-attack-on-members-destruction-of-campaign-materials/"
+    },
+    {
+        "title": "Troops rescue six kidnapped victims in Kaduna forest",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-17",
+        "lat": 10.4844,
+        "lng": 7.5034,
+        "location": "Victims Area, Kaduna State",
+        "source": "Vanguard National",
+        "url": "https://www.vanguardngr.com/2026/12/troops-rescue-six-kidnapped-victims-in-kaduna-forest/"
+    },
+    {
+        "title": "Ogun police recover N25m stolen SUV, arrest two suspects",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-17",
+        "lat": 7.0318,
+        "lng": 3.4681,
+        "location": "Ogun State",
+        "source": "Vanguard National",
+        "url": "https://www.vanguardngr.com/2026/12/ogun-police-recover-n25m-stolen-suv-arrest-two-suspects/"
+    },
+    {
+        "title": "Nigeria’s power grid suffers second collapse in two days",
+        "type": "突发涉安事件",
+        "level": "low",
+        "date": "2026-12-17",
+        "lat": 9.9582,
+        "lng": 6.0065,
+        "location": "Niger State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/nigerias-power-grid-suffers-second-collapse-in-two-days/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Police arrest suspected arms courier in Kwara, seize three AK-47 rifles",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-17",
+        "lat": 8.4436,
+        "lng": 4.585,
+        "location": "Courier Area, Kwara State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/police-arrest-suspected-arms-courier-in-kwara-seize-three-ak-47-rifles/?utm_source=rss.punchng.com&utm_medium=web"
     }
 ]
