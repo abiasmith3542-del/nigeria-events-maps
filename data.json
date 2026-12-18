@@ -2451,5 +2451,49 @@
         "location": "Kaduna State",
         "source": "Daily Trust",
         "url": "https://dailytrust.com/kwankwaso-buhari-cried-after-surviving-kaduna-bomb-attack-with-armoured-car-i-bought/"
+    },
+    {
+        "title": "INEC sets December 31 deadline for PVC collection in Gombe",
+        "type": "突发涉安事件",
+        "level": "high",
+        "date": "2026-12-18",
+        "lat": 10.2445,
+        "lng": 11.2238,
+        "location": "Collection Area, Gombe State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/inec-sets-december-31-deadline-for-pvc-collection-in-gombe/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Kidnap: Families accuse Osun of neglect as bandits demand N1.24bn",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-18",
+        "lat": 7.4971,
+        "lng": 4.4404,
+        "location": "Osun State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/kidnap-families-accuse-osun-of-neglect-as-bandits-demand-n1-24bn/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Police recover more food meant for malnourished children amid diversion concerns in Katsina",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-18",
+        "lat": 12.5487,
+        "lng": 7.6601,
+        "location": "Concerns Area, Katsina State",
+        "source": "Premium Times",
+        "url": "https://www.premiumtimesng.com/health/health-news/933436-police-recover-more-food-meant-for-malnourished-children-amid-diversion-concerns-in-katsina.html"
+    },
+    {
+        "title": "Man arrested over alleged rape of minor in Edo",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-18",
+        "lat": 6.4798,
+        "lng": 5.9888,
+        "location": "Minor Area, Edo State",
+        "source": "Daily Trust",
+        "url": "https://dailytrust.com/man-arrested-over-alleged-rape-of-minor-in-edo/"
     }
 ]
