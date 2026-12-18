@@ -1,192 +1,5 @@
 [
     {
-        "title": "State Police: Agbakoba writes AGF, proposes checks on govs’ powers",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-12-10",
-        "lat": 9.0867,
-        "lng": 7.472,
-        "location": "Nigeria (General Area)",
-        "source": "Vanguard National",
-        "url": "https://www.vanguardngr.com/2026/12/state-police-agbakoba-writes-agf-proposes-checks-on-govs-powers/"
-    },
-    {
-        "title": "Kano confirms cholera outbreak in public school",
-        "type": "突发公共卫生疫情",
-        "level": "low",
-        "date": "2026-12-10",
-        "lat": 11.9722,
-        "lng": 8.5952,
-        "location": "Kano State",
-        "source": "Vanguard National",
-        "url": "https://www.vanguardngr.com/2026/12/kano-confirms-cholera-outbreak-in-public-school/"
-    },
-    {
-        "title": "Police arrest impersonator over motorcycle theft in Gombe",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-12-10",
-        "lat": 10.3239,
-        "lng": 11.1583,
-        "location": "Theft Area, Gombe State",
-        "source": "Vanguard National",
-        "url": "https://www.vanguardngr.com/2026/12/police-arrest-impersonator-over-motorcycle-theft-in-gombe/"
-    },
-    {
-        "title": "Amnesty demands rescue of 25 abducted Kogi students",
-        "type": "恐怖分子/土匪袭击",
-        "level": "high",
-        "date": "2026-12-10",
-        "lat": 7.7679,
-        "lng": 6.6972,
-        "location": "Kogi State",
-        "source": "Punch Metro",
-        "url": "https://punchng.com/amnesty-demands-rescue-of-25-abducted-kogi-students/?utm_source=rss.punchng.com&utm_medium=web"
-    },
-    {
-        "title": "Police arrest suspected cultist in Lagos, recover firearms, knife",
-        "type": "族群冲突/武装对抗",
-        "level": "medium",
-        "date": "2026-12-10",
-        "lat": 6.5133,
-        "lng": 3.3933,
-        "location": "Cultist Area, Lagos State",
-        "source": "Punch Metro",
-        "url": "https://punchng.com/police-arrest-suspected-cultist-in-lagos-recover-firearms-knife/?utm_source=rss.punchng.com&utm_medium=web"
-    },
-    {
-        "title": "Soldiers dismantle terror camps, rescue hostages in North West",
-        "type": "突发涉安事件",
-        "level": "high",
-        "date": "2026-12-10",
-        "lat": 8.9847,
-        "lng": 7.419,
-        "location": "Nigeria (General Area)",
-        "source": "Punch Metro",
-        "url": "https://punchng.com/soldiers-dismantle-terror-camps-rescue-hostages-in-north-west/?utm_source=rss.punchng.com&utm_medium=web"
-    },
-    {
-        "title": "Plateau attack: How Fulani leaders rescued 60 Christians – Pastor",
-        "type": "突发涉安事件",
-        "level": "high",
-        "date": "2026-12-10",
-        "lat": 9.5577,
-        "lng": 9.4613,
-        "location": "Plateau State",
-        "source": "Punch Metro",
-        "url": "https://punchng.com/plateau-attack-how-fulani-leaders-rescued-60-christians-pastor/?utm_source=rss.punchng.com&utm_medium=web"
-    },
-    {
-        "title": "120 Nigerians killed in South Africa in four years, says High Commission",
-        "type": "突发涉安事件",
-        "level": "high",
-        "date": "2026-12-10",
-        "lat": 9.9573,
-        "lng": 6.0436,
-        "location": "Niger State",
-        "source": "Punch Metro",
-        "url": "https://punchng.com/120-nigerians-killed-in-south-africa-in-four-years-says-high-commission/?utm_source=rss.punchng.com&utm_medium=web"
-    },
-    {
-        "title": "Lagos community protests demolitions, land takeover",
-        "type": "突发涉安事件",
-        "level": "low",
-        "date": "2026-12-10",
-        "lat": 6.5526,
-        "lng": 3.4342,
-        "location": "Lagos State",
-        "source": "Punch Metro",
-        "url": "https://punchng.com/lagos-community-protests-demolitions-land-takeover/?utm_source=rss.punchng.com&utm_medium=web"
-    },
-    {
-        "title": "NBA demands probe into attack on lawyer in Sokoto ",
-        "type": "突发涉安事件",
-        "level": "high",
-        "date": "2026-12-10",
-        "lat": 13.0039,
-        "lng": 5.2493,
-        "location": "Lawyer Area, Sokoto State",
-        "source": "Punch Metro",
-        "url": "https://punchng.com/nba-demands-probe-into-attack-on-lawyer-in-sokoto/?utm_source=rss.punchng.com&utm_medium=web"
-    },
-    {
-        "title": "Six injured, vehicles vandalised in Bauchi campaign clash ",
-        "type": "族群冲突/武装对抗",
-        "level": "high",
-        "date": "2026-12-10",
-        "lat": 10.4548,
-        "lng": 9.9999,
-        "location": "Vandalised Area, Bauchi State",
-        "source": "Punch Metro",
-        "url": "https://punchng.com/six-injured-vehicles-vandalised-in-bauchi-campaign-clash/?utm_source=rss.punchng.com&utm_medium=web"
-    },
-    {
-        "title": "Three people killed in Edo road accident",
-        "type": "突发涉安事件",
-        "level": "high",
-        "date": "2026-12-10",
-        "lat": 6.4897,
-        "lng": 6.0112,
-        "location": "Killed Area, Edo State",
-        "source": "Premium Times",
-        "url": "https://www.premiumtimesng.com/news/top-news/931389-three-people-killed-in-edo-road-accident.html"
-    },
-    {
-        "title": "South Africa Police gun down another Nigerian",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-12-10",
-        "lat": 9.9664,
-        "lng": 5.9688,
-        "location": "Niger State",
-        "source": "Daily Trust",
-        "url": "https://dailytrust.com/south-africa-police-gun-down-another-nigerian/"
-    },
-    {
-        "title": "Teacher killed, 25 students abducted in Kogi school attack – Police",
-        "type": "恐怖分子/土匪袭击",
-        "level": "high",
-        "date": "2026-12-10",
-        "lat": 7.8417,
-        "lng": 6.725,
-        "location": "Abducted Area, Kogi State",
-        "source": "Daily Trust",
-        "url": "https://dailytrust.com/teacher-killed-25-students-abducted-in-kogi-school-attack-police/"
-    },
-    {
-        "title": "Kaduna: 2 killed as mob attacks police, burns district head’s palace",
-        "type": "突发涉安事件",
-        "level": "high",
-        "date": "2026-12-10",
-        "lat": 10.5404,
-        "lng": 7.4834,
-        "location": "Kaduna State",
-        "source": "Daily Trust",
-        "url": "https://dailytrust.com/kaduna-2-killed-as-mob-attacks-police-burns-district-heads-palace/"
-    },
-    {
-        "title": "Troops Dismantle Terrorists’ Camps, Rescue Hostages in Kaduna, Zamfara, Kebbi - PRNigeria News",
-        "type": "恐怖分子/土匪袭击",
-        "level": "high",
-        "date": "2026-12-10",
-        "lat": 10.4794,
-        "lng": 7.4877,
-        "location": "Hostages Area, Kaduna State",
-        "source": "PRNigeria (Security)",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBud0s4UXV4Sk9vbm94M2hWSGgtU2t1VEJ0VmUyazZ1Y3NCUENpNG9BNkozb3hkY01KSW5rTTItcTdmRl9xNEJPRjQ4d0RETENYYlhVU1JaQk56cW1FX3FyOGlpZWNtQQ?oc=5"
-    },
-    {
-        "title": "Troops neutralise notorious kingpin in Kaduna",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-12-10",
-        "lat": 10.506,
-        "lng": 7.5274,
-        "location": "Kingpin Area, Kaduna State",
-        "source": "Daily Post Nigeria",
-        "url": "https://dailypost.ng/2026/12/10/troops-neutralise-notorious-kingpin-in-kaduna/"
-    },
-    {
         "title": "State Police: Oshoniyi hails Tinubu, NASS, govs, backs economic reforms",
         "type": "突发涉安事件",
         "level": "medium",
@@ -196,17 +9,6 @@
         "location": "Nigeria (General Area)",
         "source": "Vanguard National",
         "url": "https://www.vanguardngr.com/2026/12/state-police-oshoniyi-hails-tinubu-nass-govs-backs-economic-reforms/"
-    },
-    {
-        "title": "Suspected herdsmen kill woman, two sons in fresh Benue attack",
-        "type": "突发涉安事件",
-        "level": "high",
-        "date": "2026-12-10",
-        "lat": 7.3524,
-        "lng": 8.758,
-        "location": "Benue State",
-        "source": "Vanguard National",
-        "url": "https://www.vanguardngr.com/2026/12/suspected-herdsmen-kill-woman-two-sons-in-fresh-benue-attack/"
     },
     {
         "title": "10 arrested as police swoop on Osun cult hideouts",
@@ -306,61 +108,6 @@
         "location": "Kaduna State",
         "source": "Leadership News",
         "url": "https://leadership.ng/two-months-after-abduction-bandits-reject-n15m-move-15-niger-schoolgirls-to-kaduna-forest/"
-    },
-    {
-        "title": "Troops Eliminate Seven Members of Kidnap Syndicate in Bauchi - PRNigeria News",
-        "type": "恐怖分子/土匪袭击",
-        "level": "medium",
-        "date": "2026-12-10",
-        "lat": 10.5552,
-        "lng": 10.039,
-        "location": "Syndicate Area, Bauchi State",
-        "source": "PRNigeria (Security)",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE81Wkk0c0pVeUFwREVsLXNjbzlfSUhCMVZGWDFfSktiT1JQZXNMN0RrQ2VJYWxTbUFJejMxanE0SVJKRUs4QmZWTnFvWVBSTG9WZ015RVZySG5MTlZUaXdwSDVzMjdCZ0h1SXdFamY2REwwUQ?oc=5"
-    },
-    {
-        "title": "Troops Recover 74 Cows, 14 Rams After Farm Destruction in Plateau - ZAgazola",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-12-10",
-        "lat": 9.5463,
-        "lng": 9.5439,
-        "location": "Destruction Area, Plateau State",
-        "source": "Zagazola Defense",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZDVOTFdlZ1hONnZGNHJvWUdaS0RRaGM5M19XWlF5eEduYWtVRWhQcXEzVUpqbGhQcVNiYkRaYU13VDR1Wmt3MFVIcklWLS13eXI5UVo0Nzd4OUgtMTBDVmdvTERsWENrUENFd0F0MmVPanZBTWN6bzNJMUlxSC1MMDQ5U0RfbEx1QTZxNU56d0NiODRXQUNSUS05NTVHWTJmSnY4OHVkTE8tVW5zQ1E?oc=5"
-    },
-    {
-        "title": "Operation Rhino Fury: Troops Arrest Six Suspected Housebreakers in Jos East - ZAgazola",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-12-10",
-        "lat": 9.8948,
-        "lng": 8.8429,
-        "location": "Jos, Plateau State",
-        "source": "Zagazola Defense",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOEYxZXRLeU5YYW9Fblp0WWlQYzk3OER4SzBFdUZmeWYwVHN4b3ZEZGJYNGVVOFBQV0ZveEpaUE1wdXBVY20yaXdWd0UwWDU5M2o0YXM2SFl2d1c4aEFTNjFkbTM5WTlvcVphSEl6UnlpeVRRSGZodENKX2lyeURWVXJ5b0ZZSTRYMXdsVlFvVnJPQldBUU1mS2g4bnR2cWd4OF9mdlBvVGtHZm9QWWFQR1dNWnQtYlVRa2N3?oc=5"
-    },
-    {
-        "title": "Troops Neutralise Notorious Kidnap Kingpin Yahouza Mohammed Sani in Kaduna - ZAgazola",
-        "type": "恐怖分子/土匪袭击",
-        "level": "medium",
-        "date": "2026-12-10",
-        "lat": 10.4486,
-        "lng": 7.4865,
-        "location": "Sani Area, Kaduna State",
-        "source": "Zagazola Defense",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcHNSWjItYXpsWHE5ZmdaRHd4SzlLR0RhNmExRFVYWUlTRVdTOUNPZjR2LVJpMzlIYVhnQU4weVlIaG9IeE1yenIwRVRxYU9mRzdDbXFhTXVFZEJPNU1NTkNqZkdvdS1nYkVIcUwwTW4yeTN4VHJNUzR0dmNEbE03NlR0NWtDVjZZMUxKSWdscWs0WUN0bWMzVW9leEhFOUhVaGdHQkg2cEk0V3dxamFVV3VJQktJc0tyeEI0?oc=5"
-    },
-    {
-        "title": "Nigerian Troops Arrest Wanted Suspected Gunrunner In Plateau, Recover Motorcycle, Cash - Sahara Reporters",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-12-10",
-        "lat": 9.4813,
-        "lng": 9.5211,
-        "location": "Gunrunner Area, Plateau State",
-        "source": "Zagazola Defense",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQkhhZXUtRXZMR09YSWpqQ1puYnpLWGM5UVdTR1JleXFfSEV0WXdxQ3dsbW9qQURmMnFRWUxBRzE1ZVhNVXVPdmE4eUp6emNnQnVicWRhSnlHcXZKSzI1ZHhRX25zU280LU84RUFMUEFNUUVqUFppek5RenNPV3NCQks1b0ppVEpJV2ZnN2hudTdfcjlza2JGX0FlbkpBNlhTWUJabFNWZGVBMktZUXRWWVk5ODJMdENkaXRlNg?oc=5"
     },
     {
         "title": "Bandits reject N15m ransom for 15 abducted Niger schoolgirls",
@@ -2495,5 +2242,16 @@
         "location": "Victims Area, Katsina State",
         "source": "Daily Trust",
         "url": "https://dailytrust.com/police-arrest-218-suspects-rescue-5-kidnap-victims-in-katsina/"
+    },
+    {
+        "title": "Ogun driver steals Chinese employer’s N25m SUV, arrested in Kaduna",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-18",
+        "lat": 10.5141,
+        "lng": 7.4712,
+        "location": "Arrested Area, Kaduna State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/ogun-driver-steals-chinese-employers-n25m-suv-arrested-in-kaduna/?utm_source=rss.punchng.com&utm_medium=web"
     }
 ]
