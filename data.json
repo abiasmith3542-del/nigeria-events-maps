@@ -2319,5 +2319,82 @@
         "location": "Abuja (FCT)",
         "source": "Daily Trust",
         "url": "https://dailytrust.com/7-killed-as-trailer-crashes-on-abuja-lokoja-highway/"
+    },
+    {
+        "title": "Eyewitnesses recount moments before Lagos gas station explosion",
+        "type": "突发涉安事件",
+        "level": "low",
+        "date": "2026-12-19",
+        "lat": 6.513,
+        "lng": 3.3602,
+        "location": "Lagos State",
+        "source": "Vanguard National",
+        "url": "https://www.vanguardngr.com/2026/12/eyewitnesses-recount-moments-before-lagos-gas-station-explosion/"
+    },
+    {
+        "title": "Over 30 vehicles burnt in Lagos gas station explosion",
+        "type": "突发涉安事件",
+        "level": "low",
+        "date": "2026-12-19",
+        "lat": 6.563,
+        "lng": 3.4184,
+        "location": "Burnt Area, Lagos State",
+        "source": "Vanguard National",
+        "url": "https://www.vanguardngr.com/2026/12/over-30-vehicles-burnt-in-lagos-gas-station-explosion/"
+    },
+    {
+        "title": "Abia deputy gov denies recruiting IPOB members to attack Tinubu’s supporters",
+        "type": "突发涉安事件",
+        "level": "high",
+        "date": "2026-12-19",
+        "lat": 5.4176,
+        "lng": 7.4894,
+        "location": "Abia State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/abia-deputy-gov-denies-recruiting-ipob-members-to-attack-tinubus-supporters/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Yuletide: Police warn against sale, use of fireworks in Delta",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-19",
+        "lat": 5.5394,
+        "lng": 6.0475,
+        "location": "Fireworks Area, Delta State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/yuletide-police-warn-against-sale-use-of-fireworks-in-delta/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Police restrict trailer movement in Borno to 8.30pm",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-19",
+        "lat": 11.8104,
+        "lng": 13.1037,
+        "location": "Movement Area, Borno State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/police-restrict-trailer-movement-in-borno-to-8-30pm/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "42 cars damaged, three firefighters injured in Lagos gas station explosion",
+        "type": "突发涉安事件",
+        "level": "low",
+        "date": "2026-12-19",
+        "lat": 6.4817,
+        "lng": 3.4146,
+        "location": "Injured Area, Lagos State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/42-cars-damaged-three-firefighters-injured-in-lagos-gas-station-explosion/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Gas explosion injures three, damages 42 cars in Lagos",
+        "type": "突发涉安事件",
+        "level": "low",
+        "date": "2026-12-19",
+        "lat": 6.5167,
+        "lng": 3.4067,
+        "location": "Cars Area, Lagos State",
+        "source": "Premium Times",
+        "url": "https://www.premiumtimesng.com/news/top-news/933597-gas-explosion-injures-three-damages-42-cars-in-lagos.html"
     }
 ]
