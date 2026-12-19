@@ -2418,5 +2418,49 @@
         "location": "Kano State",
         "source": "Punch Metro",
         "url": "https://punchng.com/evening-recap-lagos-gas-explosion-damages-42-cars-tinubu-reacts-to-weeping-kano-supporter-other-top-stories/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Gunmen kill Plateau youth activist",
+        "type": "恐怖分子/土匪袭击",
+        "level": "medium",
+        "date": "2026-12-19",
+        "lat": 9.5408,
+        "lng": 9.532,
+        "location": "Plateau State",
+        "source": "Vanguard National",
+        "url": "https://www.vanguardngr.com/2026/12/gunmen-kill-plateau-youth-activist/"
+    },
+    {
+        "title": "Suspected cattle rustlers steal 43 cows in Osun, police recover 28",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-19",
+        "lat": 7.4945,
+        "lng": 4.45,
+        "location": "Cows Area, Osun State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/suspected-cattle-rustlers-steal-43-cows-in-osun-police-recover-28/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Troops Eliminate Four Terrorists, Recover Eight Motorcycles in Kaduna, Zamfara - PRNigeria News",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-19",
+        "lat": 10.4853,
+        "lng": 7.5473,
+        "location": "Motorcycles Area, Kaduna State",
+        "source": "PRNigeria (Security)",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5QUTlCTjE4YnNiZDRfVDZQRkdwTHVtR0ZqTkZoVzFwWkFlMlFCVVZCZ3BqQ1JxY3NxMzV4RjFmS2JvQW9jVmdFTXJBRi1aWmZCeVNoRGphSFdieTdFakJLc3hHMVNFUQ?oc=5"
+    },
+    {
+        "title": "Yuletide: CDS Directs Troops to Sustain Security Presence at Public Places - PRNigeria News",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-19",
+        "lat": 10.0309,
+        "lng": 6.0502,
+        "location": "Niger State",
+        "source": "PRNigeria (Security)",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9acGxFZkhxZ2dRX25vdE9Ealc1VVJMZjFGQ2p5VkxLc21hRzhNWG9nRW5EZWV0blNMQmc0OGM4dzJnbTRjRF9qZWN3a1JrTWxlMEdTTkwybE80Y2NxamUwZVU1bEFYM1Y4aV9CZDZR?oc=5"
     }
 ]
