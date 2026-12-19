@@ -2198,5 +2198,126 @@
         "location": "Ogun State",
         "source": "Punch Metro",
         "url": "https://punchng.com/nollywood-drama-deepens-as-abudu-filmone-ogunmola-blessing-clash/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Borno police set new movement time for trailers in Maiduguri",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-19",
+        "lat": 11.8821,
+        "lng": 13.1994,
+        "location": "Borno State",
+        "source": "Daily Post Nigeria",
+        "url": "https://dailypost.ng/2026/12/19/borno-police-set-new-movement-time-for-trailers-in-maiduguri/"
+    },
+    {
+        "title": "Osun police deploy personnel to Ikire motor park after takeover attempt",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-19",
+        "lat": 7.4625,
+        "lng": 4.4854,
+        "location": "Osun State",
+        "source": "Daily Post Nigeria",
+        "url": "https://dailypost.ng/2026/12/19/osun-police-deploy-personnel-to-ikire-motor-park-after-takeover-attempt/"
+    },
+    {
+        "title": "BREAKING: Explosion hits NIPCO gas plant in Lagos [VIDEO]",
+        "type": "突发涉安事件",
+        "level": "low",
+        "date": "2026-12-19",
+        "lat": 6.5324,
+        "lng": 3.3874,
+        "location": "Plant Area, Lagos State",
+        "source": "Daily Post Nigeria",
+        "url": "https://dailypost.ng/2026/12/19/explosion-hits-nipco-gas-plant-in-lagos-video/"
+    },
+    {
+        "title": "13,000 Mahamid Arabs expelled from Niger flood 6 LGs in Yobe, residents fear attack",
+        "type": "突发涉安事件",
+        "level": "high",
+        "date": "2026-12-19",
+        "lat": 10.0527,
+        "lng": 5.9628,
+        "location": "Niger State",
+        "source": "Daily Post Nigeria",
+        "url": "https://dailypost.ng/2026/12/19/13000-mahamid-arabs-expelled-from-niger-flood-6-lgs-in-yobe-residents-fear-attack/"
+    },
+    {
+        "title": "Former Katsina Senator Ahmed Sani Stores is dead",
+        "type": "突发涉安事件",
+        "level": "high",
+        "date": "2026-12-19",
+        "lat": 12.5363,
+        "lng": 7.5854,
+        "location": "Katsina State",
+        "source": "Daily Post Nigeria",
+        "url": "https://dailypost.ng/2026/12/19/former-katsina-central-senator-ahmed-sani-stores-dies/"
+    },
+    {
+        "title": "Katsina police arrest 218 suspects, rescue five kidnap victims",
+        "type": "恐怖分子/土匪袭击",
+        "level": "medium",
+        "date": "2026-12-19",
+        "lat": 12.5266,
+        "lng": 7.5749,
+        "location": "Katsina State",
+        "source": "Vanguard National",
+        "url": "https://www.vanguardngr.com/2026/12/katsina-police-arrest-218-suspects-rescue-five-kidnap-victims/"
+    },
+    {
+        "title": "Troops neutralise four terrorists, thwart ambush in Kaduna, Zamfara",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-19",
+        "lat": 10.4705,
+        "lng": 7.5002,
+        "location": "Ambush Area, Kaduna State",
+        "source": "Vanguard National",
+        "url": "https://www.vanguardngr.com/2026/12/troops-neutralise-four-terrorists-thwart-ambush-in-kaduna-zamfara/"
+    },
+    {
+        "title": "Ogun police train officers for 2027 elections, warn against electoral violence",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-19",
+        "lat": 6.9506,
+        "lng": 3.4694,
+        "location": "Ogun State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/ogun-police-train-officers-for-2027-elections-warn-against-electoral-violence/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Police urge ADC to postpone Atiku’s Kaduna rally over Remi Tinubu’s event",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-19",
+        "lat": 10.4805,
+        "lng": 7.5342,
+        "location": "Kaduna State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/police-urge-adc-to-postpone-atikus-kaduna-rally-over-remi-tinubus-event/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Soldiers foil Zamfara ambush, kill four terrorists",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-19",
+        "lat": 12.1789,
+        "lng": 6.2535,
+        "location": "Zamfara State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/soldiers-foil-zamfara-ambush-kill-four-terrorists/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "7 killed as trailer crashes on Abuja-Lokoja highway",
+        "type": "突发涉安事件",
+        "level": "high",
+        "date": "2026-12-19",
+        "lat": 9.0659,
+        "lng": 7.488,
+        "location": "Abuja (FCT)",
+        "source": "Daily Trust",
+        "url": "https://dailytrust.com/7-killed-as-trailer-crashes-on-abuja-lokoja-highway/"
     }
 ]
