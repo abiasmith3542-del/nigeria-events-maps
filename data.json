@@ -1,357 +1,5 @@
 [
     {
-        "title": "State Police: Oshoniyi hails Tinubu, NASS, govs, backs economic reforms",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-12-11",
-        "lat": 9.0651,
-        "lng": 7.5743,
-        "location": "Nigeria (General Area)",
-        "source": "Vanguard National",
-        "url": "https://www.vanguardngr.com/2026/12/state-police-oshoniyi-hails-tinubu-nass-govs-backs-economic-reforms/"
-    },
-    {
-        "title": "10 arrested as police swoop on Osun cult hideouts",
-        "type": "族群冲突/武装对抗",
-        "level": "medium",
-        "date": "2026-12-11",
-        "lat": 7.48,
-        "lng": 4.4862,
-        "location": "Osun State",
-        "source": "Punch Metro",
-        "url": "https://punchng.com/10-arrested-as-police-swoop-on-osun-cult-hideouts/?utm_source=rss.punchng.com&utm_medium=web"
-    },
-    {
-        "title": "Offa Poly suspends rector after  staff unions’ protest",
-        "type": "突发涉安事件",
-        "level": "low",
-        "date": "2026-12-11",
-        "lat": 9.0896,
-        "lng": 7.404,
-        "location": "Nigeria (General Area)",
-        "source": "Punch Metro",
-        "url": "https://punchng.com/offa-poly-suspends-rector-after-staff-unions-protest-2/?utm_source=rss.punchng.com&utm_medium=web"
-    },
-    {
-        "title": "76-year-old arrested for allegedly raping three Katsina minors",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-12-11",
-        "lat": 12.5234,
-        "lng": 7.5948,
-        "location": "Katsina State",
-        "source": "Punch Metro",
-        "url": "https://punchng.com/76-year-old-arrested-for-allegedly-raping-three-katsina-minors/?utm_source=rss.punchng.com&utm_medium=web"
-    },
-    {
-        "title": "Three Kogi students rescued, police hunt for remaining captives",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-12-11",
-        "lat": 7.8068,
-        "lng": 6.7615,
-        "location": "Kogi State",
-        "source": "Punch Metro",
-        "url": "https://punchng.com/three-kogi-students-rescued-police-hunt-for-remaining-captives/?utm_source=rss.punchng.com&utm_medium=web"
-    },
-    {
-        "title": "Gunmen kill mother, two sons in Benue community attack",
-        "type": "恐怖分子/土匪袭击",
-        "level": "high",
-        "date": "2026-12-11",
-        "lat": 7.3838,
-        "lng": 8.7348,
-        "location": "Sons Area, Benue State",
-        "source": "Punch Metro",
-        "url": "https://punchng.com/gunmen-kill-mother-two-sons-in-benue-community-attack/?utm_source=rss.punchng.com&utm_medium=web"
-    },
-    {
-        "title": "Five suspects arrested over rape of Bauchi teenager, others",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-12-11",
-        "lat": 10.5253,
-        "lng": 10.0089,
-        "location": "Bauchi State",
-        "source": "Punch Metro",
-        "url": "https://punchng.com/five-suspects-arrested-over-rape-of-bauchi-teenager-others/?utm_source=rss.punchng.com&utm_medium=web"
-    },
-    {
-        "title": "Police arrest 8,554 miscreants in Lagos in one year",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-12-11",
-        "lat": 6.5741,
-        "lng": 3.3672,
-        "location": "Miscreants Area, Lagos State",
-        "source": "Punch Metro",
-        "url": "https://punchng.com/police-arrest-8554-miscreants-in-lagos-in-one-year/?utm_source=rss.punchng.com&utm_medium=web"
-    },
-    {
-        "title": "Nasarawa Government Denies Tuberculosis Outbreak, Clarifies 5,000 Reported Cases",
-        "type": "突发公共卫生疫情",
-        "level": "low",
-        "date": "2026-12-11",
-        "lat": 8.4413,
-        "lng": 8.173,
-        "location": "Nasarawa State",
-        "source": "Leadership News",
-        "url": "https://leadership.ng/nasarawa-government-denies-tuberculosis-outbreak-clarifies-5000-reported-cases/"
-    },
-    {
-        "title": "Two Months After Abduction: Bandits Reject N15m, Move 15 Niger Schoolgirls To Kaduna Forest",
-        "type": "恐怖分子/土匪袭击",
-        "level": "high",
-        "date": "2026-12-11",
-        "lat": 10.4958,
-        "lng": 7.5232,
-        "location": "Kaduna State",
-        "source": "Leadership News",
-        "url": "https://leadership.ng/two-months-after-abduction-bandits-reject-n15m-move-15-niger-schoolgirls-to-kaduna-forest/"
-    },
-    {
-        "title": "Bandits reject N15m ransom for 15 abducted Niger schoolgirls",
-        "type": "恐怖分子/土匪袭击",
-        "level": "high",
-        "date": "2026-12-11",
-        "lat": 10.032,
-        "lng": 5.9915,
-        "location": "Niger State",
-        "source": "Daily Post Nigeria",
-        "url": "https://dailypost.ng/2026/12/11/bandits-reject-n15m-ransom-for-15-abducted-niger-schoolgirls/"
-    },
-    {
-        "title": "Niger Chief Judge tasks police on qualified prosecutors",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-12-11",
-        "lat": 9.9994,
-        "lng": 5.9752,
-        "location": "Niger State",
-        "source": "Daily Post Nigeria",
-        "url": "https://dailypost.ng/2026/12/11/niger-chief-judge-tasks-police-on-qualified-prosecutors/"
-    },
-    {
-        "title": "Yobe CP assesses attack on police division",
-        "type": "突发涉安事件",
-        "level": "high",
-        "date": "2026-12-11",
-        "lat": 11.9408,
-        "lng": 11.5077,
-        "location": "Yobe State",
-        "source": "Daily Post Nigeria",
-        "url": "https://dailypost.ng/2026/12/11/yobe-cp-assesses-attack-on-police-division/"
-    },
-    {
-        "title": "Kano court gives police seven days to produce fraud suspect",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-12-11",
-        "lat": 12.0571,
-        "lng": 8.5863,
-        "location": "Kano State",
-        "source": "Daily Post Nigeria",
-        "url": "https://dailypost.ng/2026/12/11/kano-court-gives-police-seven-days-to-produce-fraud-suspect/"
-    },
-    {
-        "title": "10 major companies hit by cyberattacks and data breaches in 2026",
-        "type": "突发涉安事件",
-        "level": "high",
-        "date": "2026-12-11",
-        "lat": 9.0212,
-        "lng": 7.5767,
-        "location": "Nigeria (General Area)",
-        "source": "Vanguard National",
-        "url": "https://www.vanguardngr.com/2026/12/10-major-companies-hit-by-cyberattacks-and-data-breaches-in-2026/"
-    },
-    {
-        "title": "Plateau attacks: Tinubu orders immediate rebuilding of razed homes",
-        "type": "突发涉安事件",
-        "level": "high",
-        "date": "2026-12-11",
-        "lat": 9.5547,
-        "lng": 9.5599,
-        "location": "Plateau State",
-        "source": "Vanguard National",
-        "url": "https://www.vanguardngr.com/2026/12/plateau-attacks-tinubu-orders-immediate-rebuilding-of-razed-homes/"
-    },
-    {
-        "title": "Jigawa senator backs Namadi’s second-term bid, attacks opposition",
-        "type": "突发涉安事件",
-        "level": "high",
-        "date": "2026-12-11",
-        "lat": 11.9422,
-        "lng": 9.6914,
-        "location": "Jigawa State",
-        "source": "Punch Metro",
-        "url": "https://punchng.com/jigawa-senator-backs-namadis-second-term-bid-attacks-opposition/?utm_source=rss.punchng.com&utm_medium=web"
-    },
-    {
-        "title": "Boko Haram insurgents kill four Customs officers in Yobe",
-        "type": "恐怖分子/土匪袭击",
-        "level": "high",
-        "date": "2026-12-11",
-        "lat": 12.0325,
-        "lng": 11.543,
-        "location": "Officers Area, Yobe State",
-        "source": "Punch Metro",
-        "url": "https://punchng.com/boko-haram-insurgents-kill-four-customs-officers-in-yobe/?utm_source=rss.punchng.com&utm_medium=web"
-    },
-    {
-        "title": "Tinubu orders immediate rebuilding of homes destroyed in Plateau attacks",
-        "type": "突发涉安事件",
-        "level": "high",
-        "date": "2026-12-11",
-        "lat": 9.5455,
-        "lng": 9.4751,
-        "location": "Destroyed Area, Plateau State",
-        "source": "Punch Metro",
-        "url": "https://punchng.com/tinubu-orders-immediate-rebuilding-of-homes-destroyed-in-plateau-attacks/?utm_source=rss.punchng.com&utm_medium=web"
-    },
-    {
-        "title": "Kebbi police parade 14 over rally violence, arraign lawmaker, three others",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-12-11",
-        "lat": 11.4746,
-        "lng": 4.2522,
-        "location": "Kebbi State",
-        "source": "Punch Metro",
-        "url": "https://punchng.com/kebbi-police-parade-14-over-rally-violence-arraign-lawmaker-three-others/?utm_source=rss.punchng.com&utm_medium=web"
-    },
-    {
-        "title": "Ekiti LG poll: Police announce five-hour vehicular movement restriction",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-12-11",
-        "lat": 7.6976,
-        "lng": 5.3039,
-        "location": "Ekiti State",
-        "source": "Punch Metro",
-        "url": "https://punchng.com/ekiti-lg-poll-police-announce-five-hour-vehicular-movement-restriction/?utm_source=rss.punchng.com&utm_medium=web"
-    },
-    {
-        "title": "Police crack down on illegal checkpoints, extortion in Delta",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-12-11",
-        "lat": 5.4924,
-        "lng": 6.0194,
-        "location": "Extortion Area, Delta State",
-        "source": "Punch Metro",
-        "url": "https://punchng.com/police-crack-down-on-illegal-checkpoints-extortion-in-delta/?utm_source=rss.punchng.com&utm_medium=web"
-    },
-    {
-        "title": "Customs officers shot dead, police vans set ablaze in Yobe",
-        "type": "恐怖分子/土匪袭击",
-        "level": "high",
-        "date": "2026-12-11",
-        "lat": 11.9853,
-        "lng": 11.4823,
-        "location": "Ablaze Area, Yobe State",
-        "source": "Daily Trust",
-        "url": "https://dailytrust.com/customs-officers-shot-dead-police-vans-set-ablaze-in-yobe/"
-    },
-    {
-        "title": "Police Arrest 3 ‘One-Chance’ Suspects, Rescue Woman in Lagos",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-12-11",
-        "lat": 6.4677,
-        "lng": 3.361,
-        "location": "Woman Area, Lagos State",
-        "source": "Daily Trust",
-        "url": "https://dailytrust.com/lagos-police-arrest-3-one-chance-suspects-rescue-woman/"
-    },
-    {
-        "title": "NDLEA raids 13 drug joints, arrests 62 suspects in Kano",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-12-11",
-        "lat": 12.0107,
-        "lng": 8.6391,
-        "location": "Suspects Area, Kano State",
-        "source": "Daily Trust",
-        "url": "https://dailytrust.com/ndlea-raids-13-drug-joints-arrests-62-suspects-in-kano/"
-    },
-    {
-        "title": "Two herders killed, 120 cattle rustled in Plateau",
-        "type": "恐怖分子/土匪袭击",
-        "level": "high",
-        "date": "2026-12-11",
-        "lat": 9.4712,
-        "lng": 9.4417,
-        "location": "Rustled Area, Plateau State",
-        "source": "Daily Trust",
-        "url": "https://dailytrust.com/two-herders-killed-120-cattle-rustled-in-plateau/"
-    },
-    {
-        "title": "Police arrest 2 drug suspects, recover 9 bags of Indian hemp in Katsina",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-12-11",
-        "lat": 12.5385,
-        "lng": 7.6045,
-        "location": "Hemp Area, Katsina State",
-        "source": "Daily Trust",
-        "url": "https://dailytrust.com/katsina-police-arrest-2-drug-suspects-recover-9-bags-of-indian-hemp/"
-    },
-    {
-        "title": "Plateau: Troops Arrest Wanted Gunrunner in Mangu - PRNigeria News",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-12-11",
-        "lat": 9.4749,
-        "lng": 9.4903,
-        "location": "Plateau State",
-        "source": "PRNigeria (Security)",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9vaGxhcmMwbWQ1R1lIZ3hzeTRPV01MQ0lRcHZIVEJFb2lOQXNOM2R1dEhXTVFYWDZxT0c2VENuVWZVZXNLQWJPcGd3djFNZHBvbTFXZ1V4T1oyQnkzR3RZSGpqNFJEUGpuWjdjUlN0WQ?oc=5"
-    },
-    {
-        "title": "PHOTO: Joint Troops Free 26 Hostages, Kill Suspected Kidnap Kingpin in Kaduna Operations - PRNigeria News",
-        "type": "恐怖分子/土匪袭击",
-        "level": "high",
-        "date": "2026-12-11",
-        "lat": 10.5224,
-        "lng": 7.5505,
-        "location": "Kingpin Area, Kaduna State",
-        "source": "PRNigeria (Security)",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5WVEthc3ZsVlItcTVtQzhVTEU1RHZqQ2hTXzc2Zm9LZ3pSMTFoUlJUbnVkaTBvTjNNY3BZVmFqaFg0MExmU3BBQVBPN1lXQ0xvRmxfNjZXYThTa3FBMUdBaEw4Um5rMDdE?oc=5"
-    },
-    {
-        "title": "Troops Recover 36 Cattle from Berom Militias After Killing of Two Fulani Herders in Plateau - ZAgazola",
-        "type": "恐怖分子/土匪袭击",
-        "level": "high",
-        "date": "2026-12-11",
-        "lat": 9.4792,
-        "lng": 9.4927,
-        "location": "Herders Area, Plateau State",
-        "source": "Zagazola Defense",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQS3NhSmZMVnRXQlZhZTFiZnY3YVpBN3c5bktweWdYcGs4TkxkLThfWkZWWXdtZkRUOXQtVVkwNDU4YmotbWM0X3p6djV1NENBekNjN19ybDFGeW9odG1oZmxudXdNZWF3SkVPR0dhdUNBUWZHYkVfclJraUpEeTA3dk5hWF9mdGE4R3Y4Z1VVUXZzOGZYTGIxb3pvdWJSSGptQ3NmRzRJYVRwMEF2T25ucGZoU0dfUlZ2SndWLWlJSGY0eXYtV3VDbGt5Q3lwcTVFdmtWdQ?oc=5"
-    },
-    {
-        "title": "Troops Rescue 26 Kidnap Victims, Including Eight Women And Three Children, In Kaduna - Sahara Reporters",
-        "type": "恐怖分子/土匪袭击",
-        "level": "medium",
-        "date": "2026-12-11",
-        "lat": 10.4818,
-        "lng": 7.5506,
-        "location": "Kaduna State",
-        "source": "Zagazola Defense",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeVY4ZGdDSTlTWWEzYUhiVnZwb25qOWhrb2xRVnh6eE1ta1hzblFiY1pKV2FKUDBRNzNsSDljR2U3SnhjeDRKcmp3MnlzZ3ozaTc1VTlJbVBwNDgwLXFOc3daRmh1NzVfdmtzOWk1OXkxUGEtRXpaZjN5THl6ZHdZenhUWkk3cklRbjBUVTRiTHBZMTNCNkxCMm40bjMzV2hmQ2ZIcTJzLUN1Zlk3aDV1ekhWMENtQkVpcVE?oc=5"
-    },
-    {
-        "title": "Troops rescue ’26 kidnap victims’ from bandit camps in Kaduna - TheCable",
-        "type": "恐怖分子/土匪袭击",
-        "level": "high",
-        "date": "2026-12-11",
-        "lat": 10.4641,
-        "lng": 7.5098,
-        "location": "Camps Area, Kaduna State",
-        "source": "Zagazola Defense",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeWpjU1JicktpRnVxWGZpcHNSOVg1X010N1QwZm9LeDZoWjU4Q0JRcFA4d25obU8yd2FxeXl6UWVUUGFsdWxQTHBPeERjWnJVcUlSNTFTZ1BYN1c1eGJkdy1zVExERnJRWklrOXlNLTB2TkthZDdLZTlWQVJZLVRzTFM3UlFWelU0ZDR2Ng?oc=5"
-    },
-    {
         "title": "2027 election: God will finally make Boko Haram, Nigeria’s troublers to rest - Oyedepo ",
         "type": "恐怖分子/土匪袭击",
         "level": "high",
@@ -482,28 +130,6 @@
         "location": "Oyo State",
         "source": "Premium Times",
         "url": "https://www.premiumtimesng.com/news/top-news/931902-oyo-petitions-police-over-igbohos-alleged-threats-against-makinde.html"
-    },
-    {
-        "title": "Police arraign Lagos hairstylist, woman for assault of 22-year-old",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-12-11",
-        "lat": 6.5844,
-        "lng": 3.3976,
-        "location": "Lagos State",
-        "source": "Premium Times",
-        "url": "https://www.premiumtimesng.com/news/top-news/931868-police-arraign-lagos-hairstylist-woman-for-assault-of-22-year-old.html"
-    },
-    {
-        "title": "Netanyahu Calls for Mass Protests Against Israel’s New Government After Losing Power - PRNigeria News",
-        "type": "突发涉安事件",
-        "level": "low",
-        "date": "2026-12-11",
-        "lat": 9.9636,
-        "lng": 6.0405,
-        "location": "Niger State",
-        "source": "PRNigeria (Security)",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5CMndXZVF1c0stOVJOMFVfMHpYcThYWHNkOFNBWDdGdUVESkQzbTY3SXdkdEpEdDVvNzJsekpvcndhdW13OC13R1RUSTAzLTVyXzZ5VzNQTDd5eDQ1RGZ2NXY4QklqQkhUMWc5YWE1MTY?oc=5"
     },
     {
         "title": "Adamawa bans night motorcycle operations after deadly attacks",
@@ -746,17 +372,6 @@
         "location": "Killed Area, Katsina State",
         "source": "Zagazola Defense",
         "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZmgxQmtUclpDRWhxeUFIUjZqOTdwQzdNTlhjQTY0dW02VzNJVlJYOUxveG1jemNBMHpjMzVjeUV4d3ZnTmpPUkxhZWhkNlRWMUtDbXh6TnhESk9mSmxVZ3E3WnFHeGhHTUtQOVoxdXpFa3kycjQwVzl4Wnc1Szk2eFczczBEUi1jeFM2dDR5bEJVbGpBTlVwOWp1N2t5emdsZjE3ME95MVJRS2FLOTJfVlBxaXN6MjdUaHVsclY2TWFjTVRzajZQd1A5RWs3VW8?oc=5"
-    },
-    {
-        "title": "Fallen Soldier Killed in Plateau Attacks Buried with Full Military Honours in Kaduna - ZAgazola",
-        "type": "突发涉安事件",
-        "level": "high",
-        "date": "2026-12-11",
-        "lat": 9.4846,
-        "lng": 9.5022,
-        "location": "Killed Area, Plateau State",
-        "source": "Zagazola Defense",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOME1RbnoyRGFEdURfZWRJRXZPdGlBVEtsVUpuYlVzbHVTQXhJeGN0d2RXc1NkZzFHQUpaY3haRF9lZlNQNldOcUtVZ01DajdmM21jS1B4TVZtdlZOdUkydW9CSW53YXVzblE5ZUVOZ0RLN21xekQwNXZwRXJldHhIclpWS2pFSm5GSDNNNXRabllPb1REaXc2UGYzaUlwTnNlN1YzQmZkR2hySmFTZGhtRkUzNVhzZ0hiXzR0eGpNZVV6SkQ1VVVaSg?oc=5"
     },
     {
         "title": "Alleged assassination attempt: Rivers Police must account for deaths during attack - Atiku ",
@@ -2495,5 +2110,82 @@
         "location": "Minor Area, Edo State",
         "source": "Daily Trust",
         "url": "https://dailytrust.com/man-arrested-over-alleged-rape-of-minor-in-edo/"
+    },
+    {
+        "title": "NDC collapses structure into APC in Kebbi",
+        "type": "突发涉安事件",
+        "level": "low",
+        "date": "2026-12-18",
+        "lat": 11.3903,
+        "lng": 4.1958,
+        "location": "Kebbi State",
+        "source": "Vanguard National",
+        "url": "https://www.vanguardngr.com/2026/12/ndc-collapses-structure-into-apc-in-kebbi/"
+    },
+    {
+        "title": "Bandits demand N1.24bn ransom for six abducted Osun victims",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-19",
+        "lat": 7.5131,
+        "lng": 4.5123,
+        "location": "Osun State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/bandits-demand-n1-24bn-ransom-for-six-abducted-osun-victims/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Burna Boy lands in fresh police trouble",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-19",
+        "lat": 9.0325,
+        "lng": 7.4894,
+        "location": "Nigeria (General Area)",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/burna-boy-lands-in-fresh-police-trouble/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Scandal: Popular Lagos pastor faces police probe",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-19",
+        "lat": 6.5688,
+        "lng": 3.365,
+        "location": "Lagos State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/scandal-popular-lagos-pastor-faces-police-probe/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Bandit leaders threatening 2027 polls may not survive – IG",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-19",
+        "lat": 9.0459,
+        "lng": 7.5611,
+        "location": "Nigeria (General Area)",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/bandit-leaders-threatening-2027-polls-may-not-survive-ig/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Ukraine strikes Russian bridge to Crimea",
+        "type": "突发涉安事件",
+        "level": "low",
+        "date": "2026-12-19",
+        "lat": 8.9629,
+        "lng": 7.528,
+        "location": "Nigeria (General Area)",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/ukraine-strikes-russian-bridge-to-crimea/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Troops Kill Two Terrorists, Rescue Hostage, Recover 24 Cows in Zamfara, Kebbi - PRNigeria News",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-18",
+        "lat": 11.4332,
+        "lng": 4.2213,
+        "location": "Kebbi State",
+        "source": "PRNigeria (Security)",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1TZkF3c3FaNEJSa3dlNnRmUXRubDg3dTZkM2dIejRnRGloMjJleG1IMmg2RXB3N19FaV9MSHg1Y2JJbDBWNDR3M09Nc3hlaGhIYWEzcGdhel9aUF9saFpMNGJzU3JTYks4cXNNTWhTRQ?oc=5"
     }
 ]
