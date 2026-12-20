@@ -1,203 +1,5 @@
 [
     {
-        "title": "2027 election: God will finally make Boko Haram, Nigeria’s troublers to rest - Oyedepo ",
-        "type": "恐怖分子/土匪袭击",
-        "level": "high",
-        "date": "2026-12-12",
-        "lat": 10.034,
-        "lng": 5.9403,
-        "location": "Niger State",
-        "source": "Daily Post Nigeria",
-        "url": "https://dailypost.ng/2026/12/12/2027-election-god-will-finally-make-boko-haram-nigerias-troublers-rest-oyedepo-spits-fire/"
-    },
-    {
-        "title": "Youths hijack FG tablet distribution, loot, flee with devices in Ondo",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-12-12",
-        "lat": 7.2647,
-        "lng": 5.2394,
-        "location": "Devices Area, Ondo State",
-        "source": "Daily Post Nigeria",
-        "url": "https://dailypost.ng/2026/12/12/youths-hijack-fg-tablet-distribution-loot-flee-with-devices-in-ondo/"
-    },
-    {
-        "title": "Arraign suspects before Christmas vacation - FCT Chief Judge directs Magistrates",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-12-12",
-        "lat": 9.028,
-        "lng": 7.5223,
-        "location": "Abuja (FCT)",
-        "source": "Daily Post Nigeria",
-        "url": "https://dailypost.ng/2026/12/12/arraign-suspects-before-christmas-vacation-fct-chief-judge-directs-magistrates/"
-    },
-    {
-        "title": "Gov Lawal seeks permanent Air Force base to tackle banditry in Zamfara",
-        "type": "恐怖分子/土匪袭击",
-        "level": "high",
-        "date": "2026-12-12",
-        "lat": 12.1741,
-        "lng": 6.2683,
-        "location": "Banditry Area, Zamfara State",
-        "source": "Daily Post Nigeria",
-        "url": "https://dailypost.ng/2026/12/12/gov-lawal-seeks-permanent-air-force-base-to-tackle-banditry-in-zamfara/"
-    },
-    {
-        "title": "Man arrested for allegedly impersonating Catholic priest in Imo  ",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-12-12",
-        "lat": 5.4619,
-        "lng": 7.0012,
-        "location": "Priest Area, Imo State",
-        "source": "Daily Post Nigeria",
-        "url": "https://dailypost.ng/2026/12/12/39-year-old-manunamba-arrested-for-allegedly-impersonating-catholic-priest-in-imo/"
-    },
-    {
-        "title": "Retired policemen’s pension: Between Disu’s intervention and Tinubu’s 80% approval",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-12-12",
-        "lat": 9.125,
-        "lng": 7.4311,
-        "location": "Nigeria (General Area)",
-        "source": "Vanguard National",
-        "url": "https://www.vanguardngr.com/2026/12/retired-policemens-pension-between-disus-intervention-and-tinubus-80-approval/"
-    },
-    {
-        "title": "Troops overrun bandit kingpin’s camp in Kaduna, recover arms",
-        "type": "恐怖分子/土匪袭击",
-        "level": "high",
-        "date": "2026-12-12",
-        "lat": 10.5416,
-        "lng": 7.5335,
-        "location": "Camp Area, Kaduna State",
-        "source": "Vanguard National",
-        "url": "https://www.vanguardngr.com/2026/12/troops-overrun-bandit-kingpins-camp-in-kaduna-recover-arms/"
-    },
-    {
-        "title": "Nasarawa journalist attacked after APC, SDP supporters clash",
-        "type": "族群冲突/武装对抗",
-        "level": "high",
-        "date": "2026-12-12",
-        "lat": 8.5401,
-        "lng": 8.1585,
-        "location": "Nasarawa State",
-        "source": "Vanguard National",
-        "url": "https://www.vanguardngr.com/2026/12/nasarawa-journalist-attacked-after-apc-sdp-supporters-clash/"
-    },
-    {
-        "title": "Many feared killed, several injured after blasts at Serbian factory",
-        "type": "突发涉安事件",
-        "level": "high",
-        "date": "2026-12-12",
-        "lat": 9.109,
-        "lng": 7.4841,
-        "location": "Nigeria (General Area)",
-        "source": "Punch Metro",
-        "url": "https://punchng.com/many-feared-killed-several-injured-after-blasts-at-serbian-factory/?utm_source=rss.punchng.com&utm_medium=web"
-    },
-    {
-        "title": "Female ex-Benue commissioner recounts threats, attacks while seeking office",
-        "type": "突发涉安事件",
-        "level": "high",
-        "date": "2026-12-12",
-        "lat": 7.3899,
-        "lng": 8.7255,
-        "location": "Benue State",
-        "source": "Punch Metro",
-        "url": "https://punchng.com/female-ex-benue-commissioner-recounts-threats-attacks-while-seeking-office/?utm_source=rss.punchng.com&utm_medium=web"
-    },
-    {
-        "title": "Police arrest 49-year-old man, recover firearms, charms in Ogun",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-12-12",
-        "lat": 6.9459,
-        "lng": 3.4556,
-        "location": "Charms Area, Ogun State",
-        "source": "Punch Metro",
-        "url": "https://punchng.com/police-arrest-49-year-old-man-recover-firearms-charms-in-ogun/?utm_source=rss.punchng.com&utm_medium=web"
-    },
-    {
-        "title": "Oyo petitions police over Igboho’s alleged threats against Makinde",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-12-12",
-        "lat": 7.9471,
-        "lng": 4.052,
-        "location": "Oyo State",
-        "source": "Premium Times",
-        "url": "https://www.premiumtimesng.com/news/top-news/931902-oyo-petitions-police-over-igbohos-alleged-threats-against-makinde.html"
-    },
-    {
-        "title": "Adamawa bans night motorcycle operations after deadly attacks",
-        "type": "突发涉安事件",
-        "level": "high",
-        "date": "2026-12-12",
-        "lat": 9.3425,
-        "lng": 12.4464,
-        "location": "Adamawa State",
-        "source": "Daily Post Nigeria",
-        "url": "https://dailypost.ng/2026/12/12/adamawa-bans-night-motorcycle-operations-after-deadly-attacks/"
-    },
-    {
-        "title": "MACBAN accuses governments of ignoring Fulani attack victims in Plateau",
-        "type": "突发涉安事件",
-        "level": "high",
-        "date": "2026-12-12",
-        "lat": 9.5222,
-        "lng": 9.4727,
-        "location": "Victims Area, Plateau State",
-        "source": "Daily Post Nigeria",
-        "url": "https://dailypost.ng/2026/12/12/macban-accuses-governments-of-ignoring-fulani-attack-victims-in-plateau/"
-    },
-    {
-        "title": "Plateau Attacks: Ezekiel Dachomo's allegations on TV false - Nigerian Army",
-        "type": "突发涉安事件",
-        "level": "high",
-        "date": "2026-12-12",
-        "lat": 9.4907,
-        "lng": 9.5506,
-        "location": "Plateau State",
-        "source": "Daily Post Nigeria",
-        "url": "https://dailypost.ng/2026/12/12/rev-ezekiel-dachomo-alleging-general-officer-commanding-3-division-was-present-in-barkin-ladi-during-the-recent-attack-but-refuses-to-provide-protection-false-army/"
-    },
-    {
-        "title": "Akwa Ibom police arrest two over gun servicing business",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-12-12",
-        "lat": 5.0374,
-        "lng": 7.8563,
-        "location": "Akwa Ibom State",
-        "source": "Vanguard National",
-        "url": "https://www.vanguardngr.com/2026/12/akwa-ibom-police-arrest-two-over-gun-servicing-business/"
-    },
-    {
-        "title": "Suspected herders kill 67-year-old farmer in Ondo",
-        "type": "恐怖分子/土匪袭击",
-        "level": "high",
-        "date": "2026-12-12",
-        "lat": 7.2403,
-        "lng": 5.2005,
-        "location": "Farmer Area, Ondo State",
-        "source": "Vanguard National",
-        "url": "https://www.vanguardngr.com/2026/12/suspected-herders-kill-67-year-old-farmer-in-ondo/"
-    },
-    {
-        "title": "ADC alleges assassination attempt on Atiku in Rivers; ‘two supporters killed’",
-        "type": "突发涉安事件",
-        "level": "high",
-        "date": "2026-12-12",
-        "lat": 4.7588,
-        "lng": 6.8432,
-        "location": "Atiku Area, Rivers State",
-        "source": "Vanguard National",
-        "url": "https://www.vanguardngr.com/2026/12/atiku-alleges-assassination-attempt-in-rivers-says-two-adc-supporters-killed/"
-    },
-    {
         "title": "Reform panel warns against federal, state police rivalry",
         "type": "突发涉安事件",
         "level": "medium",
@@ -240,138 +42,6 @@
         "location": "Nigeria (General Area)",
         "source": "Leadership News",
         "url": "https://leadership.ng/tinubu-apc-believe-in-political-plurality-condemn-alleged-attack-on-atiku/"
-    },
-    {
-        "title": "2027: Katsina Gov defends presentation of ‘repentant’ bandit at campaign rally",
-        "type": "恐怖分子/土匪袭击",
-        "level": "high",
-        "date": "2026-12-12",
-        "lat": 12.4544,
-        "lng": 7.6082,
-        "location": "Katsina State",
-        "source": "Daily Trust",
-        "url": "https://dailytrust.com/2027-radda-defends-presentation-of-repentant-bandit-at-rally/"
-    },
-    {
-        "title": "Edo: ‘We’re hunters’, arrested suspected kidnappers tell security operatives",
-        "type": "恐怖分子/土匪袭击",
-        "level": "medium",
-        "date": "2026-12-12",
-        "lat": 6.5593,
-        "lng": 6.0593,
-        "location": "Edo State",
-        "source": "Daily Trust",
-        "url": "https://dailytrust.com/edo-were-hunters-arrested-suspected-kidnappers-tell-security-operatives/"
-    },
-    {
-        "title": "‘Rivers is not a personal estate’, Atiku kicks over road blockade",
-        "type": "突发涉安事件",
-        "level": "low",
-        "date": "2026-12-12",
-        "lat": 4.7756,
-        "lng": 6.8213,
-        "location": "Rivers State",
-        "source": "Daily Trust",
-        "url": "https://dailytrust.com/rivers-is-not-a-personal-estate-atiku-kicks-over-road-blockade/"
-    },
-    {
-        "title": "Court Sentences DSS-Arrested Kidnapper to Life Imprisonment in Sokoto - PRNigeria News",
-        "type": "恐怖分子/土匪袭击",
-        "level": "medium",
-        "date": "2026-12-12",
-        "lat": 9.9868,
-        "lng": 6.023,
-        "location": "Niger State",
-        "source": "PRNigeria (Security)",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1qZ282cG8wb3RIYllScXpqaUV2YV9OR25kTkxxNlViUjdZenhoM09uS2RGRUhTWDFzQ21qY3RJd0Zvd2tMbW96cmNhMDdVMDJILV80ZHdveDJCMnJHRWpVc3RoSjZyVnBkczBTVTNCMA?oc=5"
-    },
-    {
-        "title": "Troops Arrest Suspected Boko Haram Informant at Bukarti Market in Yobe - ZAgazola",
-        "type": "恐怖分子/土匪袭击",
-        "level": "high",
-        "date": "2026-12-12",
-        "lat": 11.958,
-        "lng": 11.5201,
-        "location": "Market Area, Yobe State",
-        "source": "Zagazola Defense",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTFphNFliazI3c0stLXdJVUNrM01DUW9hUjNTNUlqSUNfcnNITVN5Sjg2U2JWaEUwQ3ZvS2N2ZG94SWhtVGFhTmlnblVnNlVyZ3AxZmVyTEJEcDJYMlRQdlVDdkxoYnJmN3pqLTVjZXlzMWRBMGpIWUZPWHlmN05BeXVBLXNQTnd1WFgtSDJ1WWlXX1VrOVJoQzQzb0NFLS1FcmlCZC1aem9QV2EyUnRMMzNyZFJIZw?oc=5"
-    },
-    {
-        "title": "Several bandits killed as troops repelled terrorists ambush on Gusau-Sokoto Road, three soldiers injured - ZAgazola",
-        "type": "恐怖分子/土匪袭击",
-        "level": "high",
-        "date": "2026-12-12",
-        "lat": 13.0077,
-        "lng": 5.2041,
-        "location": "Sokoto State",
-        "source": "Zagazola Defense",
-        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNV1BFU0FXSTBKMWlqNW54VlVtYnQyT0RuZnVuQkhCTFBQcmRseUg4UG5yVF84MF9BRTJNWGR4VENycDdrVXAzWnpVOFl1SjB4NnZBNHNZaVAyS2t0dmN1d0JCQ1JNVW11VnJiY0xaN2xZejNvY2tTVmxsUmdfM25jbmtJbk9qOEFnaEg2M2M3Y2RfVXpfWDlpNHd2T2h5NFZhdkxZRHRIaFJDaG1TMVltb1M4aDZqd3FyNTRlRlFVWENmQVZwbVRPSXRfeGk1MFFyaHBzcDNEbWVGN2x1Z0ZjNEZR?oc=5"
-    },
-    {
-        "title": "Troops Storm Bandit Camps in Kaduna, Rescue Six Kidnap Victims, Kill Two Criminals, Recover G3 Rifle - ZAgazola",
-        "type": "恐怖分子/土匪袭击",
-        "level": "high",
-        "date": "2026-12-12",
-        "lat": 10.5166,
-        "lng": 7.4905,
-        "location": "Camps Area, Kaduna State",
-        "source": "Zagazola Defense",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNY3ZReWpwSmNodUJvSUNLX3JRRkJNbHFpWDQxSDhrNXc0VkR6ZUZGdlZzakpvX3k0RUhRQWRMa3dXQjFKNnhMZ0Ric20xUTdLb2JYRW9nS2wtR3l0UUtpZjZqSDhSVU4tNUs2ejhseWNIdFVuaThUc2d5ZmEyekVMVnNEeFdZbV92LWFQMHpYZ1pGU2w1U0tBcEQ1TUp2UzNRWDNtaS14TnJfZVdqSXBiOHZnM2pSS3AxZGtMT1c0TGh3dVBjZDVUMk9obHdycWRiZTd3ZmJoLTdZQQ?oc=5"
-    },
-    {
-        "title": "Kidnappers Release Abducted Woman in Plateau After Four Days in Captivity - ZAgazola",
-        "type": "恐怖分子/土匪袭击",
-        "level": "high",
-        "date": "2026-12-12",
-        "lat": 9.4976,
-        "lng": 9.4706,
-        "location": "Woman Area, Plateau State",
-        "source": "Zagazola Defense",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQU1haeXR6TWRkOGY1dUdXblV0Tnp5MVM4VlV5RWk0cG0zQ21TRjlTWHMwTHliWURoUDYzV0pCMkF5YW00dGw4TXBYNzIzUUItNVVWYnpFTDdRRjVxQlRoMy1SUUw4SThYbGFWOUJoNkp3MVB4bXVsYWpSMFdXZkExQVI5Nlh1WEJEV20yQWFGbGpaNHBCSXV0c3lWV0VtdVI5QkR1Sk9kWFViNzJBSkdrT2I3ZmlETThXV0E?oc=5"
-    },
-    {
-        "title": "Troops Raid Bandit Leader’s Yellow One Million Camp, Recover Weapons, Police Uniforms, IEDs in Kaduna - ZAgazola",
-        "type": "恐怖分子/土匪袭击",
-        "level": "high",
-        "date": "2026-12-12",
-        "lat": 10.5111,
-        "lng": 7.5002,
-        "location": "Ieds Area, Kaduna State",
-        "source": "Zagazola Defense",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQalRoYXROaXFydm50S092Q1FsRHV4UTI5bUtubmx3NkNNRzRhRzZtdDlTZkNyLVJsVUhpZVRRWWRWSllnX19RSURUZWpVUy1MTHMyN0ZiNFN1UDZwS3F0RWtUWnBmVkdleWlQeDhvLVlxVDZLSlBkY3JGLTI2QkhBSTZiVjE3a0tyUUphSjI0OU5EMmNPZkZvOW41eUY0MUM0bDFNSmZxSWNSOGI5Nm9oYzRaYnlxM2tVODEybmRKWXgyTE15bC1YZW1venljMjJpZkQzbzlmeXlNQQ?oc=5"
-    },
-    {
-        "title": "OPEP Arrests Groom, Impounds Two Cars over Fake Gunshot Sounds at Wedding in Jos - ZAgazola",
-        "type": "恐怖分子/土匪袭击",
-        "level": "high",
-        "date": "2026-12-12",
-        "lat": 9.9112,
-        "lng": 8.801,
-        "location": "Wedding Area, Jos, Plateau State",
-        "source": "Zagazola Defense",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNakVGWF9la3pWV1ZjSzhtUEdSb0hfbk9jcF9Rd1hwQkktS2pieEVla0psRk5pYWdtcTlOVkRCRlB0V2F3ZlJJUkZweHd5WDRnVHY4alJTYV9Ic3FxMVpkYmlnMDVwOFdiRmhwd3ZWREFYYTlrTmJ2aWRIaHlJS01Ub2VvakUzMTlDUmtHTGdVc0tPSkVoa3Y1YmlaRndzajZLdFJtMko3QV9VWFZIUE1INURXaHRDRkpGd0dzMHhkNHp2QQ?oc=5"
-    },
-    {
-        "title": "Troops Hand Over 117 Rescued Kidnap Victims to Chikun, Kajuru Councils in Kaduna - ZAgazola",
-        "type": "恐怖分子/土匪袭击",
-        "level": "medium",
-        "date": "2026-12-12",
-        "lat": 10.4744,
-        "lng": 7.4598,
-        "location": "Councils Area, Kaduna State",
-        "source": "Zagazola Defense",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcWxlVUNHeEJIRjZ4b1ozaDJBb3RKYTBZNld3NzlWOHhpS3VBMWtNbEdBQk12dDBIT0N4WG44b2x2S205eHZpZGdvYXVnLVhPeHlDN3JjOExTYkprTzJ1WDYwTzdqQUFYcGRVZ1FQYVNrTHBGdzJMNExDMmZPbmZYaGg4aEdQd2EzZ3dwT2VqbFA0clNaNjN2eUxnRnNqWVJlWVl1d3k5V3RtMnVoSGduSWlHVVZla1ZuOUhWd054Ql8xZw?oc=5"
-    },
-    {
-        "title": "Infighting Claims: Notorious Bandit Leader Dan Lawai, Fighters Reportedly Killed in Katsina - ZAgazola",
-        "type": "族群冲突/武装对抗",
-        "level": "high",
-        "date": "2026-12-12",
-        "lat": 12.5281,
-        "lng": 7.61,
-        "location": "Killed Area, Katsina State",
-        "source": "Zagazola Defense",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZmgxQmtUclpDRWhxeUFIUjZqOTdwQzdNTlhjQTY0dW02VzNJVlJYOUxveG1jemNBMHpjMzVjeUV4d3ZnTmpPUkxhZWhkNlRWMUtDbXh6TnhESk9mSmxVZ3E3WnFHeGhHTUtQOVoxdXpFa3kycjQwVzl4Wnc1Szk2eFczczBEUi1jeFM2dDR5bEJVbGpBTlVwOWp1N2t5emdsZjE3ME95MVJRS2FLOTJfVlBxaXN6MjdUaHVsclY2TWFjTVRzajZQd1A5RWs3VW8?oc=5"
     },
     {
         "title": "Alleged assassination attempt: Rivers Police must account for deaths during attack - Atiku ",
@@ -471,17 +141,6 @@
         "location": "Fraud Area, Delta State",
         "source": "Punch Metro",
         "url": "https://punchng.com/police-arrest-two-brothers-over-suspected-cultism-internet-fraud-in-delta/?utm_source=rss.punchng.com&utm_medium=web"
-    },
-    {
-        "title": "Two killed as gunmen attack Atiku’s entourage in Rivers, ADC says",
-        "type": "恐怖分子/土匪袭击",
-        "level": "high",
-        "date": "2026-12-12",
-        "lat": 4.6956,
-        "lng": 6.8918,
-        "location": "Entourage Area, Rivers State",
-        "source": "Premium Times",
-        "url": "https://www.premiumtimesng.com/regional/south-south-regional/932024-two-killed-as-gunmen-attack-atikus-entourage-in-rivers-adc-says.html"
     },
     {
         "title": "Police arrest suspected drug dealer, recover 70 cannabis blocks in Kano",
@@ -2462,5 +2121,49 @@
         "location": "Niger State",
         "source": "PRNigeria (Security)",
         "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9acGxFZkhxZ2dRX25vdE9Ealc1VVJMZjFGQ2p5VkxLc21hRzhNWG9nRW5EZWV0blNMQmc0OGM4dzJnbTRjRF9qZWN3a1JrTWxlMEdTTkwybE80Y2NxamUwZVU1bEFYM1Y4aV9CZDZR?oc=5"
+    },
+    {
+        "title": "Lagos gas explosion destroys 42 cars",
+        "type": "突发涉安事件",
+        "level": "low",
+        "date": "2026-12-20",
+        "lat": 6.5271,
+        "lng": 3.3492,
+        "location": "Lagos State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/lagos-gas-explosion-destroys-42-cars/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Bandits cut off my son’s hand before killing 17 villagers — Plateau farmer",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-20",
+        "lat": 9.527,
+        "lng": 9.4643,
+        "location": "Plateau State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/bandits-cut-off-my-sons-hand-before-killing-17-villagers-plateau-farmer/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Police recover taser gun from Burna Boy",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-20",
+        "lat": 9.0148,
+        "lng": 7.4528,
+        "location": "Nigeria (General Area)",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/police-recover-taser-gun-from-burna-boy/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Tears As Gunmen Kill Youth Activist In Plateau",
+        "type": "恐怖分子/土匪袭击",
+        "level": "medium",
+        "date": "2026-12-20",
+        "lat": 9.4453,
+        "lng": 9.4956,
+        "location": "Activist Area, Plateau State",
+        "source": "Leadership News",
+        "url": "https://leadership.ng/gunmen-kill-youth-activist-in-plateau/"
     }
 ]
