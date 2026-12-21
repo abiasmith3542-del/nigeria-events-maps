@@ -2220,5 +2220,82 @@
         "location": "Nigeria (General Area)",
         "source": "Punch Metro",
         "url": "https://punchng.com/national-power-grid-collapses-18-times-in-three-years/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Enugu: NDC guber candidate alleges attacks on party members, seeks UK intervention",
+        "type": "突发涉安事件",
+        "level": "high",
+        "date": "2026-12-21",
+        "lat": 6.4879,
+        "lng": 7.4572,
+        "location": "Enugu State",
+        "source": "Vanguard National",
+        "url": "https://www.vanguardngr.com/2026/12/enugu-ndc-guber-candidate-alleges-attacks-on-party-members-seeks-uk-intervention/"
+    },
+    {
+        "title": "Police arrest 165 suspects, secure 54 convictions in crime crackdown",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-21",
+        "lat": 9.0562,
+        "lng": 7.4273,
+        "location": "Nigeria (General Area)",
+        "source": "Vanguard National",
+        "url": "https://www.vanguardngr.com/2026/12/police-arrest-165-suspects-secure-54-convictions-in-crime-crackdown/"
+    },
+    {
+        "title": "Bandits kill Imam, abduct 20 in Kaduna community",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-21",
+        "lat": 10.5584,
+        "lng": 7.4435,
+        "location": "Kaduna State",
+        "source": "Vanguard National",
+        "url": "https://www.vanguardngr.com/2026/12/bandits-kill-imam-abduct-20-in-kaduna-community/"
+    },
+    {
+        "title": "Adeleke announces rescue of seven kidnapped victims in Osun",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-21",
+        "lat": 7.5435,
+        "lng": 4.5253,
+        "location": "Victims Area, Osun State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/adeleke-announces-rescue-of-seven-kidnapped-victims-in-osun/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Abducted Osun chiefs, varsity students regain freedom",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-21",
+        "lat": 6.5245,
+        "lng": 6.0038,
+        "location": "Edo State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/abducted-osun-chiefs-varsity-students-regain-freedom/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Again, DSS Releases 2 IPOB Suspects, Approves ₦10m Compensation - PRNigeria News",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-21",
+        "lat": 9.9909,
+        "lng": 5.9772,
+        "location": "Niger State",
+        "source": "PRNigeria (Security)",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA5VmZDT0hYY2YwQmlCaUU1NVdIS2FmV0xsdVB4WFZmcmZzd0lwdTctS3MyOUpXM2VoVnY1bDktQW9zcVF1QTBaNDZCQ3RreXc0M0hUN2xEYjRubGNRNllxeVZZdEdockJZ?oc=5"
+    },
+    {
+        "title": "Human Rights Groups Petition NHRC Over Alleged Sexual Assault of Minor, ₦700,000 Police Extortion in Enugu - PRNigeria News",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-21",
+        "lat": 6.5153,
+        "lng": 7.5181,
+        "location": "Extortion Area, Enugu State",
+        "source": "PRNigeria (Security)",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4bnFxaDF3SGkxc2REeWZwS0xYd0lleS1kWUpxYXVRWTVaM2JWcHJ3MFk3VTkxZVNsWVhCbjFKN05yLW1UNnNGdWdDb1JLcUVHVUVqTkFFQzF3VG9LYVBPRmZWdHJ3anJrdm5HYVBuWQ?oc=5"
     }
 ]
