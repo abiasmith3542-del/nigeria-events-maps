@@ -2297,5 +2297,115 @@
         "location": "Extortion Area, Enugu State",
         "source": "PRNigeria (Security)",
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4bnFxaDF3SGkxc2REeWZwS0xYd0lleS1kWUpxYXVRWTVaM2JWcHJ3MFk3VTkxZVNsWVhCbjFKN05yLW1UNnNGdWdDb1JLcUVHVUVqTkFFQzF3VG9LYVBPRmZWdHJ3anJrdm5HYVBuWQ?oc=5"
+    },
+    {
+        "title": "Osun LG crisis: Police warn against violence over Appeal Court judgment",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-21",
+        "lat": 7.5499,
+        "lng": 4.4672,
+        "location": "Osun State",
+        "source": "Daily Post Nigeria",
+        "url": "https://dailypost.ng/2026/12/21/osun-lg-police-warn-against-violence-over-appeal-court-judgment/"
+    },
+    {
+        "title": "Customs hand over N34.86m, stolen Hilux to EFCC, Adamawa police",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-21",
+        "lat": 9.3454,
+        "lng": 12.4821,
+        "location": "Adamawa State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/customs-hand-over-n34-86m-stolen-hilux-to-efcc-adamawa-police/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Atiku visits Benue attack victims, urges FG to prioritise security",
+        "type": "突发涉安事件",
+        "level": "high",
+        "date": "2026-12-21",
+        "lat": 7.3088,
+        "lng": 8.8042,
+        "location": "Benue State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/atiku-visits-benue-attack-victims-urges-fg-to-prioritise-security/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "10 major demands of Plateau monarchs after deadly attacks",
+        "type": "突发涉安事件",
+        "level": "high",
+        "date": "2026-12-21",
+        "lat": 9.5021,
+        "lng": 9.4487,
+        "location": "Plateau State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/10-major-demands-of-plateau-monarchs-after-deadly-attacks/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Ogun communities protest pollution, blockage of ancestral river",
+        "type": "突发涉安事件",
+        "level": "low",
+        "date": "2026-12-21",
+        "lat": 6.9404,
+        "lng": 3.5523,
+        "location": "Ogun State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/ogun-communities-protest-pollution-blockage-of-ancestral-river/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Three held in Nigeria over romance scam as INTERPOL flags 5,760 suspects",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-21",
+        "lat": 10.0344,
+        "lng": 6.0498,
+        "location": "Held Area, Niger State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/three-held-in-nigeria-over-romance-scam-as-interpol-flags-5760-suspects/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Gunmen kill soldier in Abia",
+        "type": "恐怖分子/土匪袭击",
+        "level": "medium",
+        "date": "2026-12-21",
+        "lat": 5.3627,
+        "lng": 7.5532,
+        "location": "Abia State",
+        "source": "Premium Times",
+        "url": "https://www.premiumtimesng.com/news/top-news/933939-gunmen-kill-soldier-in-abia.html"
+    },
+    {
+        "title": "Oyo 2027: Adekanmbi, Otegbeye clash over local government autonomy, security during governorship debate",
+        "type": "族群冲突/武装对抗",
+        "level": "high",
+        "date": "2026-12-21",
+        "lat": 7.9948,
+        "lng": 4.0381,
+        "location": "Oyo State",
+        "source": "Premium Times",
+        "url": "https://www.premiumtimesng.com/news/top-news/933936-oyo-2027-adekanmbi-otegbeye-clash-over-local-government-autonomy-security-during-governorship-debate.html"
+    },
+    {
+        "title": "Police Neutralise Bandits, Recover IED Materials In Zamfara",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-21",
+        "lat": 12.0715,
+        "lng": 6.1788,
+        "location": "Materials Area, Zamfara State",
+        "source": "Leadership News",
+        "url": "https://leadership.ng/police-neutralise-bandits-recover-ied-materials-in-zamfara/"
+    },
+    {
+        "title": "Five Bandits Killed as Residents Repel Attack in Sokoto",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-21",
+        "lat": 13.049,
+        "lng": 5.2785,
+        "location": "Sokoto State",
+        "source": "Daily Trust",
+        "url": "https://dailytrust.com/five-bandits-killed-as-residents-repel-attack-in-sokoto/"
     }
 ]
