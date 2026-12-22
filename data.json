@@ -2242,5 +2242,82 @@
         "location": "Machines Area, Edo State",
         "source": "Daily Trust",
         "url": "https://dailytrust.com/suspected-drug-traffickers-arrested-with-cannabis-processing-machines-in-edo/"
+    },
+    {
+        "title": "Police, military kill suspected bandits in Zamfara gun battle",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-22",
+        "lat": 12.0658,
+        "lng": 6.2117,
+        "location": "Bandits Area, Zamfara State",
+        "source": "Daily Post Nigeria",
+        "url": "https://dailypost.ng/2026/12/22/police-military-kill-suspected-bandits-in-zamfara-gun-battle/"
+    },
+    {
+        "title": "2027: Thugs attack Peter Obi's supporters in Lagos [VIDEO]",
+        "type": "突发涉安事件",
+        "level": "high",
+        "date": "2026-12-22",
+        "lat": 6.5728,
+        "lng": 3.4104,
+        "location": "Supporters Area, Lagos State",
+        "source": "Daily Post Nigeria",
+        "url": "https://dailypost.ng/2026/12/22/2027-thugs-attack-peter-obis-supporters-in-lagos-video/"
+    },
+    {
+        "title": "Nigerian Army confirms soldier's death in Aba, says two suspects neutralised ",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-22",
+        "lat": 9.9617,
+        "lng": 6.029,
+        "location": "Niger State",
+        "source": "Daily Post Nigeria",
+        "url": "https://dailypost.ng/2026/12/22/nigerian-army-releases-statement-about-soldiers-death-in-aba-says-two-suspects-neutralised/"
+    },
+    {
+        "title": "'Give us our children back as Christmas gift' - Ndume begs security agencies over kidnapped victims",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-22",
+        "lat": 9.1197,
+        "lng": 7.4307,
+        "location": "Nigeria (General Area)",
+        "source": "Daily Post Nigeria",
+        "url": "https://dailypost.ng/2026/12/22/give-us-christmas-gift-of-our-children-back-ndume-begs-security-agencies-kidnapped-victims/"
+    },
+    {
+        "title": "Ndume urges Tinubu to rescue abducted Borno residents before Christmas",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-22",
+        "lat": 11.8834,
+        "lng": 13.1761,
+        "location": "Borno State",
+        "source": "Vanguard National",
+        "url": "https://www.vanguardngr.com/2026/12/ndume-urges-tinubu-to-rescue-abducted-borno-residents-before-christmas/"
+    },
+    {
+        "title": "Couple, son killed as truck crushes car on Lagos bridge",
+        "type": "突发涉安事件",
+        "level": "high",
+        "date": "2026-12-22",
+        "lat": 6.4683,
+        "lng": 3.4223,
+        "location": "Lagos State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/couple-son-killed-as-truck-crushes-car-on-lagos-bridge/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Police Rescue 7-Year-Old Kidnap Victim In Kano, Arrest Suspect",
+        "type": "恐怖分子/土匪袭击",
+        "level": "medium",
+        "date": "2026-12-22",
+        "lat": 12.0507,
+        "lng": 8.5671,
+        "location": "Victim Area, Kano State",
+        "source": "Leadership News",
+        "url": "https://leadership.ng/police-rescue-7-year-old-kidnapping-victim-in-kano-arrest-suspect/"
     }
 ]
