@@ -2319,5 +2319,93 @@
         "location": "Victim Area, Kano State",
         "source": "Leadership News",
         "url": "https://leadership.ng/police-rescue-7-year-old-kidnapping-victim-in-kano-arrest-suspect/"
+    },
+    {
+        "title": "PSC approves posting of CP Abimbola as Taraba police commissioner",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-22",
+        "lat": 8.0121,
+        "lng": 10.4821,
+        "location": "Taraba State",
+        "source": "Daily Post Nigeria",
+        "url": "https://dailypost.ng/2026/12/22/psc-approves-posting-of-cp-abimbola-as-taraba-commissioners-of-police/"
+    },
+    {
+        "title": "NDC alleges attacks on members in Lagos, seeks Tinubu, police intervention",
+        "type": "突发涉安事件",
+        "level": "high",
+        "date": "2026-12-22",
+        "lat": 6.5064,
+        "lng": 3.3262,
+        "location": "Members Area, Lagos State",
+        "source": "Vanguard National",
+        "url": "https://www.vanguardngr.com/2026/12/ndc-alleges-attacks-on-members-in-lagos-seeks-tinubu-police-intervention/"
+    },
+    {
+        "title": "Troops neutralise 14 terrorists in Adamawa offensive",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-22",
+        "lat": 9.3332,
+        "lng": 12.5151,
+        "location": "Terrorists Area, Adamawa State",
+        "source": "Vanguard National",
+        "url": "https://www.vanguardngr.com/2026/12/troops-neutralise-14-terrorists-in-adamawa-offensive/"
+    },
+    {
+        "title": "‎Gunmen abduct four sisters in Kogi, demand N150m ransom",
+        "type": "恐怖分子/土匪袭击",
+        "level": "medium",
+        "date": "2026-12-22",
+        "lat": 7.8259,
+        "lng": 6.7853,
+        "location": "Sisters Area, Kogi State",
+        "source": "Vanguard National",
+        "url": "https://www.vanguardngr.com/2026/12/gunmen-abduct-four-sisters-in-kogi-demand-n150m-ransom/"
+    },
+    {
+        "title": "Gunmen abduct widow, two children in Ondo",
+        "type": "恐怖分子/土匪袭击",
+        "level": "medium",
+        "date": "2026-12-22",
+        "lat": 7.3043,
+        "lng": 5.1909,
+        "location": "Children Area, Ondo State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/gunmen-abduct-widow-two-children-in-ondo/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Gunmen kill 6 in fresh Plateau attack",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-22",
+        "lat": 9.5134,
+        "lng": 9.4406,
+        "location": "Plateau State",
+        "source": "Daily Trust",
+        "url": "https://dailytrust.com/gunmen-kill-6-in-fresh-plateau-attack/"
+    },
+    {
+        "title": "Police arrest 3 suspected vehicle thieves in Rivers",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-22",
+        "lat": 4.7783,
+        "lng": 6.8431,
+        "location": "Thieves Area, Rivers State",
+        "source": "Daily Trust",
+        "url": "https://dailytrust.com/police-arrest-3-suspected-vehicle-thieves-in-rivers/"
+    },
+    {
+        "title": "Police Arrest 7,214 Suspects, Rescue 1,199 Hostages in 2026 – IGP Disu - PRNigeria News",
+        "type": "突发涉安事件",
+        "level": "high",
+        "date": "2026-12-22",
+        "lat": 10.0381,
+        "lng": 5.9756,
+        "location": "Niger State",
+        "source": "PRNigeria (Security)",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3aTdOYVlCQy1TQ29EZlpycTVRbXR2MDVmSERhcXE3NDgyN1Z4OUhjV0Z4QmtaTGJjQ2hKd1VvZ053d09Udm5QeExQX2tEREkzSDlmTFVnSzRJM0xnZ3BIR3BMRHI0ZXJINHc?oc=5"
     }
 ]
