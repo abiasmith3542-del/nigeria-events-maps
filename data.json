@@ -2605,5 +2605,148 @@
         "location": "Rivers State",
         "source": "Daily Trust",
         "url": "https://dailytrust.com/court-restrains-rivers-council-chair-police-from-stopping-ndc-rally/"
+    },
+    {
+        "title": "Police storm Pastor Jimmy Odukoya's Lagos home over bench warrant",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-23",
+        "lat": 6.5376,
+        "lng": 3.409,
+        "location": "Lagos State",
+        "source": "Daily Post Nigeria",
+        "url": "https://dailypost.ng/2026/12/23/police-storm-pastor-jimmy-odukoyas-lagos-home-over-bench-warrant/"
+    },
+    {
+        "title": "Otu's convoy accident: Cross River govt moves 3 victims to Calabar",
+        "type": "突发涉安事件",
+        "level": "low",
+        "date": "2026-12-23",
+        "lat": 5.796,
+        "lng": 8.456,
+        "location": "Cross River State",
+        "source": "Daily Post Nigeria",
+        "url": "https://dailypost.ng/2026/12/23/otus-convoy-accident-c-river-moves-3-critical-cases-of-accident-victims-to-calabar/"
+    },
+    {
+        "title": "Yuletide: Police deploy 6,000 personnel in Niger ",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-23",
+        "lat": 9.9471,
+        "lng": 5.9528,
+        "location": "Personnel Area, Niger State",
+        "source": "Daily Post Nigeria",
+        "url": "https://dailypost.ng/2026/12/23/christmas-niger-cp-deploys-6000-police-personnel-assures-residents-of-security/"
+    },
+    {
+        "title": "Terrorist sponsors' list: Why Nigerian Govt included US-based professional nurse Orabueze",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-23",
+        "lat": 10.0212,
+        "lng": 6.0384,
+        "location": "Niger State",
+        "source": "Daily Post Nigeria",
+        "url": "https://dailypost.ng/2026/12/23/terrorists-funders-list-why-nigerian-govt-included-us-based-professional-nurse-orabueze/"
+    },
+    {
+        "title": "Bandits kill 24 wood gatherers in Zamfara; attack wedding guests in Niger",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-23",
+        "lat": 9.9497,
+        "lng": 5.9666,
+        "location": "Guests Area, Niger State",
+        "source": "Vanguard National",
+        "url": "https://www.vanguardngr.com/2026/12/bandits-kill-24-wood-gatherers-in-zamfara-attack-wedding-guests-in-niger/"
+    },
+    {
+        "title": "Police arrest dismissed soldier over robbery, car snatching in Lagos",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-23",
+        "lat": 6.4775,
+        "lng": 3.3973,
+        "location": "Snatching Area, Lagos State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/police-arrest-dismissed-soldier-over-robbery-car-snatching-in-lagos/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Army kills three bandits, recovers weapons in Kogi",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-23",
+        "lat": 7.8016,
+        "lng": 6.7181,
+        "location": "Weapons Area, Kogi State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/army-kills-three-bandits-recovers-weapons-in-kogi/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Peter Obi asks Tinubu to order arrest of those behind alleged attacks on NDC supporters in Lagos",
+        "type": "突发涉安事件",
+        "level": "high",
+        "date": "2026-12-23",
+        "lat": 6.5571,
+        "lng": 3.3459,
+        "location": "Supporters Area, Lagos State",
+        "source": "Premium Times",
+        "url": "https://www.premiumtimesng.com/news/top-news/934344-peter-obi-asks-tinubu-to-order-arrest-of-those-behind-alleged-attacks-on-ndc-supporters-in-lagos.html"
+    },
+    {
+        "title": "Six killed in Plateau as gunmen strike despite security buildup",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-23",
+        "lat": 9.4686,
+        "lng": 9.5463,
+        "location": "Killed Area, Plateau State",
+        "source": "Premium Times",
+        "url": "https://www.premiumtimesng.com/news/top-news/934315-six-killed-in-plateau-as-gunmen-strike-despite-security-buildup.html"
+    },
+    {
+        "title": "Muhamid Arabs’ influx: Police minister urges vigilance in Yobe border communities ",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-23",
+        "lat": 12.0569,
+        "lng": 11.5472,
+        "location": "Vigilance Area, Yobe State",
+        "source": "Daily Trust",
+        "url": "https://dailytrust.com/muhamid-arabs-influx-police-minister-urges-vigilance-in-yobe-border-communities/"
+    },
+    {
+        "title": "Christmas: Police ban knockouts, firecrackers in Kano ",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-23",
+        "lat": 12.0197,
+        "lng": 8.5827,
+        "location": "Firecrackers Area, Kano State",
+        "source": "Daily Trust",
+        "url": "https://dailytrust.com/christmas-police-ban-knockouts-firecrackers-in-kano/"
+    },
+    {
+        "title": "Two Suspects Arrested as Customs Intercepts $432,600 Undeclared Cash at Kano Airport - PRNigeria News",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-23",
+        "lat": 11.9488,
+        "lng": 8.6374,
+        "location": "Cash Area, Kano State",
+        "source": "PRNigeria (Security)",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBKckdzSGtHVnhibGFGOEVYU1M2QjdicTRBVUF0UjAxZDZtVThfVE8yM1p6SE1ybHczdGNXc0N6TlJvODhybk5lSFk2VWtKeDNCRVNIM2Y1VV9ibkM4S1R5Y2ctVVJEWjJPQmVSRHpYMHo?oc=5"
+    },
+    {
+        "title": "Troops Eliminate 3 Bandits, Recover AK-47 Rifles in Kogi - PRNigeria News",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-23",
+        "lat": 7.8264,
+        "lng": 6.6885,
+        "location": "Rifles Area, Kogi State",
+        "source": "PRNigeria (Security)",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83cV9oR1MyREdpcnFRWW9jaTgtSGd5VzFHaUsxb1llSVpEOXpHQ1liNFJGbTlNbGRiNUYtajBLc240M1hyZHBLWFFlaHZZYUFqY0tFdFNuX09hQWF4V0Z6TmlWTTQzMFFjajVRTg?oc=5"
     }
 ]
