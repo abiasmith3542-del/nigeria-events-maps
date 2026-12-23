@@ -2748,5 +2748,27 @@
         "location": "Rifles Area, Kogi State",
         "source": "PRNigeria (Security)",
         "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83cV9oR1MyREdpcnFRWW9jaTgtSGd5VzFHaUsxb1llSVpEOXpHQ1liNFJGbTlNbGRiNUYtajBLc240M1hyZHBLWFFlaHZZYUFqY0tFdFNuX09hQWF4V0Z6TmlWTTQzMFFjajVRTg?oc=5"
+    },
+    {
+        "title": "Yuletide: Police ban fireworks, knockouts in Akwa Ibom ",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-23",
+        "lat": 5.0302,
+        "lng": 7.8641,
+        "location": "Knockouts Area, Akwa Ibom State",
+        "source": "Daily Post Nigeria",
+        "url": "https://dailypost.ng/2026/12/23/yuletide-police-ban-fireworks-knockouts-in-akwa-ibom/"
+    },
+    {
+        "title": "Oyo doctors demand allowances, better recruitment as strike continues",
+        "type": "突发涉安事件",
+        "level": "low",
+        "date": "2026-12-23",
+        "lat": 8.0344,
+        "lng": 4.0411,
+        "location": "Oyo State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/oyo-doctors-apologise-to-patients-over-strike-insist-on-welfare-demands/?utm_source=rss.punchng.com&utm_medium=web"
     }
 ]
