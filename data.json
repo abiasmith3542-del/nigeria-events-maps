@@ -1,126 +1,5 @@
 [
     {
-        "title": "IGP deploys AIG to Kogi as 13 abducted students remain in captivity",
-        "type": "恐怖分子/土匪袭击",
-        "level": "high",
-        "date": "2026-12-15",
-        "lat": 7.7675,
-        "lng": 6.7516,
-        "location": "Kogi State",
-        "source": "Vanguard National",
-        "url": "https://www.vanguardngr.com/2026/12/igp-deploys-aig-to-kogi-as-13-abducted-students-remain-in-captivity/"
-    },
-    {
-        "title": "13 dead, 11 injured in Abia expressway crash",
-        "type": "突发涉安事件",
-        "level": "high",
-        "date": "2026-12-15",
-        "lat": 5.387,
-        "lng": 7.5415,
-        "location": "Injured Area, Abia State",
-        "source": "Vanguard National",
-        "url": "https://www.vanguardngr.com/2026/12/13-dead-11-injured-in-abia-expressway-crash/"
-    },
-    {
-        "title": "Five-year-old twins kidnapped by Lagos house help regain freedom",
-        "type": "恐怖分子/土匪袭击",
-        "level": "high",
-        "date": "2026-12-15",
-        "lat": 6.4931,
-        "lng": 6.0239,
-        "location": "Edo State",
-        "source": "Punch Metro",
-        "url": "https://punchng.com/five-year-old-twins-kidnapped-by-lagos-house-help-regain-freedom/?utm_source=rss.punchng.com&utm_medium=web"
-    },
-    {
-        "title": "Police bust bank fraud, recover  $674,000, N31.8m in Lagos",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-12-15",
-        "lat": 6.5225,
-        "lng": 3.3959,
-        "location": "Lagos State",
-        "source": "Punch Metro",
-        "url": "https://punchng.com/police-bust-bank-fraud-recover-674000-n31-8m-in-lagos/?utm_source=rss.punchng.com&utm_medium=web"
-    },
-    {
-        "title": "Police arrest two suspected ‘one-chance’ robbers in Enugu",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-12-15",
-        "lat": 6.5341,
-        "lng": 7.4787,
-        "location": "Robbers Area, Enugu State",
-        "source": "Punch Metro",
-        "url": "https://punchng.com/police-arrest-two-suspected-one-chance-robbers-in-enugu/?utm_source=rss.punchng.com&utm_medium=web"
-    },
-    {
-        "title": "DSS, police arrest seven over Plateau community attacks, recover rifles",
-        "type": "突发涉安事件",
-        "level": "high",
-        "date": "2026-12-15",
-        "lat": 9.5241,
-        "lng": 9.481,
-        "location": "Plateau State",
-        "source": "Punch Metro",
-        "url": "https://punchng.com/dss-police-arrest-seven-over-plateau-community-attacks-recover-rifles/?utm_source=rss.punchng.com&utm_medium=web"
-    },
-    {
-        "title": "Sylva's Reported Arrest By UK Police Was At Instance of Nigerian Government -Sources - ZAgazola",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-12-15",
-        "lat": 10.0422,
-        "lng": 6.0115,
-        "location": "Niger State",
-        "source": "Zagazola Defense",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbUY2YVluU0tLTDZxR2poQkFCaFlqUENqaldZbnVlWDZadnFGeGVTVHRoM2ZTanFqMEtrZUlHaTF1dC0zeTJ2Nm93LWtBeXpZd1hRRHlwc0U4ZjhIS284OHI1c09xeElRdFd6UjI4RnlrZzZfWkNYV00zalpBSkFnTDJWZHd4TEVqOF8tc2hxSl9HaDlWdXBrdmJaYVJTSmFsX0RFc0xucm55YWQ2X3V6c1hQVTkybzgwNlNKR3dKTENTV0wyZEE?oc=5"
-    },
-    {
-        "title": "‘No illegal checkpoints found in FCT,’ Police declare",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-12-15",
-        "lat": 9.0252,
-        "lng": 7.5121,
-        "location": "Found Area, Abuja (FCT)",
-        "source": "Daily Post Nigeria",
-        "url": "https://dailypost.ng/2026/12/15/no-illegal-checkpoints-found-in-fct-police-declare/"
-    },
-    {
-        "title": "Senator Shehu Buba condoles with family of three brothers killed in Bauchi accident",
-        "type": "突发涉安事件",
-        "level": "high",
-        "date": "2026-12-15",
-        "lat": 10.5197,
-        "lng": 9.9554,
-        "location": "Killed Area, Bauchi State",
-        "source": "Daily Post Nigeria",
-        "url": "https://dailypost.ng/2026/12/15/senator-shehu-buba-condoles-with-family-of-three-brothers-killed-in-bauchi-accident/"
-    },
-    {
-        "title": "G20: Tinubu ambushed Trump for photo at summit he begged to attend - US lobby firm",
-        "type": "突发涉安事件",
-        "level": "high",
-        "date": "2026-12-15",
-        "lat": 9.054,
-        "lng": 7.4813,
-        "location": "Nigeria (General Area)",
-        "source": "Daily Post Nigeria",
-        "url": "https://dailypost.ng/2026/12/15/g20-tinubu-ambushed-trump-for-photo-it-was-shame-not-honour-us-lobby-firm/"
-    },
-    {
-        "title": "‘What is INEC afraid of’: NDC questions release of 100.6m voters register",
-        "type": "突发涉安事件",
-        "level": "medium",
-        "date": "2026-12-15",
-        "lat": 9.0507,
-        "lng": 7.5401,
-        "location": "Nigeria (General Area)",
-        "source": "Vanguard National",
-        "url": "https://www.vanguardngr.com/2026/12/what-is-inec-afraid-of-ndc-questions-release-of-100-6m-voters-register/"
-    },
-    {
         "title": "Anambra woman to die by hanging for killing policewoman, children",
         "type": "突发涉安事件",
         "level": "medium",
@@ -163,28 +42,6 @@
         "location": "Niger State",
         "source": "Punch Metro",
         "url": "https://punchng.com/fenerbahce-eye-nigerian-strikers/?utm_source=rss.punchng.com&utm_medium=web"
-    },
-    {
-        "title": "Lassa Fever: NCDC identifies kidney complications as major challenge in patient management",
-        "type": "突发公共卫生疫情",
-        "level": "low",
-        "date": "2026-12-15",
-        "lat": 9.1142,
-        "lng": 7.4445,
-        "location": "Nigeria (General Area)",
-        "source": "Premium Times",
-        "url": "https://www.premiumtimesng.com/health/health-news/932765-lassa-fever-ncdc-identifies-kidney-complications-as-major-challenge-in-patient-management.html"
-    },
-    {
-        "title": "Nigeria records 283 Lassa fever deaths as infections spread to 123 LGAs",
-        "type": "突发公共卫生疫情",
-        "level": "low",
-        "date": "2026-12-15",
-        "lat": 10.0275,
-        "lng": 5.9778,
-        "location": "Niger State",
-        "source": "Premium Times",
-        "url": "https://www.premiumtimesng.com/health/health-news/932632-nigeria-records-283-lassa-fever-deaths-as-infections-spread-to-123-lgas.html"
     },
     {
         "title": "Ekiti police declare crackdown on fireworks users, dealers ",
@@ -2550,5 +2407,104 @@
         "location": "Zangula Area, Borno State",
         "source": "Zagazola Defense",
         "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZmFKb2xwRFUzbUVDbVpta0ZvOHRiSmFCQzE3cEQ4SWdUYzJlUUxaT0dRaG5QTElEcVVTcGRoTnBLNENoUWo2WDVSdkZnMU9OOG9MaHRsOUZndzRUVHZSNEdiTTBGRTl4NEd0M0ZKS1JLUWRuRDJFdGVfS0w5bWhwdVBidzV1eFZqY1FtSXFyd3RXR1o4cTBLeDVTSDVvNFlXYmxGLUIzTng0Rmw2aFAtRlFzWGx5cVo5b3huaGRmR2RwVUU3N3pYcw?oc=5"
+    },
+    {
+        "title": "Christmas: Police intensify patrol across 14 Zamfara LGs",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-23",
+        "lat": 12.1256,
+        "lng": 6.2726,
+        "location": "Zamfara State",
+        "source": "Vanguard National",
+        "url": "https://www.vanguardngr.com/2026/12/christmas-police-intensify-patrol-across-14-zamfara-lgs/"
+    },
+    {
+        "title": "Plateau attacks: N’Central commission plans reconstruction, IDPs return",
+        "type": "突发涉安事件",
+        "level": "high",
+        "date": "2026-12-23",
+        "lat": 9.5054,
+        "lng": 9.4871,
+        "location": "Plateau State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/plateau-attacks-ncentral-commission-plans-reconstruction-idps-return/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Police arrest two over sale of banned fireworks in Bauchi",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-23",
+        "lat": 10.5396,
+        "lng": 9.9554,
+        "location": "Fireworks Area, Bauchi State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/police-arrest-two-over-sale-of-banned-fireworks-in-bauchi-2/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Borno CAN laments ‘black Christmas’ over abducted residents",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-23",
+        "lat": 11.8904,
+        "lng": 13.1467,
+        "location": "Borno State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/borno-can-laments-black-christmas-over-abducted-residents/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "One killed as suspected cultists clash during Lagos carnival",
+        "type": "族群冲突/武装对抗",
+        "level": "high",
+        "date": "2026-12-23",
+        "lat": 6.4973,
+        "lng": 3.424,
+        "location": "Lagos State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/one-killed-as-suspected-cultists-clash-during-lagos-carnival/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Gunmen abduct Ondo widow, two children months after husband’s killing",
+        "type": "恐怖分子/土匪袭击",
+        "level": "medium",
+        "date": "2026-12-23",
+        "lat": 7.2494,
+        "lng": 5.2004,
+        "location": "Ondo State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/gunmen-abduct-ondo-widow-two-children-months-after-husbands-killing/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "State Police: Who polices the governors?",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-23",
+        "lat": 9.115,
+        "lng": 7.5101,
+        "location": "Nigeria (General Area)",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/state-police-who-polices-the-governors/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Bandits kill over 30 villagers in Zamfara",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-22",
+        "lat": 12.1638,
+        "lng": 6.2786,
+        "location": "Villagers Area, Zamfara State",
+        "source": "Daily Trust",
+        "url": "https://dailytrust.com/bandits-kill-over-30-villagers-in-zamfara/"
+    },
+    {
+        "title": "Troops neutralise 14 Boko Haram insurgents in Adamawa",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-22",
+        "lat": 9.2755,
+        "lng": 12.5202,
+        "location": "Insurgents Area, Adamawa State",
+        "source": "Daily Trust",
+        "url": "https://dailytrust.com/troops-neutralise-14-boko-haram-insurgents-in-adamawa/"
     }
 ]
