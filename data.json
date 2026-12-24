@@ -2517,5 +2517,137 @@
         "location": "Kaduna State",
         "source": "Daily Trust",
         "url": "https://dailytrust.com/bandits-invade-kaduna-community-kill-1-abduct-10/"
+    },
+    {
+        "title": "Court stops police, AGF's action against Nestoil chairman over Otedola's petition",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-24",
+        "lat": 6.5436,
+        "lng": 6.0141,
+        "location": "Edo State",
+        "source": "Daily Post Nigeria",
+        "url": "https://dailypost.ng/2026/12/24/court-stops-police-agfs-action-against-nestoil-chairman-over-otedolas-petition/"
+    },
+    {
+        "title": "PSC appoints new police commissioners for Gombe, Kano",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-24",
+        "lat": 10.2793,
+        "lng": 11.2013,
+        "location": "Gombe State",
+        "source": "Daily Post Nigeria",
+        "url": "https://dailypost.ng/2026/12/24/psc-appoints-new-commissioners-of-police-for-gombe-kano-states/"
+    },
+    {
+        "title": "Yuletide: Report suspicious activities - Police urge Jigawa residents",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-24",
+        "lat": 11.9842,
+        "lng": 9.7603,
+        "location": "Jigawa State",
+        "source": "Daily Post Nigeria",
+        "url": "https://dailypost.ng/2026/12/24/christmas-new-year-report-suspicious-activities-jigawa-police-urge-residents/"
+    },
+    {
+        "title": "Amaechi Attack: Rivers police order investigation",
+        "type": "突发涉安事件",
+        "level": "high",
+        "date": "2026-12-24",
+        "lat": 4.6916,
+        "lng": 6.8467,
+        "location": "Rivers State",
+        "source": "Vanguard National",
+        "url": "https://www.vanguardngr.com/2026/12/amaechi-attack-rivers-police-order-investigation/"
+    },
+    {
+        "title": "Police arrest suspect, recover 389 ammunition rounds in Nasarawa",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-24",
+        "lat": 8.4916,
+        "lng": 8.1844,
+        "location": "Rounds Area, Nasarawa State",
+        "source": "Vanguard National",
+        "url": "https://www.vanguardngr.com/2026/12/police-arrest-suspect-recover-389-ammunition-rounds-in-nasarawa/"
+    },
+    {
+        "title": "Police assure Ekiti residents of crime-free Christmas, New Year celebrations",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-24",
+        "lat": 7.6124,
+        "lng": 5.2096,
+        "location": "Ekiti State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/police-assure-ekiti-residents-of-crime-free-christmas-new-year-celebrations/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Police arrest five robbery suspects in Kano, recover N1.9m",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-24",
+        "lat": 12.039,
+        "lng": 8.6065,
+        "location": "Suspects Area, Kano State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/police-arrest-five-robbery-suspects-in-kano-recover-n1-9m/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Police arrest 528 suspects, recover 149 firearms in Akwa Ibom",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-24",
+        "lat": 5.053,
+        "lng": 7.786,
+        "location": "Firearms Area, Akwa Ibom State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/police-arrest-528-suspects-recover-149-firearms-in-akwa-ibom/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Yuletide: Police tighten security, warn against reckless driving in Jigawa",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-24",
+        "lat": 12.0545,
+        "lng": 9.6959,
+        "location": "Driving Area, Jigawa State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/yuletide-police-tighten-security-warn-against-reckless-driving-in-jigawa/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Troops Rescue Kidnap Victim in Plateau After Four Days in Captivity - zagazola.org",
+        "type": "恐怖分子/土匪袭击",
+        "level": "medium",
+        "date": "2026-12-24",
+        "lat": 9.5099,
+        "lng": 9.478,
+        "location": "Victim Area, Plateau State",
+        "source": "Zagazola Defense",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNlEyR19sODE3RjRxUm9tQXBjWFBONjM1RjB5M21BMUVzQ2s0b3FlMmZLdVA1S2plb1dKbldwbEFRUTcxUExIVFVqTVpQbW1HUUdMOHljeHBQdGRER2hSTnl1azFsWDVTTUFFRFNwUXVyYnVIY21yMjE5dDRLNTBIS3RzMnRkWEljdDh2VGFJZVk1ZG9sTUhKaGphU09ia1NYeWV1R3FzdWt5dWY3R045Sml3?oc=5"
+    },
+    {
+        "title": "Troops Recover Stolen Motorcycle, Slaughtered Cow in Plateau - ZAgazola",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-24",
+        "lat": 9.5347,
+        "lng": 9.5106,
+        "location": "Plateau State",
+        "source": "Zagazola Defense",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcEtjdDliTVUxOS00ZnFpVE55THBXX0l1cy13cXR3aWJRejNHMXRNSnEzdVpmNmQ3VWlYNzJIUTVzY3ZBS1BsWnRjbTlZRHExZzFmTGNmdjVIaG9CQzNWbi1RUm9uRDYzLWEyY09pVzhndEJsc0JGSEhCTFJhSW5rcEQ3OFVYRWM5cXhJTjlPRmpyYUw0MkVqSWxHZm9BTjFYY2UxZFV4TQ?oc=5"
+    },
+    {
+        "title": "Troops Rescue Five Female Kidnap Victims Abandoned by Fleeing Bandits in Kogi - ZAgazola",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-24",
+        "lat": 7.8196,
+        "lng": 6.7123,
+        "location": "Bandits Area, Kogi State",
+        "source": "Zagazola Defense",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQa0VzQ2JaN18tV29hYVRNOWJvbmRIZzc5UmVheHYySnNKREZIa0xxc3M2Wm5tNTdQNnNKUDQycWRFTVVhRzY2Q3FEcG0xT1dfSHptM0JRMEpXNmktM3hVUzJyMjVDQkVfcm1FbHh5OExiTmxWdjQxY29hZ0duZ1NnRU5GN05CMnZCN2xkUjBfXzhkWDA3VDE0UUN2SkxOUkxsa2xORkJZOUMzcU81aEdjQ3huWl9FWlRYcG1TOHEwYw?oc=5"
     }
 ]
