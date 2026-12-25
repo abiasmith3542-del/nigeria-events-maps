@@ -2517,5 +2517,60 @@
         "location": "Niger State",
         "source": "WHO Africa Outbreaks",
         "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQeUkxYnktLUtGcHhLVU1OeS1sVklhZ196Q3gyRi1LVGhBMjNfQ0lpUUlpdXZTVzZ6OWY1b2FCS1lSem1BZnR6Y0swY1BsQnR3TkVYRTRvN3JCVXlZQS1iVXRTTkV1Wm0wem9oYTJrOERUcm90aTJxZjhWV0VmdVZob1hFTUwzWG1EbGNNaExsZlphY0tKUGY2YkZVd1FLRzRkQUxBZFNndjBWYlYtcGpqeWRUMEZ0SlVIM3V5QjNKSk1UaDlxelptcWt2eXRzTjE0Mlk3WlVBMzZXT2c1Um5zdS1HQ0tQcVZ0dEE?oc=5"
+    },
+    {
+        "title": "Army hands over Ifon accident victim’s remains to police",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-25",
+        "lat": 8.9929,
+        "lng": 7.5724,
+        "location": "Nigeria (General Area)",
+        "source": "Daily Post Nigeria",
+        "url": "https://dailypost.ng/2026/12/25/army-hands-over-ifon-accident-victims-remains-to-police/"
+    },
+    {
+        "title": "Army dismisses claims troops shot dead female passenger in Osun",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-25",
+        "lat": 7.4743,
+        "lng": 4.4845,
+        "location": "Passenger Area, Osun State",
+        "source": "Vanguard National",
+        "url": "https://www.vanguardngr.com/2026/12/army-dismisses-claims-troops-shot-dead-female-passenger-in-osun/"
+    },
+    {
+        "title": "Edo APM Assembly candidate, campaign team attacked",
+        "type": "突发涉安事件",
+        "level": "high",
+        "date": "2026-12-25",
+        "lat": 6.5143,
+        "lng": 6.0018,
+        "location": "Edo State",
+        "source": "Vanguard National",
+        "url": "https://www.vanguardngr.com/2026/12/edo-apm-assembly-candidate-campaign-team-attacked-2/"
+    },
+    {
+        "title": "Mob kills fleeing suspect as police recover ammunition in Nasarawa",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-25",
+        "lat": 8.522,
+        "lng": 8.2215,
+        "location": "Ammunition Area, Nasarawa State",
+        "source": "Vanguard National",
+        "url": "https://www.vanguardngr.com/2026/12/mob-kills-fleeing-suspect-as-police-recover-ammunition-in-nasarawa/"
+    },
+    {
+        "title": "2 killed in fresh attack on Benue community",
+        "type": "突发涉安事件",
+        "level": "high",
+        "date": "2026-12-25",
+        "lat": 7.3633,
+        "lng": 8.7136,
+        "location": "Benue State",
+        "source": "Daily Trust",
+        "url": "https://dailytrust.com/2-killed-in-fresh-attack-on-benue-community-3/"
     }
 ]
