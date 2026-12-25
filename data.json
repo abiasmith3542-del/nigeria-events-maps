@@ -2572,5 +2572,115 @@
         "location": "Benue State",
         "source": "Daily Trust",
         "url": "https://dailytrust.com/2-killed-in-fresh-attack-on-benue-community-3/"
+    },
+    {
+        "title": "Protest in Cross River as 19 die in APC rice sharing stampede [VIDEO]",
+        "type": "突发涉安事件",
+        "level": "low",
+        "date": "2026-12-25",
+        "lat": 5.7206,
+        "lng": 8.5324,
+        "location": "Protest Area, Cross River State",
+        "source": "Daily Post Nigeria",
+        "url": "https://dailypost.ng/2026/12/25/christmas-rice-stampede-protest-erupts-in-cross-river-video/"
+    },
+    {
+        "title": "NSCDC arrests 23 suspects over illegal mining in Ondo",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-25",
+        "lat": 7.2719,
+        "lng": 5.1608,
+        "location": "Mining Area, Ondo State",
+        "source": "Vanguard National",
+        "url": "https://www.vanguardngr.com/2026/12/nscdc-arrests-23-suspects-over-illegal-mining-in-ondo/"
+    },
+    {
+        "title": "19 dead, 12 injured during scramble for Christmas rice in Calabar",
+        "type": "突发涉安事件",
+        "level": "high",
+        "date": "2026-12-25",
+        "lat": 9.0483,
+        "lng": 7.4114,
+        "location": "Nigeria (General Area)",
+        "source": "Vanguard National",
+        "url": "https://www.vanguardngr.com/2026/12/christmas-day-tragedy-19-dead-12-injured-during-scramble-for-rice-in-calabar/"
+    },
+    {
+        "title": "Security operatives foil Plateau attack, kill bandit – Mutfwang",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-25",
+        "lat": 9.4937,
+        "lng": 9.5101,
+        "location": "Plateau State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/security-operatives-foil-plateau-attack-kill-bandit-mutfwang/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Army kills four terrorists, rescues 25 abductees in Niger",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-25",
+        "lat": 10.0405,
+        "lng": 6.0423,
+        "location": "Abductees Area, Niger State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/army-kills-four-terrorists-rescues-25-abductees-in-niger/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Troops kill four terrorists, rescue 25 kidnapped victims in Niger",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-25",
+        "lat": 10.0203,
+        "lng": 5.9924,
+        "location": "Victims Area, Niger State",
+        "source": "Premium Times",
+        "url": "https://www.premiumtimesng.com/news/top-news/934770-troops-kill-four-terrorists-rescue-25-kidnapped-victims-in-niger.html"
+    },
+    {
+        "title": "Police Rescue 21 Children, Kill Bandits In Zamfara",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-25",
+        "lat": 12.084,
+        "lng": 6.2087,
+        "location": "Bandits Area, Zamfara State",
+        "source": "Leadership News",
+        "url": "https://leadership.ng/police-rescue-21-children-kill-bandits-in-zamfara/"
+    },
+    {
+        "title": "Yuletide: NEMA, FRSC Launch operation to reduce road accidents",
+        "type": "突发涉安事件",
+        "level": "low",
+        "date": "2026-12-25",
+        "lat": 9.025,
+        "lng": 7.5724,
+        "location": "Nigeria (General Area)",
+        "source": "Daily Trust",
+        "url": "https://dailytrust.com/yuletide-nema-frsc-launch-operation-to-reduce-road-accidents/"
+    },
+    {
+        "title": "Gwarzo: Kano NDC supporters protest in court, demand judgement copy",
+        "type": "突发涉安事件",
+        "level": "low",
+        "date": "2026-12-25",
+        "lat": 11.9521,
+        "lng": 8.6397,
+        "location": "Kano State",
+        "source": "Daily Trust",
+        "url": "https://dailytrust.com/gwarzo-kano-ndc-supporters-protest-in-court-demand-judgement-copy/"
+    },
+    {
+        "title": "INEC, police warn as Bauchi gov’ship candidates sign peace accord",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-25",
+        "lat": 10.5106,
+        "lng": 10.0572,
+        "location": "Bauchi State",
+        "source": "Daily Trust",
+        "url": "https://dailytrust.com/inec-police-warn-as-bauchi-govship-candidates-sign-peace-accord/"
     }
 ]
