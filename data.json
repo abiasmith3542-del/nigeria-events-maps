@@ -2682,5 +2682,60 @@
         "location": "Bauchi State",
         "source": "Daily Trust",
         "url": "https://dailytrust.com/inec-police-warn-as-bauchi-govship-candidates-sign-peace-accord/"
+    },
+    {
+        "title": "Police neutralise bandit, recover rifle, arrest suspect over motorcyclist’s murder in Benue",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-25",
+        "lat": 7.2943,
+        "lng": 8.6936,
+        "location": "Murder Area, Benue State",
+        "source": "Vanguard National",
+        "url": "https://www.vanguardngr.com/2026/12/police-neutralise-bandit-recover-rifle-arrest-suspect-over-motorcyclists-murder-in-benue/"
+    },
+    {
+        "title": "Troops neutralize 4 terrorists in Niger State, rescue 25 kidnapped victims",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-25",
+        "lat": 9.9704,
+        "lng": 5.9743,
+        "location": "Terrorists Area, Niger State",
+        "source": "Vanguard National",
+        "url": "https://www.vanguardngr.com/2026/12/troops-neutralize-4-terrorists-in-niger-state-rescue-25-kidnapped-victims/"
+    },
+    {
+        "title": "EFCC Investigates Two Suspects Over Undeclared $432,600 At Kano Airport",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-25",
+        "lat": 12.0469,
+        "lng": 8.5888,
+        "location": "Kano State",
+        "source": "Leadership News",
+        "url": "https://leadership.ng/efcc-investigates-two-suspects-over-undeclared-432600-at-kano-airport/"
+    },
+    {
+        "title": "Six killed, houses burnt in fresh B/Haram attack on Adamawa communities",
+        "type": "突发涉安事件",
+        "level": "high",
+        "date": "2026-12-25",
+        "lat": 9.3196,
+        "lng": 12.475,
+        "location": "Adamawa State",
+        "source": "Daily Trust",
+        "url": "https://dailytrust.com/six-killed-houses-burnt-in-fresh-b-haram-attack-on-adamawa-communities/"
+    },
+    {
+        "title": "Troops Foil Terrorist Ambush After IED Explosions Along Monguno-Maiduguri Road - PRNigeria News",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-25",
+        "lat": 10.0489,
+        "lng": 5.9597,
+        "location": "Niger State",
+        "source": "PRNigeria (Security)",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBSb2hpcG1nYnZ5MEtEV3lEcUU1cVcxcmRpTHVfZE93VkFHSERIZ01FaTJzZkEyLTFYZHVDaDFWWkhXdGxBb0lRVndRRFNIb2twYXpZSlhYSDdQZm11UmY2RkFPc2VmVlU1LVRNTG4td3BUZw?oc=5"
     }
 ]
