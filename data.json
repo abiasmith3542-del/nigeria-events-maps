@@ -2759,5 +2759,71 @@
         "location": "Motorcycles Area, Sokoto State",
         "source": "Daily Trust",
         "url": "https://dailytrust.com/troops-kill-lakurawa-terrorists-recover-rifles-motorcycles-in-sokoto/"
+    },
+    {
+        "title": "BREAKING: Army, Police, DSS rescue four abducted girls from bandits in Kogi",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-26",
+        "lat": 7.7685,
+        "lng": 6.781,
+        "location": "Bandits Area, Kogi State",
+        "source": "Daily Post Nigeria",
+        "url": "https://dailypost.ng/2026/12/26/army-police-dss-rescue-four-abducted-girls-from-bandits-in-kogi/"
+    },
+    {
+        "title": "Jigawa police ask organisers to notify them before sharing palliatives",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-26",
+        "lat": 11.9652,
+        "lng": 9.7802,
+        "location": "Jigawa State",
+        "source": "Daily Post Nigeria",
+        "url": "https://dailypost.ng/2026/12/26/jigawa-police-ask-organisers-to-notify-them-before-sharing-palliatives/"
+    },
+    {
+        "title": "Kano police warn giveaway organisers to ensure crowd safety",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-26",
+        "lat": 12.0418,
+        "lng": 8.5959,
+        "location": "Kano State",
+        "source": "Daily Post Nigeria",
+        "url": "https://dailypost.ng/2026/12/26/kano-police-warn-giveaway-organisers-to-ensure-crowd-safety/"
+    },
+    {
+        "title": "Stampedes: Police order strict crowd control at public gatherings in Nasarawa",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-26",
+        "lat": 8.4701,
+        "lng": 8.1068,
+        "location": "Gatherings Area, Nasarawa State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/stampedes-police-order-strict-crowd-control-at-public-gatherings-in-nasarawa/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Nigerian arrested for allegedly leading prostitution ring in Vietnam",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-26",
+        "lat": 10.0455,
+        "lng": 5.9629,
+        "location": "Niger State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/nigerian-arrested-for-allegedly-leading-prostitution-ring-in-vietnam/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Stampede: Gombe Police Direct Organisers To Seek Clearance Before Giveaways",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-26",
+        "lat": 10.3154,
+        "lng": 11.1545,
+        "location": "Gombe State",
+        "source": "Daily Trust",
+        "url": "https://dailytrust.com/stampede-gombe-police-direct-organisers-to-seek-clearance-before-giveaways/"
     }
 ]
