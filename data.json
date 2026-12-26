@@ -2506,5 +2506,159 @@
         "location": "Benue State",
         "source": "Daily Trust",
         "url": "https://dailytrust.com/police-rescue-abducted-19-victims-on-benue-road/"
+    },
+    {
+        "title": "Police launch bush clearance operation in Ogun forests on Christmas Day",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-26",
+        "lat": 6.9737,
+        "lng": 3.5031,
+        "location": "Operation Area, Ogun State",
+        "source": "Daily Post Nigeria",
+        "url": "https://dailypost.ng/2026/12/26/police-launch-bush-clearance-operation-in-ogun-forests-on-christmas-day/"
+    },
+    {
+        "title": "Stampedes: CP orders early police notification for public events",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-26",
+        "lat": 9.0608,
+        "lng": 7.4185,
+        "location": "Nigeria (General Area)",
+        "source": "Vanguard National",
+        "url": "https://www.vanguardngr.com/2026/12/stampedes-cp-orders-early-police-notification-for-public-events/"
+    },
+    {
+        "title": "Army repels suspected Lakurawa attack in Kebbi on Christmas day",
+        "type": "突发涉安事件",
+        "level": "high",
+        "date": "2026-12-26",
+        "lat": 11.4246,
+        "lng": 4.178,
+        "location": "Kebbi State",
+        "source": "Vanguard National",
+        "url": "https://www.vanguardngr.com/2026/12/army-repels-suspected-lakurawa-attack-in-kebbi-on-christmas-day/"
+    },
+    {
+        "title": "Bauchi govt confirms 20 dead in christmas stampede",
+        "type": "突发涉安事件",
+        "level": "high",
+        "date": "2026-12-26",
+        "lat": 10.4842,
+        "lng": 9.98,
+        "location": "Bauchi State",
+        "source": "Vanguard National",
+        "url": "https://www.vanguardngr.com/2026/12/bauchi-govt-confirms-20-dead-in-christmas-stampede/"
+    },
+    {
+        "title": "Atiku demands release of ADC senatorial candidate arrested in Kebbi",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-26",
+        "lat": 11.4721,
+        "lng": 4.2476,
+        "location": "Arrested Area, Kebbi State",
+        "source": "Vanguard National",
+        "url": "https://www.vanguardngr.com/2026/12/atiku-demands-release-of-adc-senatorial-candidate-arrested-in-kebbi/"
+    },
+    {
+        "title": "TCN announces transmission towers collapse after truck collision in Lagos",
+        "type": "突发涉安事件",
+        "level": "low",
+        "date": "2026-12-26",
+        "lat": 6.5677,
+        "lng": 3.3726,
+        "location": "Collision Area, Lagos State",
+        "source": "Vanguard National",
+        "url": "https://www.vanguardngr.com/2026/12/tcn-announces-transmission-towers-collapse-after-truck-collision-in-lagos/"
+    },
+    {
+        "title": "Kebbi police arrest ADC senatorial candidate, three others over killing",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-26",
+        "lat": 11.4981,
+        "lng": 4.1995,
+        "location": "Kebbi State",
+        "source": "Vanguard National",
+        "url": "https://www.vanguardngr.com/2026/12/kebbi-police-arrest-adc-senatorial-candidate-three-others-over-killing/"
+    },
+    {
+        "title": "BREAKING: Several feared dead in Bauchi Govt House stampede",
+        "type": "突发涉安事件",
+        "level": "high",
+        "date": "2026-12-26",
+        "lat": 10.4432,
+        "lng": 10.0482,
+        "location": "Dead Area, Bauchi State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/breaking-several-feared-dead-in-bauchi-govt-house-stampede/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Soldiers kill two bandits, rescue two kidnap victims in Kogi",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-26",
+        "lat": 7.7689,
+        "lng": 6.7313,
+        "location": "Victims Area, Kogi State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/soldiers-kill-two-bandits-rescue-two-kidnap-victims-in-kogi/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Nigerian striker sparks debate after snatching teammate’s armband in Iraqi draw",
+        "type": "突发涉安事件",
+        "level": "low",
+        "date": "2026-12-26",
+        "lat": 10.0275,
+        "lng": 5.9499,
+        "location": "Niger State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/nigerian-striker-sparks-debate-after-snatching-teammates-armband-in-iraqi-draw/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "PHOTOS: Lagos communities face blackout after truck collapses two power towers",
+        "type": "突发涉安事件",
+        "level": "low",
+        "date": "2026-12-26",
+        "lat": 6.5266,
+        "lng": 3.3576,
+        "location": "Lagos State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/photos-lagos-communities-face-blackout-after-truck-collapses-two-power-towers/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Tinubu condoles with Cross River over deadly Christmas stampede",
+        "type": "突发涉安事件",
+        "level": "high",
+        "date": "2026-12-26",
+        "lat": 5.8041,
+        "lng": 8.4719,
+        "location": "Cross River State",
+        "source": "Premium Times",
+        "url": "https://www.premiumtimesng.com/news/top-news/934929-tinubu-condoles-with-cross-river-over-deadly-christmas-stampede.html"
+    },
+    {
+        "title": "Zamfara: Police rescue 21 abducted children",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-26",
+        "lat": 12.1073,
+        "lng": 6.2832,
+        "location": "Zamfara State",
+        "source": "Premium Times",
+        "url": "https://www.premiumtimesng.com/news/top-news/934898-zamfara-police-rescue-21-abducted-children.html"
+    },
+    {
+        "title": "Scores feared dead in stampede at Bauchi government house",
+        "type": "突发涉安事件",
+        "level": "high",
+        "date": "2026-12-26",
+        "lat": 10.5355,
+        "lng": 10.0321,
+        "location": "Stampede Area, Bauchi State",
+        "source": "Daily Trust",
+        "url": "https://dailytrust.com/scores-feared-dead-in-stampede-at-bauchi-government-house/"
     }
 ]
