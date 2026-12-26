@@ -2660,5 +2660,104 @@
         "location": "Stampede Area, Bauchi State",
         "source": "Daily Trust",
         "url": "https://dailytrust.com/scores-feared-dead-in-stampede-at-bauchi-government-house/"
+    },
+    {
+        "title": "Stampede: Police warn against unorganised giveaways, food distribution in Ogun",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-26",
+        "lat": 7.0046,
+        "lng": 3.4587,
+        "location": "Distribution Area, Ogun State",
+        "source": "Daily Post Nigeria",
+        "url": "https://dailypost.ng/2026/12/26/stampede-police-warn-against-unorganized-giveaways-food-distribution-in-ogun/"
+    },
+    {
+        "title": "Police move against stampede in Abia during food distribution, warn churches",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-26",
+        "lat": 5.3862,
+        "lng": 7.4672,
+        "location": "Stampede Area, Abia State",
+        "source": "Daily Post Nigeria",
+        "url": "https://dailypost.ng/2026/12/26/police-move-against-stampade-in-abia-during-food-distribution-warn-philanthropists-churches/"
+    },
+    {
+        "title": "Plateau Attacks: FG deploys more security personnel to affected areas",
+        "type": "突发涉安事件",
+        "level": "high",
+        "date": "2026-12-26",
+        "lat": 9.4432,
+        "lng": 9.5083,
+        "location": "Plateau State",
+        "source": "Daily Post Nigeria",
+        "url": "https://dailypost.ng/2026/12/26/plateau-attacks-fg-deploys-more-security-personnel/"
+    },
+    {
+        "title": "Benue Police warn against unsafe public giveaways, demand crowd control measures",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-26",
+        "lat": 7.3714,
+        "lng": 8.7228,
+        "location": "Benue State",
+        "source": "Daily Post Nigeria",
+        "url": "https://dailypost.ng/2026/12/26/benue-police-warn-against-unsafe-public-giveaways-demand-crowd-control-measures/"
+    },
+    {
+        "title": "Shehu Sani names five terrorist groups Nigeria is fighting [FULL LIST]",
+        "type": "族群冲突/武装对抗",
+        "level": "high",
+        "date": "2026-12-26",
+        "lat": 10.0111,
+        "lng": 6.0387,
+        "location": "Niger State",
+        "source": "Daily Post Nigeria",
+        "url": "https://dailypost.ng/2026/12/26/shehu-sani-names-five-terrorist-groups-nigeria-is-fighting-full-list/"
+    },
+    {
+        "title": "Bauchi Christmas Tragedy: Police launch investigation",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-26",
+        "lat": 10.4412,
+        "lng": 10.0209,
+        "location": "Bauchi State",
+        "source": "Vanguard National",
+        "url": "https://www.vanguardngr.com/2026/12/bauchi-christmas-tragedy-police-launch-investigation/"
+    },
+    {
+        "title": "Police urge event organisers in Gombe to seek security clearance",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-26",
+        "lat": 10.2876,
+        "lng": 11.1769,
+        "location": "Organisers Area, Gombe State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/police-urge-event-organisers-in-gombe-to-seek-security-clearance/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Police nab rape suspect, two others for robbery in Enugu",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-26",
+        "lat": 6.5004,
+        "lng": 7.4567,
+        "location": "Robbery Area, Enugu State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/police-nab-rape-suspect-two-others-for-robbery-in-enugu/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Troops kill Lakurawa terrorists, recover rifles, motorcycles in Sokoto",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-26",
+        "lat": 13.1117,
+        "lng": 5.1914,
+        "location": "Motorcycles Area, Sokoto State",
+        "source": "Daily Trust",
+        "url": "https://dailytrust.com/troops-kill-lakurawa-terrorists-recover-rifles-motorcycles-in-sokoto/"
     }
 ]
