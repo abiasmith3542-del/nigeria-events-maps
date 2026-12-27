@@ -2880,5 +2880,60 @@
         "location": "Explosion Area, Kano State",
         "source": "Daily Trust",
         "url": "https://dailytrust.com/two-killed-four-injured-in-explosion-at-kano-engine-oil-recycling-site/"
+    },
+    {
+        "title": "OYSIEC engages 13,905 ad-hoc staff, police to deploy 18,000 for Oyo council elections",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-27",
+        "lat": 8.0433,
+        "lng": 3.9728,
+        "location": "Oyo State",
+        "source": "Vanguard National",
+        "url": "https://www.vanguardngr.com/2026/12/oysiec-engages-13905-ad-hoc-staff-police-to-deploy-18000-for-oyo-council-elections/"
+    },
+    {
+        "title": "Edo police arrest woman, others over sale of child",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-27",
+        "lat": 6.5455,
+        "lng": 5.992,
+        "location": "Edo State",
+        "source": "Vanguard National",
+        "url": "https://www.vanguardngr.com/2026/12/edo-police-arrest-woman-others-over-sale-of-child/"
+    },
+    {
+        "title": "Stampedes: Police issue safety rules for palliative sharing in Osun, Rivers, Kaduna",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-27",
+        "lat": 10.4788,
+        "lng": 7.4852,
+        "location": "Kaduna State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/stampedes-police-issue-safety-rules-for-palliative-sharing-in-osun-rivers-kaduna/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "HEDA demands prosecution over deadly Lagos, Bauchi, Cross River stampedes",
+        "type": "突发涉安事件",
+        "level": "high",
+        "date": "2026-12-27",
+        "lat": 10.4772,
+        "lng": 10.0223,
+        "location": "Bauchi State",
+        "source": "Premium Times",
+        "url": "https://www.premiumtimesng.com/regional/ssouth-west/935151-heda-demands-prosecution-over-deadly-lagos-bauchi-cross-river-stampedes.html"
+    },
+    {
+        "title": "10 killed in Ogun road crashes",
+        "type": "突发涉安事件",
+        "level": "high",
+        "date": "2026-12-27",
+        "lat": 6.9683,
+        "lng": 3.4889,
+        "location": "Killed Area, Ogun State",
+        "source": "Daily Trust",
+        "url": "https://dailytrust.com/10-killed-in-ogun-road-crashes/"
     }
 ]
