@@ -2616,5 +2616,60 @@
         "location": "Nigeria (General Area)",
         "source": "Punch Metro",
         "url": "https://punchng.com/breaking-the-cycle-of-grid-collapses/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "'I will buy weapons for Plateau youths if govt gives me go-ahead' - VeryDarkMan",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-28",
+        "lat": 9.5358,
+        "lng": 9.5053,
+        "location": "Plateau State",
+        "source": "Daily Post Nigeria",
+        "url": "https://dailypost.ng/2026/12/28/if-govt-gives-me-go-ahead-i-will-buy-weapons-for-plateau-youths-vdm/"
+    },
+    {
+        "title": "Kano court invasion: Coalition petitions DSS, police, demands probe",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-28",
+        "lat": 11.9946,
+        "lng": 8.647,
+        "location": "Kano State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/kano-court-invasion-coalition-petitions-dss-police-demands-probe/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Gunmen behead herder in Kaduna community",
+        "type": "恐怖分子/土匪袭击",
+        "level": "medium",
+        "date": "2026-12-28",
+        "lat": 10.4936,
+        "lng": 7.4617,
+        "location": "Herder Area, Kaduna State",
+        "source": "Daily Trust",
+        "url": "https://dailytrust.com/gunmen-behead-herder-in-kaduna-community/"
+    },
+    {
+        "title": "Police arrest 4 suspected Aiye cult members in Lagos",
+        "type": "族群冲突/武装对抗",
+        "level": "medium",
+        "date": "2026-12-28",
+        "lat": 6.485,
+        "lng": 3.4103,
+        "location": "Members Area, Lagos State",
+        "source": "Daily Trust",
+        "url": "https://dailytrust.com/police-arrest-4-suspected-aiye-cult-members-in-lagos/"
+    },
+    {
+        "title": "Driver arrested with tramadol, others in Delta",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-28",
+        "lat": 5.4479,
+        "lng": 5.9827,
+        "location": "Others Area, Delta State",
+        "source": "Daily Trust",
+        "url": "https://dailytrust.com/driver-arrested-with-tramadol-others-in-delta/"
     }
 ]
