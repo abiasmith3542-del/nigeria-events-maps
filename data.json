@@ -2825,5 +2825,192 @@
         "location": "Nigeria (General Area)",
         "source": "Punch Metro",
         "url": "https://punchng.com/diaspora-investors-raise-alarm-over-alleged-police-invasion-of-estate/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "2027: Ogun Police set up committee to protect election observers",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-30",
+        "lat": 7.0174,
+        "lng": 3.5079,
+        "location": "Ogun State",
+        "source": "Daily Post Nigeria",
+        "url": "https://dailypost.ng/2026/12/30/2027-ogun-police-set-up-committee-to-protect-election-observers/"
+    },
+    {
+        "title": "I didn't instruct EndSARS protesters to attack American, British embassies in Lagos - Nnamdi Kanu ",
+        "type": "突发涉安事件",
+        "level": "high",
+        "date": "2026-12-30",
+        "lat": 6.5384,
+        "lng": 3.402,
+        "location": "Embassies Area, Lagos State",
+        "source": "Daily Post Nigeria",
+        "url": "https://dailypost.ng/2026/12/30/i-didnt-instruct-endsars-to-attack-american-british-embassies-in-lagos-nnamdi-kanu/"
+    },
+    {
+        "title": "Tinubu's campaign rally in Imo: Police deploy security personnel, announce traffic diversion ",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-30",
+        "lat": 5.4587,
+        "lng": 6.9999,
+        "location": "Rally Area, Imo State",
+        "source": "Daily Post Nigeria",
+        "url": "https://dailypost.ng/2026/12/30/tinubus-campaign-rally-in-imo-police-deploy-security-personnel-announce-traffic-diversion/"
+    },
+    {
+        "title": "Again, armed herdsmen kill 10 in Benue community, many injured",
+        "type": "突发涉安事件",
+        "level": "high",
+        "date": "2026-12-30",
+        "lat": 7.3223,
+        "lng": 8.7514,
+        "location": "Benue State",
+        "source": "Vanguard National",
+        "url": "https://www.vanguardngr.com/2026/12/again-armed-herdsmen-kill-10-in-benue-community-many-injured/"
+    },
+    {
+        "title": "Three die, five injured as unrest erupts at Seyi Vibez concert in Lagos",
+        "type": "突发涉安事件",
+        "level": "low",
+        "date": "2026-12-30",
+        "lat": 6.5154,
+        "lng": 3.3528,
+        "location": "Concert Area, Lagos State",
+        "source": "Vanguard National",
+        "url": "https://www.vanguardngr.com/2026/12/three-die-five-injured-as-unrest-erupts-at-seyi-vibez-concert-in-lagos/"
+    },
+    {
+        "title": "Multiple truck crashes trigger gridlock on Lagos-Ibadan Expressway",
+        "type": "突发涉安事件",
+        "level": "low",
+        "date": "2026-12-30",
+        "lat": 6.549,
+        "lng": 3.325,
+        "location": "Lagos State",
+        "source": "Vanguard National",
+        "url": "https://www.vanguardngr.com/2026/12/multiple-truck-crashes-trigger-gridlock-on-lagos-ibadan-expressway/"
+    },
+    {
+        "title": "US doesn’t want to control Cuba after military strike – Rubio",
+        "type": "突发涉安事件",
+        "level": "low",
+        "date": "2026-12-30",
+        "lat": 8.9959,
+        "lng": 7.5378,
+        "location": "Nigeria (General Area)",
+        "source": "Vanguard National",
+        "url": "https://www.vanguardngr.com/2026/12/us-doesnt-want-to-control-cuba-after-military-strike-rubio/"
+    },
+    {
+        "title": "United Nigeria Airlines suspends operations over bird strike",
+        "type": "突发涉安事件",
+        "level": "low",
+        "date": "2026-12-30",
+        "lat": 9.9444,
+        "lng": 5.9509,
+        "location": "Niger State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/united-nigeria-airlines-suspends-operations-over-bird-strike/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Police launch manhunt for Seyi Vibez after three die at Lagos concert",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-30",
+        "lat": 6.4756,
+        "lng": 3.3418,
+        "location": "Lagos State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/police-launch-manhunt-for-seyi-vibez-after-three-die-at-lagos-concert/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Police arrest two suspected armed robbers in Rivers",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-30",
+        "lat": 4.7239,
+        "lng": 6.7827,
+        "location": "Robbers Area, Rivers State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/police-arrest-two-suspected-armed-robbers-in-rivers/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Zamfara Attack: Tinubu orders security agencies to intensify operations",
+        "type": "突发涉安事件",
+        "level": "high",
+        "date": "2026-12-30",
+        "lat": 12.1137,
+        "lng": 6.2035,
+        "location": "Zamfara State",
+        "source": "Premium Times",
+        "url": "https://www.premiumtimesng.com/regional/nwest/935642-zamfara-attack-tinubu-orders-security-agencies-to-intensify-operations.html"
+    },
+    {
+        "title": "Gas explosion claims 4 lives in Niger",
+        "type": "突发涉安事件",
+        "level": "low",
+        "date": "2026-12-30",
+        "lat": 9.9848,
+        "lng": 6.0598,
+        "location": "Lives Area, Niger State",
+        "source": "Daily Trust",
+        "url": "https://dailytrust.com/gas-explosion-claims-4-lives-in-niger/"
+    },
+    {
+        "title": "Gunmen kill pastor in Plateau",
+        "type": "恐怖分子/土匪袭击",
+        "level": "medium",
+        "date": "2026-12-30",
+        "lat": 9.4652,
+        "lng": 9.538,
+        "location": "Pastor Area, Plateau State",
+        "source": "Daily Trust",
+        "url": "https://dailytrust.com/gunmen-kill-pastor-in-plateau/"
+    },
+    {
+        "title": "Troops Foil ISWAP Attacks, Eliminate Scores, Recover Drone, Arms in Borno - PRNigeria News",
+        "type": "突发涉安事件",
+        "level": "high",
+        "date": "2026-12-30",
+        "lat": 11.7737,
+        "lng": 13.1926,
+        "location": "Arms Area, Borno State",
+        "source": "PRNigeria (Security)",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE80aVJnOGNYbFFzV3JHZlc5QzBSZGZPdlJvYld0b29RMFVQRTNXc2hYWlFlOTFEeG9VYWJOaXgxUmtUMnhqMmlzMGVSczR5Qm5oLXVwZXNJaUYzUmNmdDlzUXVzNE4ydXdSYmJn?oc=5"
+    },
+    {
+        "title": "Troops Repel Two ISWAP Attacks in Borno, Kill several ISWAP terrorists, Recover Drone, Weapons and Other Equipment - ZAgazola",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-30",
+        "lat": 11.8325,
+        "lng": 13.1636,
+        "location": "Attacks Area, Borno State",
+        "source": "Zagazola Defense",
+        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNSGliWlpENkFBendLU0w4Z1lkQ0h5X28zeXl3RkRGOF92Z0ZfcHpMci0tdjgtV2tDT255M0tJNFl2UHNndG9BVE90UDdHaUZfWUx1eDRRZWI3c0FjeUEzZ2lXMjlwMzRGQU5fRktvT0U4VmU4N04ydDFHeUVxZHJSRXg1Qkk2NXJ5bGtmY0hjN1FGeUUwbFg0TGcxdF81MWNxa29jWWNwNEk2VlVQdkloUmhRSGVZa1NPRkVGMDgzLVFpMU1Cc29uTnhKMUVvanM2a0xPV1g5THE2YTUzOWFWLVN6LVZwM21qWnlCRQ?oc=5"
+    },
+    {
+        "title": "Troops Discover, Detonate Buried IED Along Mafa–Ajiri–Baale Junction Road in Borno - ZAgazola",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-30",
+        "lat": 11.8572,
+        "lng": 13.1792,
+        "location": "Road Area, Borno State",
+        "source": "Zagazola Defense",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZDRNOVRiX1R6UW1YQzJqN00yQVNnTkRZTDJsT2lrUDI2QkhNd1l3Z1JNR3hLUVN5UjN2bHpoZ3FkV0xPalRPaXNXSmJ1RmdlYnU1MEpOYy1oaDFIYW5ua1VsMTVrVHI4RGdmT3o5RXhYUjdRRS13YzlJOGZ1NnVVc0RSMmZsVWx3TXkxd0lEbkNVU3ZUYmEtbnBfaWY1MUdZbmNNYnU5UTh1TzdZSnVFeWFUbmc0Y3pEa2lvRC1CM0l3bjFu?oc=5"
+    },
+    {
+        "title": "26-Year-Old Pastor Killed In Ambush On Plateau Road - Arise News",
+        "type": "突发涉安事件",
+        "level": "high",
+        "date": "2026-12-30",
+        "lat": 9.4679,
+        "lng": 9.5344,
+        "location": "Plateau State",
+        "source": "Zagazola Defense",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5DRlJra3Vac1lrUC1vMzNmZEVqazB0c0RZUDZhb1JaaDI1N2FRbUJZT3BvbWJfZ3pVOFpvVFM0eWs5ZDhaRm5DM2Z4cURwd0RyM0tZMExLU2FTU2ZvdDhfWHlmMDhQNU9hUVVRY3E1YkxialE5NjNydlFIR3BJZw?oc=5"
     }
 ]
