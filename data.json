@@ -3133,5 +3133,115 @@
         "location": "Lagos State",
         "source": "Daily Trust",
         "url": "https://dailytrust.com/police-go-after-artiste-as-3-die-in-lagos-concert-stampede/"
+    },
+    {
+        "title": "Mahamid Arabs: Defence Headquarters deploys more troops to Nigeria-Niger border",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-31",
+        "lat": 10.0511,
+        "lng": 5.989,
+        "location": "Niger State",
+        "source": "Daily Post Nigeria",
+        "url": "https://dailypost.ng/2026/12/31/mahamid-arabs-defence-headquarters-deploys-more-troops-to-nigeria-niger-border/"
+    },
+    {
+        "title": "Firefighters attacked while responding to outbreak in Katsina",
+        "type": "突发公共卫生疫情",
+        "level": "low",
+        "date": "2026-12-31",
+        "lat": 12.5098,
+        "lng": 7.5783,
+        "location": "Outbreak Area, Katsina State",
+        "source": "Daily Post Nigeria",
+        "url": "https://dailypost.ng/2026/12/31/firefighters-attacked-while-responding-to-outbreak-in-katsina/"
+    },
+    {
+        "title": "Oyo police arrest 750 suspects, rescue 76 victims in 2026",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-31",
+        "lat": 8.0149,
+        "lng": 3.9684,
+        "location": "Oyo State",
+        "source": "Vanguard National",
+        "url": "https://www.vanguardngr.com/2026/12/oyo-police-arrest-750-suspects-rescue-76-victims-in-2026/"
+    },
+    {
+        "title": "Police to probe Edo rice farm fire",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-31",
+        "lat": 6.5016,
+        "lng": 6.0056,
+        "location": "Edo State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/police-to-probe-edo-rice-farm-fire/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "2026: Police recover human skulls, arrest 750 suspects in Oyo",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-31",
+        "lat": 7.9935,
+        "lng": 4.0381,
+        "location": "Suspects Area, Oyo State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/2026-police-recover-human-skulls-arrest-750-suspects-in-oyo/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "2027: Bauchi CP warns officers against violating suspects’ rights ",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-31",
+        "lat": 10.5584,
+        "lng": 9.9816,
+        "location": "Bauchi State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/2027-bauchi-cp-warns-officers-against-violating-suspects-rights/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Military vows rescue of abducted Borno students with new strategies",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-31",
+        "lat": 11.8687,
+        "lng": 13.161,
+        "location": "Borno State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/military-vows-rescue-of-abducted-borno-students-with-new-strategies/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "4 arrested over deadly attack at PDP rally in Gombe",
+        "type": "突发涉安事件",
+        "level": "high",
+        "date": "2026-12-31",
+        "lat": 10.2445,
+        "lng": 11.1147,
+        "location": "Rally Area, Gombe State",
+        "source": "Daily Trust",
+        "url": "https://dailytrust.com/4-arrested-over-deadly-attack-at-pdp-rally-in-gombe/"
+    },
+    {
+        "title": "WASA 2026: 8 Division Highlights Major Victories Against Banditry in North-West - PRNigeria News",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-31",
+        "lat": 10.0051,
+        "lng": 5.9751,
+        "location": "Niger State",
+        "source": "PRNigeria (Security)",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA4MUlpLV9KS05FZkgzQVBveHJ1dmtLTTFyWFlJM2ltYXhSUHNtNHRzbjNxbDZoTEl1N05oUm9kcWc5YzRfUUVkb2pabzlNNkFma0hsME51VzNHWUFTaVk3Q2VnYzI0VHpEenc?oc=5"
+    },
+    {
+        "title": "2026 Security Review: Kano Police Arrest 2,515 Suspects, Recover 34 Firearms, Record Decline in Major Crimes - PRNigeria News",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-31",
+        "lat": 12.0411,
+        "lng": 8.589,
+        "location": "Kano State",
+        "source": "PRNigeria (Security)",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1TVC00ZEEyN1hVcDg4bC04aUVlNUJEOWN0ZkpzRDBGTnFTdjBOWm51bERTbWZuY3F3SXlGbmRvMVpVXzhHYWFsMVEtamU4ZTY1MzdfQTJBS3RBUXBNcnl1UXJTM2xEUmljRjU0cjFR?oc=5"
     }
 ]
