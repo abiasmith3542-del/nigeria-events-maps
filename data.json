@@ -3243,5 +3243,60 @@
         "location": "Kano State",
         "source": "PRNigeria (Security)",
         "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1TVC00ZEEyN1hVcDg4bC04aUVlNUJEOWN0ZkpzRDBGTnFTdjBOWm51bERTbWZuY3F3SXlGbmRvMVpVXzhHYWFsMVEtamU4ZTY1MzdfQTJBS3RBUXBNcnl1UXJTM2xEUmljRjU0cjFR?oc=5"
+    },
+    {
+        "title": "Bandits flee as troops raid hideout, recover nine AK-47 rifles in Benue",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-31",
+        "lat": 7.2898,
+        "lng": 8.7272,
+        "location": "Rifles Area, Benue State",
+        "source": "Daily Post Nigeria",
+        "url": "https://dailypost.ng/2026/12/31/bandits-flee-as-troops-raid-hideout-recover-nine-ak-47-rifles-in-benue/"
+    },
+    {
+        "title": "Plateau orders probe into Jos tanker crash, condemns VIO office vandalism",
+        "type": "突发涉安事件",
+        "level": "low",
+        "date": "2026-12-31",
+        "lat": 9.4507,
+        "lng": 9.4462,
+        "location": "Plateau State",
+        "source": "Vanguard National",
+        "url": "https://www.vanguardngr.com/2026/12/plateau-orders-probe-into-jos-tanker-crash-condemns-vio-office-vandalism/"
+    },
+    {
+        "title": "Abuja fireworks: Wike’s aide slams Atiku, says he was silent during cholera outbreak",
+        "type": "突发公共卫生疫情",
+        "level": "low",
+        "date": "2026-12-31",
+        "lat": 9.0015,
+        "lng": 7.5242,
+        "location": "Abuja (FCT)",
+        "source": "Vanguard National",
+        "url": "https://www.vanguardngr.com/2026/12/abuja-fireworks-wikes-aide-slams-atiku-says-he-was-silent-during-cholera-outbreak/"
+    },
+    {
+        "title": "Police rescue six-year-old boy in Anambra, seek his family",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2026-12-31",
+        "lat": 6.2043,
+        "lng": 7.0215,
+        "location": "Anambra State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/police-rescue-six-year-old-boy-in-anambra-seek-his-family/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Troops Raid Bandits’ Hideout in Benue, Recover Nine AK-47 Rifles, Ammunition - ZAgazola",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2026-12-31",
+        "lat": 7.2741,
+        "lng": 8.7333,
+        "location": "Hideout Area, Benue State",
+        "source": "Zagazola Defense",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQR1BkcGhZdTUxMkNRbTNxaVM5T2k5NnZVdUFTMms2ZUxRU3lZa1NTRjhUbEQwcUZ1eUZsUjZoZzlZa0xCTG1zb0I4emhWbmU0LUJqZHNyWFJvajhrMVhES2xjbkk4SW0tS1BsdF9pSXo5VnBlT2JHSndQYjAwTTFwUDgzS0kycHhnZnNJYUYyZTNGZ3ZBVDg2czZzSms3bENxbzkta0EzUVhlRGxnTW9OSlBoZ240NWtzVXc?oc=5"
     }
 ]
