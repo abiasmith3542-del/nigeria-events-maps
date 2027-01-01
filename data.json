@@ -2913,5 +2913,82 @@
         "location": "Rally Area, Gombe State",
         "source": "Punch Metro",
         "url": "https://punchng.com/police-arrest-four-over-killing-during-pdp-rally-in-gombe/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "Attacks that shook Northern Nigeria in 2026",
+        "type": "突发涉安事件",
+        "level": "high",
+        "date": "2027-01-01",
+        "lat": 10.0433,
+        "lng": 5.9746,
+        "location": "Niger State",
+        "source": "Daily Post Nigeria",
+        "url": "https://dailypost.ng/2027/01/01/attacks-that-shook-northern-nigeria-in-2026/"
+    },
+    {
+        "title": "Knock-outs: Calabar residents defy Police Commissioner’s warning",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2027-01-01",
+        "lat": 9.0234,
+        "lng": 7.4667,
+        "location": "Nigeria (General Area)",
+        "source": "Daily Post Nigeria",
+        "url": "https://dailypost.ng/2027/01/01/knock-outs-calabar-residents-defy-police-commissioners-warning/"
+    },
+    {
+        "title": "Troops raid suspected bandits’ hideout, recover nine rifles in Benue",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2027-01-01",
+        "lat": 7.3829,
+        "lng": 8.7029,
+        "location": "Rifles Area, Benue State",
+        "source": "Vanguard National",
+        "url": "https://www.vanguardngr.com/2027/01/troops-raid-suspected-bandits-hideout-recover-nine-rifles-in-benue/"
+    },
+    {
+        "title": "2027: Police pledge peaceful elections in Jigawa, seek cooperation",
+        "type": "突发涉安事件",
+        "level": "medium",
+        "date": "2027-01-01",
+        "lat": 11.9531,
+        "lng": 9.7406,
+        "location": "Elections Area, Jigawa State",
+        "source": "Punch Metro",
+        "url": "https://punchng.com/2027-police-pledge-peaceful-elections-in-jigawa-seek-cooperation/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+        "title": "We’re working to rescue abducted Borno pupils soon — Military",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2027-01-01",
+        "lat": 11.8494,
+        "lng": 13.162,
+        "location": "Borno State",
+        "source": "Daily Trust",
+        "url": "https://dailytrust.com/were-working-to-rescue-abducted-borno-pupils-soon-military/"
+    },
+    {
+        "title": "Atiku vows to deal with Kachallas, end banditry if elected",
+        "type": "恐怖分子/土匪袭击",
+        "level": "high",
+        "date": "2027-01-01",
+        "lat": 9.0074,
+        "lng": 7.5229,
+        "location": "Nigeria (General Area)",
+        "source": "Daily Trust",
+        "url": "https://dailytrust.com/atiku-vows-to-deal-with-kachallas-end-banditry-if-elected/"
+    },
+    {
+        "title": "How Nigerian NGOs Can Secure Funding for Epidemic Preparedness, Disease Surveillance and Community Health - fundsforNGOs",
+        "type": "突发公共卫生疫情",
+        "level": "low",
+        "date": "2027-01-01",
+        "lat": 9.9792,
+        "lng": 6.0392,
+        "location": "Niger State",
+        "source": "Google News - Nigeria Local",
+        "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNbjRUZHJQaXNwZGxQMWJwZEIta2ltVko3dUxBS2Izem5MRjlDRDBmSExLaVdNUlFMSnA5STZmMFp5RE12UXdZd1ltQWFaZkUwdkhOUTdBUWM5TFI3SFpIanZyenQwQVF5dkh5eWVzbTVnakdqWERYQWxKMXRmWmxDRFNWLVhRbm1HRXBYTU96Y29WdjVEcWhvVEpKZWdKMnR4TklTOWFsZnlMeGdpdjFZVWE3bnJleTJfUkVaSWZjLXVjaVI1a0NzdGwzNlh1WjVlenhXakdNODJUWVI1NUtWRXpfZzJzY0lpWGxjeklpVm1aQWJPMXlJd1lMQXMwUDVyWHfSAYcCQVVfeXFMUDUyUzRHWGRlOHRWUjFBVEh5SHlRU0dWVHQzMGJHTkdjR3V3c2lDc2xsVnZyXzVaTmV5SXhCNU9mU3h6ekYxd2NQbkdEQjZZbnhZc2VCd2hVMTVuemptb0FxVXhLMkV5TVQ4YlBxc1JNclR6eFM4R1BKWFRWT2pNdU9aUFBKQlhGZ0NTMHh5dmVMT1dsRkxCZ3UtZERVemRiMUtTb3dmOHBjaHk0Rm51d3JqUGp6WkVqZWstNEZ4cEthLVBva2ozVlVEeWVhYmxVNlF4NTJleUZ2YkNQZmI3V1N2VGYzMmI5S29ERENJQmFpTzNlTHNYV2hQX1dSZGxQTzMydExFTEk?oc=5"
     }
 ]
